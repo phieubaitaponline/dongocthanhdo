@@ -259,6 +259,563 @@
   ]
  },
  {
+  "ma": "mamnonmam",
+  "ten": "Lớp Mầm (3–4 tuổi)",
+  "hinh": "mn1",
+  "lop": 0,
+  "goc": "",
+  "ds": [
+   {
+    "k": "khoi",
+    "t": "Chủ đề 1. Trường mầm non của bé"
+   },
+   {
+    "k": "bai",
+    "s": "mamnonmam-bai01",
+    "lid": "MamNonMam_Bai01",
+    "t": "Trường mầm non của bé",
+    "so": 1
+   },
+   {
+    "k": "bai",
+    "s": "mamnonmam-bai02",
+    "lid": "MamNonMam_Bai02",
+    "t": "Lớp học của bé",
+    "so": 2
+   },
+   {
+    "k": "bai",
+    "s": "mamnonmam-bai03",
+    "lid": "MamNonMam_Bai03",
+    "t": "Một và nhiều",
+    "so": 3
+   },
+   {
+    "k": "bai",
+    "s": "mamnonmam-bai04",
+    "lid": "MamNonMam_Bai04",
+    "t": "Ai làm việc ở trường?",
+    "so": 4
+   },
+   {
+    "k": "bai",
+    "s": "mamnonmam-bai05",
+    "lid": "MamNonMam_Bai05",
+    "t": "Bé ngoan ở lớp",
+    "so": 5
+   },
+   {
+    "k": "bai",
+    "s": "mamnonmam-bai06",
+    "lid": "MamNonMam_Bai06",
+    "t": "Sâu Đo đến lớp",
+    "so": 6
+   },
+   {
+    "k": "khoi",
+    "t": "Chủ đề 2. Bản thân bé"
+   },
+   {
+    "k": "bai",
+    "s": "mamnonmam-bai07",
+    "lid": "MamNonMam_Bai07",
+    "t": "Bé là ai?",
+    "so": 7
+   },
+   {
+    "k": "bai",
+    "s": "mamnonmam-bai08",
+    "lid": "MamNonMam_Bai08",
+    "t": "Cơ thể của bé",
+    "so": 8
+   },
+   {
+    "k": "bai",
+    "s": "mamnonmam-bai09",
+    "lid": "MamNonMam_Bai09",
+    "t": "Trên – dưới, trước – sau",
+    "so": 9
+   },
+   {
+    "k": "bai",
+    "s": "mamnonmam-bai10",
+    "lid": "MamNonMam_Bai10",
+    "t": "Bé ăn gì để lớn?",
+    "so": 10
+   },
+   {
+    "k": "bai",
+    "s": "mamnonmam-bai11",
+    "lid": "MamNonMam_Bai11",
+    "t": "Bé giữ gìn vệ sinh",
+    "so": 11
+   },
+   {
+    "k": "bai",
+    "s": "mamnonmam-bai12",
+    "lid": "MamNonMam_Bai12",
+    "t": "Sâu Đo khám phá bản thân",
+    "so": 12
+   },
+   {
+    "k": "khoi",
+    "t": "Bé ôn vui"
+   },
+   {
+    "k": "bai",
+    "s": "mamnonmam-bai13",
+    "lid": "MamNonMam_Bai13",
+    "t": "Bé ôn vui 1: Màu sắc và đếm",
+    "so": 13
+   },
+   {
+    "k": "khoi",
+    "t": "Chủ đề 3. Gia đình bé"
+   },
+   {
+    "k": "bai",
+    "s": "mamnonmam-bai14",
+    "lid": "MamNonMam_Bai14",
+    "t": "Gia đình của bé",
+    "so": 14
+   },
+   {
+    "k": "bai",
+    "s": "mamnonmam-bai15",
+    "lid": "MamNonMam_Bai15",
+    "t": "Cao và thấp",
+    "so": 15
+   },
+   {
+    "k": "bai",
+    "s": "mamnonmam-bai16",
+    "lid": "MamNonMam_Bai16",
+    "t": "Đồ dùng trong gia đình",
+    "so": 16
+   },
+   {
+    "k": "bai",
+    "s": "mamnonmam-bai17",
+    "lid": "MamNonMam_Bai17",
+    "t": "Hình vuông, hình tròn",
+    "so": 17
+   },
+   {
+    "k": "bai",
+    "s": "mamnonmam-bai18",
+    "lid": "MamNonMam_Bai18",
+    "t": "Bé yêu gia đình",
+    "so": 18
+   },
+   {
+    "k": "bai",
+    "s": "mamnonmam-bai19",
+    "lid": "MamNonMam_Bai19",
+    "t": "Sâu Đo về thăm nhà",
+    "so": 19
+   },
+   {
+    "k": "khoi",
+    "t": "Bé ôn vui"
+   },
+   {
+    "k": "bai",
+    "s": "mamnonmam-bai20",
+    "lid": "MamNonMam_Bai20",
+    "t": "Bé ôn vui 2: To – nhỏ, cao – thấp",
+    "so": 20
+   },
+   {
+    "k": "khoi",
+    "t": "Chủ đề 4. Bé biết nghề gì?"
+   },
+   {
+    "k": "bai",
+    "s": "mamnonmam-bai21",
+    "lid": "MamNonMam_Bai21",
+    "t": "Bé biết nghề gì?",
+    "so": 21
+   },
+   {
+    "k": "bai",
+    "s": "mamnonmam-bai22",
+    "lid": "MamNonMam_Bai22",
+    "t": "Đồ dùng của các nghề",
+    "so": 22
+   },
+   {
+    "k": "bai",
+    "s": "mamnonmam-bai23",
+    "lid": "MamNonMam_Bai23",
+    "t": "Hình tam giác",
+    "so": 23
+   },
+   {
+    "k": "bai",
+    "s": "mamnonmam-bai24",
+    "lid": "MamNonMam_Bai24",
+    "t": "Dài và ngắn",
+    "so": 24
+   },
+   {
+    "k": "bai",
+    "s": "mamnonmam-bai25",
+    "lid": "MamNonMam_Bai25",
+    "t": "Cảm ơn các cô chú",
+    "so": 25
+   },
+   {
+    "k": "bai",
+    "s": "mamnonmam-bai26",
+    "lid": "MamNonMam_Bai26",
+    "t": "Sâu Đo làm bác sĩ",
+    "so": 26
+   },
+   {
+    "k": "khoi",
+    "t": "Bé ôn vui"
+   },
+   {
+    "k": "bai",
+    "s": "mamnonmam-bai27",
+    "lid": "MamNonMam_Bai27",
+    "t": "Bé ôn vui 3: Ba hình và đếm đến 4",
+    "so": 27
+   },
+   {
+    "k": "khoi",
+    "t": "Chủ đề 5. Thế giới động vật"
+   },
+   {
+    "k": "bai",
+    "s": "mamnonmam-bai28",
+    "lid": "MamNonMam_Bai28",
+    "t": "Con vật nuôi trong nhà",
+    "so": 28
+   },
+   {
+    "k": "bai",
+    "s": "mamnonmam-bai29",
+    "lid": "MamNonMam_Bai29",
+    "t": "Con vật sống trong rừng",
+    "so": 29
+   },
+   {
+    "k": "bai",
+    "s": "mamnonmam-bai30",
+    "lid": "MamNonMam_Bai30",
+    "t": "Gộp lại, đếm lại",
+    "so": 30
+   },
+   {
+    "k": "bai",
+    "s": "mamnonmam-bai31",
+    "lid": "MamNonMam_Bai31",
+    "t": "Dưới nước và trên trời",
+    "so": 31
+   },
+   {
+    "k": "bai",
+    "s": "mamnonmam-bai32",
+    "lid": "MamNonMam_Bai32",
+    "t": "Yêu quý con vật",
+    "so": 32
+   },
+   {
+    "k": "bai",
+    "s": "mamnonmam-bai33",
+    "lid": "MamNonMam_Bai33",
+    "t": "Sâu Đo đi sở thú",
+    "so": 33
+   },
+   {
+    "k": "khoi",
+    "t": "Bé ôn vui"
+   },
+   {
+    "k": "bai",
+    "s": "mamnonmam-bai34",
+    "lid": "MamNonMam_Bai34",
+    "t": "Bé ôn vui 4: Cuối học kì 1",
+    "so": 34
+   },
+   {
+    "k": "khoi",
+    "t": "Chủ đề 6. Tết và mùa xuân"
+   },
+   {
+    "k": "bai",
+    "s": "mamnonmam-bai35",
+    "lid": "MamNonMam_Bai35",
+    "t": "Tết đến rồi",
+    "so": 35
+   },
+   {
+    "k": "bai",
+    "s": "mamnonmam-bai36",
+    "lid": "MamNonMam_Bai36",
+    "t": "Đếm đến 5",
+    "so": 36
+   },
+   {
+    "k": "bai",
+    "s": "mamnonmam-bai37",
+    "lid": "MamNonMam_Bai37",
+    "t": "Chia làm hai",
+    "so": 37
+   },
+   {
+    "k": "bai",
+    "s": "mamnonmam-bai38",
+    "lid": "MamNonMam_Bai38",
+    "t": "Mùa xuân – cây và hoa",
+    "so": 38
+   },
+   {
+    "k": "bai",
+    "s": "mamnonmam-bai39",
+    "lid": "MamNonMam_Bai39",
+    "t": "Bé chúc Tết",
+    "so": 39
+   },
+   {
+    "k": "bai",
+    "s": "mamnonmam-bai40",
+    "lid": "MamNonMam_Bai40",
+    "t": "Sâu Đo đón Tết",
+    "so": 40
+   },
+   {
+    "k": "khoi",
+    "t": "Chủ đề 7. Thế giới thực vật"
+   },
+   {
+    "k": "bai",
+    "s": "mamnonmam-bai41",
+    "lid": "MamNonMam_Bai41",
+    "t": "Quả gì đây?",
+    "so": 41
+   },
+   {
+    "k": "bai",
+    "s": "mamnonmam-bai42",
+    "lid": "MamNonMam_Bai42",
+    "t": "Rau gì đây?",
+    "so": 42
+   },
+   {
+    "k": "bai",
+    "s": "mamnonmam-bai43",
+    "lid": "MamNonMam_Bai43",
+    "t": "Hình chữ nhật",
+    "so": 43
+   },
+   {
+    "k": "bai",
+    "s": "mamnonmam-bai44",
+    "lid": "MamNonMam_Bai44",
+    "t": "Cây lớn lên thế nào?",
+    "so": 44
+   },
+   {
+    "k": "bai",
+    "s": "mamnonmam-bai45",
+    "lid": "MamNonMam_Bai45",
+    "t": "Hoa đẹp quanh bé",
+    "so": 45
+   },
+   {
+    "k": "bai",
+    "s": "mamnonmam-bai46",
+    "lid": "MamNonMam_Bai46",
+    "t": "Sâu Đo trong vườn",
+    "so": 46
+   },
+   {
+    "k": "khoi",
+    "t": "Bé ôn vui"
+   },
+   {
+    "k": "bai",
+    "s": "mamnonmam-bai47",
+    "lid": "MamNonMam_Bai47",
+    "t": "Bé ôn vui 5: Bốn hình và đếm đến 5",
+    "so": 47
+   },
+   {
+    "k": "khoi",
+    "t": "Chủ đề 8. Bé đi đường an toàn"
+   },
+   {
+    "k": "bai",
+    "s": "mamnonmam-bai48",
+    "lid": "MamNonMam_Bai48",
+    "t": "Xe gì đây?",
+    "so": 48
+   },
+   {
+    "k": "bai",
+    "s": "mamnonmam-bai49",
+    "lid": "MamNonMam_Bai49",
+    "t": "Trên đường, dưới sông, trên trời",
+    "so": 49
+   },
+   {
+    "k": "bai",
+    "s": "mamnonmam-bai50",
+    "lid": "MamNonMam_Bai50",
+    "t": "Đèn giao thông",
+    "so": 50
+   },
+   {
+    "k": "bai",
+    "s": "mamnonmam-bai51",
+    "lid": "MamNonMam_Bai51",
+    "t": "Trước và sau",
+    "so": 51
+   },
+   {
+    "k": "bai",
+    "s": "mamnonmam-bai52",
+    "lid": "MamNonMam_Bai52",
+    "t": "Bé đi xe an toàn",
+    "so": 52
+   },
+   {
+    "k": "bai",
+    "s": "mamnonmam-bai53",
+    "lid": "MamNonMam_Bai53",
+    "t": "Sâu Đo lái tàu",
+    "so": 53
+   },
+   {
+    "k": "khoi",
+    "t": "Bé ôn vui"
+   },
+   {
+    "k": "bai",
+    "s": "mamnonmam-bai54",
+    "lid": "MamNonMam_Bai54",
+    "t": "Bé ôn vui 6: Vị trí và so sánh",
+    "so": 54
+   },
+   {
+    "k": "khoi",
+    "t": "Chủ đề 9. Nước và bầu trời"
+   },
+   {
+    "k": "bai",
+    "s": "mamnonmam-bai55",
+    "lid": "MamNonMam_Bai55",
+    "t": "Nước ở đâu?",
+    "so": 55
+   },
+   {
+    "k": "bai",
+    "s": "mamnonmam-bai56",
+    "lid": "MamNonMam_Bai56",
+    "t": "Nắng và mưa",
+    "so": 56
+   },
+   {
+    "k": "bai",
+    "s": "mamnonmam-bai57",
+    "lid": "MamNonMam_Bai57",
+    "t": "Ban ngày, ban đêm",
+    "so": 57
+   },
+   {
+    "k": "bai",
+    "s": "mamnonmam-bai58",
+    "lid": "MamNonMam_Bai58",
+    "t": "Nước kì diệu",
+    "so": 58
+   },
+   {
+    "k": "bai",
+    "s": "mamnonmam-bai59",
+    "lid": "MamNonMam_Bai59",
+    "t": "Gió thổi vù vù",
+    "so": 59
+   },
+   {
+    "k": "bai",
+    "s": "mamnonmam-bai60",
+    "lid": "MamNonMam_Bai60",
+    "t": "Sâu Đo đi dạo trời mưa",
+    "so": 60
+   },
+   {
+    "k": "khoi",
+    "t": "Bé ôn vui"
+   },
+   {
+    "k": "bai",
+    "s": "mamnonmam-bai61",
+    "lid": "MamNonMam_Bai61",
+    "t": "Bé ôn vui 7: Thiên nhiên quanh bé",
+    "so": 61
+   },
+   {
+    "k": "khoi",
+    "t": "Chủ đề 10. Quê hương – Mùa hè – Bé lên lớp Chồi"
+   },
+   {
+    "k": "bai",
+    "s": "mamnonmam-bai62",
+    "lid": "MamNonMam_Bai62",
+    "t": "Quê hương của bé",
+    "so": 62
+   },
+   {
+    "k": "bai",
+    "s": "mamnonmam-bai63",
+    "lid": "MamNonMam_Bai63",
+    "t": "Mùa hè đến rồi",
+    "so": 63
+   },
+   {
+    "k": "bai",
+    "s": "mamnonmam-bai64",
+    "lid": "MamNonMam_Bai64",
+    "t": "Đếm cùng mùa hè",
+    "so": 64
+   },
+   {
+    "k": "bai",
+    "s": "mamnonmam-bai65",
+    "lid": "MamNonMam_Bai65",
+    "t": "Hình trên bãi biển",
+    "so": 65
+   },
+   {
+    "k": "bai",
+    "s": "mamnonmam-bai66",
+    "lid": "MamNonMam_Bai66",
+    "t": "Bé đã lớn",
+    "so": 66
+   },
+   {
+    "k": "bai",
+    "s": "mamnonmam-bai67",
+    "lid": "MamNonMam_Bai67",
+    "t": "Chào lớp Chồi",
+    "so": 67
+   },
+   {
+    "k": "khoi",
+    "t": "Bé ôn vui"
+   },
+   {
+    "k": "bai",
+    "s": "mamnonmam-bai68",
+    "lid": "MamNonMam_Bai68",
+    "t": "Bé ôn vui 8: Tổng kết cả năm",
+    "so": 68
+   }
+  ]
+ },
+ {
   "ma": "toan1",
   "ten": "Toán 1",
   "hinh": "toan1",
