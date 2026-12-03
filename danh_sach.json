@@ -1788,6 +1788,35 @@
   ]
  },
  {
+  "ma": "tienganh1",
+  "ten": "Tiếng Anh 1",
+  "hinh": "ta1",
+  "lop": 1,
+  "goc": "",
+  "ds": [
+   {
+    "s": "tienganh1-unit06",
+    "lid": "TiengAnh1_Unit06",
+    "k": "bai",
+    "so": 6,
+    "nh": "U6",
+    "t": "Unit 6. In the classroom"
+   },
+   {
+    "k": "on",
+    "t": "Ôn tập cuối học kì 1"
+   },
+   {
+    "s": "tienganh1-ck1de1",
+    "lid": "TiengAnh1_CK1De1",
+    "k": "de",
+    "so": "1",
+    "t": "Cuối học kì 1 – Đề 1"
+   }
+  ],
+  "tenrieng": 1
+ },
+ {
   "ma": "toan2",
   "ten": "Toán 2",
   "hinh": "toan2",
@@ -3091,6 +3120,35 @@
     "so": "5"
    }
   ]
+ },
+ {
+  "ma": "tienganh2",
+  "ten": "Tiếng Anh 2",
+  "hinh": "ta2",
+  "lop": 2,
+  "goc": "",
+  "ds": [
+   {
+    "s": "tienganh2-unit06",
+    "lid": "TiengAnh2_Unit06",
+    "k": "bai",
+    "so": 6,
+    "nh": "U6",
+    "t": "Unit 6. On the farm"
+   },
+   {
+    "k": "on",
+    "t": "Ôn tập cuối học kì 1"
+   },
+   {
+    "s": "tienganh2-ck1de1",
+    "lid": "TiengAnh2_CK1De1",
+    "k": "de",
+    "so": "1",
+    "t": "Cuối học kì 1 – Đề 1"
+   }
+  ],
+  "tenrieng": 1
  },
  {
   "ma": "toan3",
@@ -4438,6 +4496,35 @@
     "so": "5"
    }
   ]
+ },
+ {
+  "ma": "tienganh3",
+  "ten": "Tiếng Anh 3",
+  "hinh": "ta3",
+  "lop": 3,
+  "goc": "",
+  "ds": [
+   {
+    "s": "tienganh3-unit08",
+    "lid": "TiengAnh3_Unit08",
+    "k": "bai",
+    "so": 8,
+    "nh": "U8",
+    "t": "Unit 8. My school things"
+   },
+   {
+    "k": "on",
+    "t": "Ôn tập cuối học kì 1"
+   },
+   {
+    "s": "tienganh3-ck1de1",
+    "lid": "TiengAnh3_CK1De1",
+    "k": "de",
+    "so": "1",
+    "t": "Cuối học kì 1 – Đề 1"
+   }
+  ],
+  "tenrieng": 1
  },
  {
   "ma": "toan4",
@@ -7488,5 +7575,3169 @@
     "so": "5"
    }
   ]
+ },
+ {
+  "ma": "tienganh5",
+  "ten": "Tiếng Anh 5",
+  "hinh": "ta5",
+  "lop": 5,
+  "goc": "",
+  "ds": [
+   {
+    "k": "on",
+    "t": "Ôn tập giữa học kì 1"
+   },
+   {
+    "s": "tienganh5-gk1de1",
+    "lid": "TiengAnh5_GK1De1",
+    "k": "de",
+    "so": "1",
+    "t": "Giữa học kì 1 – Đề 1"
+   },
+   {
+    "k": "khoi",
+    "t": "Học kì 2"
+   },
+   {
+    "s": "tienganh5-bai36",
+    "lid": "TiengAnh5_Bai36",
+    "k": "bai",
+    "so": 36,
+    "t": "Unit 18. Means of transport – Phiếu 2"
+   }
+  ],
+  "tenrieng": 1
+ },
+ {
+  "ma": "khoahoc5",
+  "ten": "Khoa học 5",
+  "hinh": "kh5",
+  "lop": 5,
+  "goc": "",
+  "ds": [
+   {
+    "s": "khoahoc5-bai09",
+    "lid": "KhoaHoc5_Bai09",
+    "k": "bai",
+    "so": 9,
+    "t": "Bài 9. Mạch điện đơn giản. Vật dẫn điện và vật cách điện"
+   }
+  ],
+  "tenrieng": 1
+ },
+ {
+  "ma": "lsdl5",
+  "ten": "Lịch sử và Địa lí 5",
+  "hinh": "ls5",
+  "lop": 5,
+  "goc": "",
+  "ds": [
+   {
+    "s": "lsdl5-bai03",
+    "lid": "LSDL5_Bai03",
+    "k": "bai",
+    "so": 3,
+    "t": "Bài 3. Biển, đảo Việt Nam"
+   },
+   {
+    "s": "lsdl5-bai15",
+    "lid": "LSDL5_Bai15",
+    "k": "bai",
+    "so": 15,
+    "t": "Bài 15. Chiến dịch Điện Biên Phủ năm 1954"
+   }
+  ],
+  "tenrieng": 1
+ },
+ {
+  "ma": "toan6",
+  "ten": "Toán 6",
+  "hinh": "toan6",
+  "lop": 6,
+  "goc": "../dongocthanhdo-thcs-thpt/",
+  "ds": [
+   {
+    "k": "khoi",
+    "t": "Học kì 1"
+   },
+   {
+    "s": "toan6-bai01",
+    "lid": "Toan6_Bai01",
+    "k": "bai",
+    "so": 1,
+    "t": "Bài 1. Tập hợp"
+   },
+   {
+    "s": "toan6-bai02",
+    "lid": "Toan6_Bai02",
+    "k": "bai",
+    "so": 2,
+    "t": "Bài 2. Cách ghi số tự nhiên"
+   },
+   {
+    "s": "toan6-bai03",
+    "lid": "Toan6_Bai03",
+    "k": "bai",
+    "so": 3,
+    "t": "Bài 3. Thứ tự trong tập hợp các số tự nhiên"
+   },
+   {
+    "s": "toan6-bai04",
+    "lid": "Toan6_Bai04",
+    "k": "bai",
+    "so": 4,
+    "t": "Bài 4. Phép cộng và phép trừ số tự nhiên"
+   },
+   {
+    "s": "toan6-bai05",
+    "lid": "Toan6_Bai05",
+    "k": "bai",
+    "so": 5,
+    "t": "Bài 5. Phép nhân và phép chia số tự nhiên"
+   },
+   {
+    "s": "toan6-bai06",
+    "lid": "Toan6_Bai06",
+    "k": "bai",
+    "so": 6,
+    "t": "Bài 6. Luỹ thừa với số mũ tự nhiên"
+   },
+   {
+    "s": "toan6-bai07",
+    "lid": "Toan6_Bai07",
+    "k": "bai",
+    "so": 7,
+    "t": "Bài 7. Thứ tự thực hiện các phép tính"
+   },
+   {
+    "s": "toan6-ontap01",
+    "lid": "Toan6_OnTap01",
+    "k": "bai",
+    "so": 1,
+    "nh": "ÔT",
+    "t": "Ôn tập chương I. Tập hợp các số tự nhiên"
+   },
+   {
+    "s": "toan6-bai08",
+    "lid": "Toan6_Bai08",
+    "k": "bai",
+    "so": 8,
+    "t": "Bài 8. Quan hệ chia hết và tính chất"
+   },
+   {
+    "s": "toan6-bai09",
+    "lid": "Toan6_Bai09",
+    "k": "bai",
+    "so": 9,
+    "t": "Bài 9. Dấu hiệu chia hết"
+   },
+   {
+    "s": "toan6-bai10",
+    "lid": "Toan6_Bai10",
+    "k": "bai",
+    "so": 10,
+    "t": "Bài 10. Số nguyên tố"
+   },
+   {
+    "s": "toan6-bai11",
+    "lid": "Toan6_Bai11",
+    "k": "bai",
+    "so": 11,
+    "t": "Bài 11. Ước chung. Ước chung lớn nhất"
+   },
+   {
+    "s": "toan6-bai12",
+    "lid": "Toan6_Bai12",
+    "k": "bai",
+    "so": 12,
+    "t": "Bài 12. Bội chung. Bội chung nhỏ nhất"
+   },
+   {
+    "s": "toan6-ontap02",
+    "lid": "Toan6_OnTap02",
+    "k": "bai",
+    "so": 2,
+    "nh": "ÔT",
+    "t": "Ôn tập chương II. Tính chia hết trong tập hợp các số tự nhiên"
+   },
+   {
+    "s": "toan6-bai13",
+    "lid": "Toan6_Bai13",
+    "k": "bai",
+    "so": 13,
+    "t": "Bài 13. Tập hợp các số nguyên"
+   },
+   {
+    "s": "toan6-bai14",
+    "lid": "Toan6_Bai14",
+    "k": "bai",
+    "so": 14,
+    "t": "Bài 14. Phép cộng và phép trừ số nguyên"
+   },
+   {
+    "s": "toan6-bai15",
+    "lid": "Toan6_Bai15",
+    "k": "bai",
+    "so": 15,
+    "t": "Bài 15. Quy tắc dấu ngoặc"
+   },
+   {
+    "s": "toan6-bai16",
+    "lid": "Toan6_Bai16",
+    "k": "bai",
+    "so": 16,
+    "t": "Bài 16. Phép nhân số nguyên"
+   },
+   {
+    "s": "toan6-bai17",
+    "lid": "Toan6_Bai17",
+    "k": "bai",
+    "so": 17,
+    "t": "Bài 17. Phép chia hết. Ước và bội của một số nguyên"
+   },
+   {
+    "s": "toan6-ontap03",
+    "lid": "Toan6_OnTap03",
+    "k": "bai",
+    "so": 3,
+    "nh": "ÔT",
+    "t": "Ôn tập chương III. Số nguyên"
+   },
+   {
+    "s": "toan6-bai18",
+    "lid": "Toan6_Bai18",
+    "k": "bai",
+    "so": 18,
+    "t": "Bài 18. Hình tam giác đều. Hình vuông. Hình lục giác đều"
+   },
+   {
+    "s": "toan6-bai19",
+    "lid": "Toan6_Bai19",
+    "k": "bai",
+    "so": 19,
+    "t": "Bài 19. Hình chữ nhật. Hình thoi. Hình bình hành. Hình thang cân"
+   },
+   {
+    "s": "toan6-bai20",
+    "lid": "Toan6_Bai20",
+    "k": "bai",
+    "so": 20,
+    "t": "Bài 20. Chu vi và diện tích của một số tứ giác đã học"
+   },
+   {
+    "s": "toan6-ontap04",
+    "lid": "Toan6_OnTap04",
+    "k": "bai",
+    "so": 4,
+    "nh": "ÔT",
+    "t": "Ôn tập chương IV. Một số hình phẳng trong thực tiễn"
+   },
+   {
+    "s": "toan6-bai21",
+    "lid": "Toan6_Bai21",
+    "k": "bai",
+    "so": 21,
+    "t": "Bài 21. Hình có trục đối xứng"
+   },
+   {
+    "s": "toan6-bai22",
+    "lid": "Toan6_Bai22",
+    "k": "bai",
+    "so": 22,
+    "t": "Bài 22. Hình có tâm đối xứng"
+   },
+   {
+    "s": "toan6-ontap05",
+    "lid": "Toan6_OnTap05",
+    "k": "bai",
+    "so": 5,
+    "nh": "ÔT",
+    "t": "Ôn tập chương V. Tính đối xứng của hình phẳng trong tự nhiên"
+   },
+   {
+    "k": "khoi",
+    "t": "Học kì 2"
+   },
+   {
+    "s": "toan6-bai23",
+    "lid": "Toan6_Bai23",
+    "k": "bai",
+    "so": 23,
+    "t": "Bài 23. Mở rộng khái niệm phân số. Phân số bằng nhau"
+   },
+   {
+    "s": "toan6-bai24",
+    "lid": "Toan6_Bai24",
+    "k": "bai",
+    "so": 24,
+    "t": "Bài 24. So sánh phân số. Hỗn số dương"
+   },
+   {
+    "s": "toan6-bai25",
+    "lid": "Toan6_Bai25",
+    "k": "bai",
+    "so": 25,
+    "t": "Bài 25. Phép cộng và phép trừ phân số"
+   },
+   {
+    "s": "toan6-bai26",
+    "lid": "Toan6_Bai26",
+    "k": "bai",
+    "so": 26,
+    "t": "Bài 26. Phép nhân và phép chia phân số"
+   },
+   {
+    "s": "toan6-bai27",
+    "lid": "Toan6_Bai27",
+    "k": "bai",
+    "so": 27,
+    "t": "Bài 27. Hai bài toán về phân số"
+   },
+   {
+    "s": "toan6-ontap06",
+    "lid": "Toan6_OnTap06",
+    "k": "bai",
+    "so": 6,
+    "nh": "ÔT",
+    "t": "Ôn tập chương VI. Phân số"
+   },
+   {
+    "s": "toan6-bai28",
+    "lid": "Toan6_Bai28",
+    "k": "bai",
+    "so": 28,
+    "t": "Bài 28. Số thập phân"
+   },
+   {
+    "s": "toan6-bai29",
+    "lid": "Toan6_Bai29",
+    "k": "bai",
+    "so": 29,
+    "t": "Bài 29. Tính toán với số thập phân"
+   },
+   {
+    "s": "toan6-bai30",
+    "lid": "Toan6_Bai30",
+    "k": "bai",
+    "so": 30,
+    "t": "Bài 30. Làm tròn và ước lượng"
+   },
+   {
+    "s": "toan6-bai31",
+    "lid": "Toan6_Bai31",
+    "k": "bai",
+    "so": 31,
+    "t": "Bài 31. Một số bài toán về tỉ số và tỉ số phần trăm"
+   },
+   {
+    "s": "toan6-ontap07",
+    "lid": "Toan6_OnTap07",
+    "k": "bai",
+    "so": 7,
+    "nh": "ÔT",
+    "t": "Ôn tập chương VII. Số thập phân"
+   },
+   {
+    "s": "toan6-bai37",
+    "lid": "Toan6_Bai37",
+    "k": "bai",
+    "so": 37,
+    "t": "Bài 37. Số đo góc"
+   },
+   {
+    "k": "on",
+    "t": "Ôn tập cuối năm"
+   },
+   {
+    "s": "toan6-cnde1",
+    "lid": "Toan6_CNDe1",
+    "k": "de",
+    "so": "1",
+    "t": "Cuối năm – Đề 1"
+   }
+  ],
+  "tenrieng": 1
+ },
+ {
+  "ma": "nguvan6",
+  "ten": "Ngữ văn 6",
+  "hinh": "nv6",
+  "lop": 6,
+  "goc": "../dongocthanhdo-thcs-thpt/",
+  "ds": [
+   {
+    "s": "nguvan6-bai04",
+    "lid": "NguVan6_Bai04",
+    "k": "bai",
+    "so": 4,
+    "t": "Bài 4. Quê hương yêu dấu"
+   },
+   {
+    "k": "on",
+    "t": "Ôn tập cuối học kì 1"
+   },
+   {
+    "s": "nguvan6-ck1de1",
+    "lid": "NguVan6_CK1De1",
+    "k": "de",
+    "so": "1",
+    "t": "Cuối học kì 1 – Đề 1"
+   }
+  ],
+  "tenrieng": 1
+ },
+ {
+  "ma": "tienganh6",
+  "ten": "Tiếng Anh 6",
+  "hinh": "ta6",
+  "lop": 6,
+  "goc": "../dongocthanhdo-thcs-thpt/",
+  "ds": [
+   {
+    "k": "khoi",
+    "t": "Học kì 1"
+   },
+   {
+    "s": "tienganh6-bai01",
+    "lid": "TiengAnh6_Bai01",
+    "k": "bai",
+    "so": 1,
+    "t": "Unit 1. My new school – Phiếu 1"
+   },
+   {
+    "s": "tienganh6-bai02",
+    "lid": "TiengAnh6_Bai02",
+    "k": "bai",
+    "so": 2,
+    "t": "Unit 1. My new school – Phiếu 2"
+   },
+   {
+    "s": "tienganh6-bai13",
+    "lid": "TiengAnh6_Bai13",
+    "k": "bai",
+    "so": 13,
+    "t": "Unit 1. My new school – Phiếu 3 (Ôn tập)"
+   },
+   {
+    "s": "tienganh6-bai03",
+    "lid": "TiengAnh6_Bai03",
+    "k": "bai",
+    "so": 3,
+    "t": "Unit 2. My house – Phiếu 1"
+   },
+   {
+    "s": "tienganh6-bai04",
+    "lid": "TiengAnh6_Bai04",
+    "k": "bai",
+    "so": 4,
+    "t": "Unit 2. My house – Phiếu 2"
+   },
+   {
+    "s": "tienganh6-bai14",
+    "lid": "TiengAnh6_Bai14",
+    "k": "bai",
+    "so": 14,
+    "t": "Unit 2. My house – Phiếu 3 (Ôn tập)"
+   },
+   {
+    "s": "tienganh6-bai05",
+    "lid": "TiengAnh6_Bai05",
+    "k": "bai",
+    "so": 5,
+    "t": "Unit 3. My friends – Phiếu 1"
+   },
+   {
+    "s": "tienganh6-bai06",
+    "lid": "TiengAnh6_Bai06",
+    "k": "bai",
+    "so": 6,
+    "t": "Unit 3. My friends – Phiếu 2"
+   },
+   {
+    "s": "tienganh6-bai15",
+    "lid": "TiengAnh6_Bai15",
+    "k": "bai",
+    "so": 15,
+    "t": "Unit 3. My friends – Phiếu 3 (Ôn tập)"
+   },
+   {
+    "s": "tienganh6-bai19",
+    "lid": "TiengAnh6_Bai19",
+    "k": "bai",
+    "so": 19,
+    "t": "Review 1 (Unit 1–3)"
+   },
+   {
+    "s": "tienganh6-bai07",
+    "lid": "TiengAnh6_Bai07",
+    "k": "bai",
+    "so": 7,
+    "t": "Unit 4. My neighbourhood – Phiếu 1"
+   },
+   {
+    "s": "tienganh6-bai08",
+    "lid": "TiengAnh6_Bai08",
+    "k": "bai",
+    "so": 8,
+    "t": "Unit 4. My neighbourhood – Phiếu 2"
+   },
+   {
+    "s": "tienganh6-bai16",
+    "lid": "TiengAnh6_Bai16",
+    "k": "bai",
+    "so": 16,
+    "t": "Unit 4. My neighbourhood – Phiếu 3 (Ôn tập)"
+   },
+   {
+    "s": "tienganh6-bai09",
+    "lid": "TiengAnh6_Bai09",
+    "k": "bai",
+    "so": 9,
+    "t": "Unit 5. Natural wonders of Viet Nam – Phiếu 1"
+   },
+   {
+    "s": "tienganh6-bai10",
+    "lid": "TiengAnh6_Bai10",
+    "k": "bai",
+    "so": 10,
+    "t": "Unit 5. Natural wonders of Viet Nam – Phiếu 2"
+   },
+   {
+    "s": "tienganh6-bai17",
+    "lid": "TiengAnh6_Bai17",
+    "k": "bai",
+    "so": 17,
+    "t": "Unit 5. Natural wonders of Viet Nam – Phiếu 3 (Ôn tập)"
+   },
+   {
+    "s": "tienganh6-bai11",
+    "lid": "TiengAnh6_Bai11",
+    "k": "bai",
+    "so": 11,
+    "t": "Unit 6. Our Tet holiday – Phiếu 1"
+   },
+   {
+    "s": "tienganh6-bai12",
+    "lid": "TiengAnh6_Bai12",
+    "k": "bai",
+    "so": 12,
+    "t": "Unit 6. Our Tet holiday – Phiếu 2"
+   },
+   {
+    "s": "tienganh6-bai18",
+    "lid": "TiengAnh6_Bai18",
+    "k": "bai",
+    "so": 18,
+    "t": "Unit 6. Our Tet holiday – Phiếu 3 (Ôn tập)"
+   },
+   {
+    "s": "tienganh6-bai20",
+    "lid": "TiengAnh6_Bai20",
+    "k": "bai",
+    "so": 20,
+    "t": "Review 2 (Unit 4–6)"
+   }
+  ],
+  "tenrieng": 1
+ },
+ {
+  "ma": "toan7",
+  "ten": "Toán 7",
+  "hinh": "toan7",
+  "lop": 7,
+  "goc": "../dongocthanhdo-thcs-thpt/",
+  "ds": [
+   {
+    "k": "khoi",
+    "t": "Học kì 1"
+   },
+   {
+    "s": "toan7-bai01",
+    "lid": "Toan7_Bai01",
+    "k": "bai",
+    "so": 1,
+    "t": "Bài 1. Tập hợp các số hữu tỉ"
+   },
+   {
+    "s": "toan7-bai02",
+    "lid": "Toan7_Bai02",
+    "k": "bai",
+    "so": 2,
+    "t": "Bài 2. Cộng, trừ, nhân, chia số hữu tỉ"
+   },
+   {
+    "s": "toan7-bai03",
+    "lid": "Toan7_Bai03",
+    "k": "bai",
+    "so": 3,
+    "t": "Bài 3. Luỹ thừa với số mũ tự nhiên của một số hữu tỉ"
+   },
+   {
+    "s": "toan7-bai04",
+    "lid": "Toan7_Bai04",
+    "k": "bai",
+    "so": 4,
+    "t": "Bài 4. Thứ tự thực hiện các phép tính. Quy tắc chuyển vế"
+   },
+   {
+    "s": "toan7-bai05",
+    "lid": "Toan7_Bai05",
+    "k": "bai",
+    "so": 5,
+    "t": "Bài 5. Làm quen với số thập phân vô hạn tuần hoàn"
+   },
+   {
+    "s": "toan7-ontap01",
+    "lid": "Toan7_OnTap01",
+    "k": "bai",
+    "so": 1,
+    "nh": "ÔT",
+    "t": "Ôn tập chương I. Số hữu tỉ"
+   },
+   {
+    "s": "toan7-bai06",
+    "lid": "Toan7_Bai06",
+    "k": "bai",
+    "so": 6,
+    "t": "Bài 6. Số vô tỉ. Căn bậc hai số học"
+   },
+   {
+    "s": "toan7-bai07",
+    "lid": "Toan7_Bai07",
+    "k": "bai",
+    "so": 7,
+    "t": "Bài 7. Tập hợp các số thực"
+   },
+   {
+    "s": "toan7-ontap02",
+    "lid": "Toan7_OnTap02",
+    "k": "bai",
+    "so": 2,
+    "nh": "ÔT",
+    "t": "Ôn tập chương II. Số thực"
+   },
+   {
+    "s": "toan7-bai08",
+    "lid": "Toan7_Bai08",
+    "k": "bai",
+    "so": 8,
+    "t": "Bài 8. Góc ở vị trí đặc biệt. Tia phân giác của một góc"
+   },
+   {
+    "s": "toan7-bai09",
+    "lid": "Toan7_Bai09",
+    "k": "bai",
+    "so": 9,
+    "t": "Bài 9. Hai đường thẳng song song và dấu hiệu nhận biết"
+   },
+   {
+    "s": "toan7-bai10",
+    "lid": "Toan7_Bai10",
+    "k": "bai",
+    "so": 10,
+    "t": "Bài 10. Tiên đề Euclid. Tính chất của hai đường thẳng song song"
+   },
+   {
+    "s": "toan7-bai11",
+    "lid": "Toan7_Bai11",
+    "k": "bai",
+    "so": 11,
+    "t": "Bài 11. Định lí và chứng minh định lí"
+   },
+   {
+    "s": "toan7-ontap03",
+    "lid": "Toan7_OnTap03",
+    "k": "bai",
+    "so": 3,
+    "nh": "ÔT",
+    "t": "Ôn tập chương III. Góc và đường thẳng song song"
+   },
+   {
+    "k": "on",
+    "t": "Ôn tập giữa học kì 1"
+   },
+   {
+    "s": "toan7-gk1de1",
+    "lid": "Toan7_GK1De1",
+    "k": "de",
+    "so": "1",
+    "t": "Giữa học kì 1 – Đề 1"
+   },
+   {
+    "s": "toan7-gk1de2",
+    "lid": "Toan7_GK1De2",
+    "k": "de",
+    "so": "2",
+    "t": "Giữa học kì 1 – Đề 2"
+   },
+   {
+    "s": "toan7-gk1de3",
+    "lid": "Toan7_GK1De3",
+    "k": "de",
+    "so": "3",
+    "t": "Giữa học kì 1 – Đề 3"
+   },
+   {
+    "s": "toan7-gk1de4",
+    "lid": "Toan7_GK1De4",
+    "k": "de",
+    "so": "4",
+    "t": "Giữa học kì 1 – Đề 4"
+   },
+   {
+    "s": "toan7-gk1de5",
+    "lid": "Toan7_GK1De5",
+    "k": "de",
+    "so": "5",
+    "t": "Giữa học kì 1 – Đề 5"
+   },
+   {
+    "s": "toan7-bai12",
+    "lid": "Toan7_Bai12",
+    "k": "bai",
+    "so": 12,
+    "t": "Bài 12. Tổng các góc trong một tam giác"
+   },
+   {
+    "s": "toan7-bai13",
+    "lid": "Toan7_Bai13",
+    "k": "bai",
+    "so": 13,
+    "t": "Bài 13. Hai tam giác bằng nhau. Trường hợp bằng nhau thứ nhất của tam giác"
+   },
+   {
+    "s": "toan7-bai14",
+    "lid": "Toan7_Bai14",
+    "k": "bai",
+    "so": 14,
+    "t": "Bài 14. Trường hợp bằng nhau thứ hai và thứ ba của tam giác"
+   },
+   {
+    "s": "toan7-bai15",
+    "lid": "Toan7_Bai15",
+    "k": "bai",
+    "so": 15,
+    "t": "Bài 15. Các trường hợp bằng nhau của tam giác vuông"
+   },
+   {
+    "s": "toan7-bai16",
+    "lid": "Toan7_Bai16",
+    "k": "bai",
+    "so": 16,
+    "t": "Bài 16. Tam giác cân. Đường trung trực của đoạn thẳng"
+   },
+   {
+    "s": "toan7-ontap04",
+    "lid": "Toan7_OnTap04",
+    "k": "bai",
+    "so": 4,
+    "nh": "ÔT",
+    "t": "Ôn tập chương IV. Tam giác bằng nhau"
+   },
+   {
+    "s": "toan7-bai17",
+    "lid": "Toan7_Bai17",
+    "k": "bai",
+    "so": 17,
+    "t": "Bài 17. Thu thập và phân loại dữ liệu"
+   },
+   {
+    "s": "toan7-bai18",
+    "lid": "Toan7_Bai18",
+    "k": "bai",
+    "so": 18,
+    "t": "Bài 18. Biểu đồ hình quạt tròn"
+   },
+   {
+    "s": "toan7-bai19",
+    "lid": "Toan7_Bai19",
+    "k": "bai",
+    "so": 19,
+    "t": "Bài 19. Biểu đồ đoạn thẳng"
+   },
+   {
+    "s": "toan7-ontap05",
+    "lid": "Toan7_OnTap05",
+    "k": "bai",
+    "so": 5,
+    "nh": "ÔT",
+    "t": "Ôn tập chương V. Thu thập và biểu diễn dữ liệu"
+   },
+   {
+    "k": "on",
+    "t": "Ôn tập cuối học kì 1"
+   },
+   {
+    "s": "toan7-ck1de1",
+    "lid": "Toan7_CK1De1",
+    "k": "de",
+    "so": "1",
+    "t": "Cuối học kì 1 – Đề 1"
+   },
+   {
+    "s": "toan7-ck1de2",
+    "lid": "Toan7_CK1De2",
+    "k": "de",
+    "so": "2",
+    "t": "Cuối học kì 1 – Đề 2"
+   },
+   {
+    "s": "toan7-ck1de3",
+    "lid": "Toan7_CK1De3",
+    "k": "de",
+    "so": "3",
+    "t": "Cuối học kì 1 – Đề 3"
+   },
+   {
+    "s": "toan7-ck1de4",
+    "lid": "Toan7_CK1De4",
+    "k": "de",
+    "so": "4",
+    "t": "Cuối học kì 1 – Đề 4"
+   },
+   {
+    "s": "toan7-ck1de5",
+    "lid": "Toan7_CK1De5",
+    "k": "de",
+    "so": "5",
+    "t": "Cuối học kì 1 – Đề 5"
+   },
+   {
+    "k": "khoi",
+    "t": "Học kì 2"
+   },
+   {
+    "s": "toan7-bai20",
+    "lid": "Toan7_Bai20",
+    "k": "bai",
+    "so": 20,
+    "t": "Bài 20. Tỉ lệ thức"
+   },
+   {
+    "s": "toan7-bai21",
+    "lid": "Toan7_Bai21",
+    "k": "bai",
+    "so": 21,
+    "t": "Bài 21. Tính chất của dãy tỉ số bằng nhau"
+   },
+   {
+    "s": "toan7-bai22",
+    "lid": "Toan7_Bai22",
+    "k": "bai",
+    "so": 22,
+    "t": "Bài 22. Đại lượng tỉ lệ thuận"
+   },
+   {
+    "s": "toan7-bai23",
+    "lid": "Toan7_Bai23",
+    "k": "bai",
+    "so": 23,
+    "t": "Bài 23. Đại lượng tỉ lệ nghịch"
+   },
+   {
+    "s": "toan7-ontap06",
+    "lid": "Toan7_OnTap06",
+    "k": "bai",
+    "so": 6,
+    "nh": "ÔT",
+    "t": "Ôn tập chương VI. Tỉ lệ thức và đại lượng tỉ lệ"
+   },
+   {
+    "s": "toan7-bai24",
+    "lid": "Toan7_Bai24",
+    "k": "bai",
+    "so": 24,
+    "t": "Bài 24. Biểu thức đại số"
+   },
+   {
+    "s": "toan7-bai25",
+    "lid": "Toan7_Bai25",
+    "k": "bai",
+    "so": 25,
+    "t": "Bài 25. Đa thức một biến"
+   },
+   {
+    "s": "toan7-bai26",
+    "lid": "Toan7_Bai26",
+    "k": "bai",
+    "so": 26,
+    "t": "Bài 26. Phép cộng và phép trừ đa thức một biến"
+   },
+   {
+    "s": "toan7-bai27",
+    "lid": "Toan7_Bai27",
+    "k": "bai",
+    "so": 27,
+    "t": "Bài 27. Phép nhân đa thức một biến"
+   },
+   {
+    "s": "toan7-bai28",
+    "lid": "Toan7_Bai28",
+    "k": "bai",
+    "so": 28,
+    "t": "Bài 28. Phép chia đa thức một biến"
+   },
+   {
+    "s": "toan7-ontap07",
+    "lid": "Toan7_OnTap07",
+    "k": "bai",
+    "so": 7,
+    "nh": "ÔT",
+    "t": "Ôn tập chương VII. Biểu thức đại số và đa thức một biến"
+   },
+   {
+    "k": "on",
+    "t": "Ôn tập giữa học kì 2"
+   },
+   {
+    "s": "toan7-gk2de1",
+    "lid": "Toan7_GK2De1",
+    "k": "de",
+    "so": "1",
+    "t": "Giữa học kì 2 – Đề 1"
+   },
+   {
+    "s": "toan7-gk2de2",
+    "lid": "Toan7_GK2De2",
+    "k": "de",
+    "so": "2",
+    "t": "Giữa học kì 2 – Đề 2"
+   },
+   {
+    "s": "toan7-gk2de3",
+    "lid": "Toan7_GK2De3",
+    "k": "de",
+    "so": "3",
+    "t": "Giữa học kì 2 – Đề 3"
+   },
+   {
+    "s": "toan7-gk2de4",
+    "lid": "Toan7_GK2De4",
+    "k": "de",
+    "so": "4",
+    "t": "Giữa học kì 2 – Đề 4"
+   },
+   {
+    "s": "toan7-gk2de5",
+    "lid": "Toan7_GK2De5",
+    "k": "de",
+    "so": "5",
+    "t": "Giữa học kì 2 – Đề 5"
+   },
+   {
+    "s": "toan7-bai29",
+    "lid": "Toan7_Bai29",
+    "k": "bai",
+    "so": 29,
+    "t": "Bài 29. Làm quen với biến cố"
+   },
+   {
+    "s": "toan7-bai30",
+    "lid": "Toan7_Bai30",
+    "k": "bai",
+    "so": 30,
+    "t": "Bài 30. Làm quen với xác suất của biến cố"
+   },
+   {
+    "s": "toan7-ontap08",
+    "lid": "Toan7_OnTap08",
+    "k": "bai",
+    "so": 8,
+    "nh": "ÔT",
+    "t": "Ôn tập chương VIII. Làm quen với biến cố và xác suất của biến cố"
+   },
+   {
+    "s": "toan7-bai31",
+    "lid": "Toan7_Bai31",
+    "k": "bai",
+    "so": 31,
+    "t": "Bài 31. Quan hệ giữa góc và cạnh đối diện trong một tam giác"
+   },
+   {
+    "s": "toan7-bai32",
+    "lid": "Toan7_Bai32",
+    "k": "bai",
+    "so": 32,
+    "t": "Bài 32. Quan hệ giữa đường vuông góc và đường xiên"
+   },
+   {
+    "s": "toan7-bai33",
+    "lid": "Toan7_Bai33",
+    "k": "bai",
+    "so": 33,
+    "t": "Bài 33. Quan hệ giữa ba cạnh của một tam giác"
+   },
+   {
+    "s": "toan7-bai34",
+    "lid": "Toan7_Bai34",
+    "k": "bai",
+    "so": 34,
+    "t": "Bài 34. Sự đồng quy của ba đường trung tuyến, ba đường phân giác trong một tam giác"
+   },
+   {
+    "s": "toan7-bai35",
+    "lid": "Toan7_Bai35",
+    "k": "bai",
+    "so": 35,
+    "t": "Bài 35. Sự đồng quy của ba đường trung trực, ba đường cao trong một tam giác"
+   },
+   {
+    "s": "toan7-ontap09",
+    "lid": "Toan7_OnTap09",
+    "k": "bai",
+    "so": 9,
+    "nh": "ÔT",
+    "t": "Ôn tập chương IX. Quan hệ giữa các yếu tố trong một tam giác"
+   },
+   {
+    "s": "toan7-bai36",
+    "lid": "Toan7_Bai36",
+    "k": "bai",
+    "so": 36,
+    "t": "Bài 36. Hình hộp chữ nhật và hình lập phương"
+   },
+   {
+    "s": "toan7-bai37",
+    "lid": "Toan7_Bai37",
+    "k": "bai",
+    "so": 37,
+    "t": "Bài 37. Hình lăng trụ đứng tam giác và hình lăng trụ đứng tứ giác"
+   },
+   {
+    "s": "toan7-ontap10",
+    "lid": "Toan7_OnTap10",
+    "k": "bai",
+    "so": 10,
+    "nh": "ÔT",
+    "t": "Ôn tập chương X. Một số hình khối trong thực tiễn"
+   },
+   {
+    "k": "on",
+    "t": "Ôn tập cuối năm"
+   },
+   {
+    "s": "toan7-cnde1",
+    "lid": "Toan7_CNDe1",
+    "k": "de",
+    "so": "1",
+    "t": "Cuối năm – Đề 1"
+   },
+   {
+    "s": "toan7-cnde2",
+    "lid": "Toan7_CNDe2",
+    "k": "de",
+    "so": "2",
+    "t": "Cuối năm – Đề 2"
+   },
+   {
+    "s": "toan7-cnde3",
+    "lid": "Toan7_CNDe3",
+    "k": "de",
+    "so": "3",
+    "t": "Cuối năm – Đề 3"
+   },
+   {
+    "s": "toan7-cnde4",
+    "lid": "Toan7_CNDe4",
+    "k": "de",
+    "so": "4",
+    "t": "Cuối năm – Đề 4"
+   },
+   {
+    "s": "toan7-cnde5",
+    "lid": "Toan7_CNDe5",
+    "k": "de",
+    "so": "5",
+    "t": "Cuối năm – Đề 5"
+   }
+  ],
+  "tenrieng": 1
+ },
+ {
+  "ma": "nguvan7",
+  "ten": "Ngữ văn 7",
+  "hinh": "nv7",
+  "lop": 7,
+  "goc": "../dongocthanhdo-thcs-thpt/",
+  "ds": [
+   {
+    "s": "nguvan7-bai04",
+    "lid": "NguVan7_Bai04",
+    "k": "bai",
+    "so": 4,
+    "t": "Bài 4. Giai điệu đất nước"
+   },
+   {
+    "k": "on",
+    "t": "Ôn tập cuối học kì 1"
+   },
+   {
+    "s": "nguvan7-ck1de1",
+    "lid": "NguVan7_CK1De1",
+    "k": "de",
+    "so": "1",
+    "t": "Cuối học kì 1 – Đề 1"
+   }
+  ],
+  "tenrieng": 1
+ },
+ {
+  "ma": "tienganh7",
+  "ten": "Tiếng Anh 7",
+  "hinh": "ta7",
+  "lop": 7,
+  "goc": "../dongocthanhdo-thcs-thpt/",
+  "ds": [
+   {
+    "k": "khoi",
+    "t": "Học kì 1"
+   },
+   {
+    "s": "tienganh7-bai01",
+    "lid": "TiengAnh7_Bai01",
+    "k": "bai",
+    "so": 1,
+    "t": "Unit 1. Hobbies (Phiếu 1)"
+   },
+   {
+    "s": "tienganh7-bai02",
+    "lid": "TiengAnh7_Bai02",
+    "k": "bai",
+    "so": 2,
+    "t": "Unit 1. Hobbies (Phiếu 2)"
+   },
+   {
+    "s": "tienganh7-bai13",
+    "lid": "TiengAnh7_Bai13",
+    "k": "bai",
+    "so": 13,
+    "t": "Unit 1. Hobbies (Phiếu 3 – Ôn tập)"
+   },
+   {
+    "s": "tienganh7-bai03",
+    "lid": "TiengAnh7_Bai03",
+    "k": "bai",
+    "so": 3,
+    "t": "Unit 2. Healthy living (Phiếu 1)"
+   },
+   {
+    "s": "tienganh7-bai04",
+    "lid": "TiengAnh7_Bai04",
+    "k": "bai",
+    "so": 4,
+    "t": "Unit 2. Healthy living (Phiếu 2)"
+   },
+   {
+    "s": "tienganh7-bai14",
+    "lid": "TiengAnh7_Bai14",
+    "k": "bai",
+    "so": 14,
+    "t": "Unit 2. Healthy living (Phiếu 3 – Ôn tập)"
+   },
+   {
+    "s": "tienganh7-bai05",
+    "lid": "TiengAnh7_Bai05",
+    "k": "bai",
+    "so": 5,
+    "t": "Unit 3. Community service (Phiếu 1)"
+   },
+   {
+    "s": "tienganh7-bai06",
+    "lid": "TiengAnh7_Bai06",
+    "k": "bai",
+    "so": 6,
+    "t": "Unit 3. Community service (Phiếu 2)"
+   },
+   {
+    "s": "tienganh7-bai15",
+    "lid": "TiengAnh7_Bai15",
+    "k": "bai",
+    "so": 15,
+    "t": "Unit 3. Community service (Phiếu 3 – Ôn tập)"
+   },
+   {
+    "s": "tienganh7-bai19",
+    "lid": "TiengAnh7_Bai19",
+    "k": "bai",
+    "so": 19,
+    "t": "Review 1 (Unit 1–3)"
+   },
+   {
+    "s": "tienganh7-bai07",
+    "lid": "TiengAnh7_Bai07",
+    "k": "bai",
+    "so": 7,
+    "t": "Unit 4. Music and arts (Phiếu 1)"
+   },
+   {
+    "s": "tienganh7-bai08",
+    "lid": "TiengAnh7_Bai08",
+    "k": "bai",
+    "so": 8,
+    "t": "Unit 4. Music and arts (Phiếu 2)"
+   },
+   {
+    "s": "tienganh7-bai16",
+    "lid": "TiengAnh7_Bai16",
+    "k": "bai",
+    "so": 16,
+    "t": "Unit 4. Music and arts (Phiếu 3 – Ôn tập)"
+   },
+   {
+    "s": "tienganh7-bai09",
+    "lid": "TiengAnh7_Bai09",
+    "k": "bai",
+    "so": 9,
+    "t": "Unit 5. Food and drink (Phiếu 1)"
+   },
+   {
+    "s": "tienganh7-bai10",
+    "lid": "TiengAnh7_Bai10",
+    "k": "bai",
+    "so": 10,
+    "t": "Unit 5. Food and drink (Phiếu 2)"
+   },
+   {
+    "s": "tienganh7-bai17",
+    "lid": "TiengAnh7_Bai17",
+    "k": "bai",
+    "so": 17,
+    "t": "Unit 5. Food and drink (Phiếu 3 – Ôn tập)"
+   },
+   {
+    "s": "tienganh7-bai11",
+    "lid": "TiengAnh7_Bai11",
+    "k": "bai",
+    "so": 11,
+    "t": "Unit 6. A visit to a school (Phiếu 1)"
+   },
+   {
+    "s": "tienganh7-bai12",
+    "lid": "TiengAnh7_Bai12",
+    "k": "bai",
+    "so": 12,
+    "t": "Unit 6. A visit to a school (Phiếu 2)"
+   },
+   {
+    "s": "tienganh7-bai18",
+    "lid": "TiengAnh7_Bai18",
+    "k": "bai",
+    "so": 18,
+    "t": "Unit 6. A visit to a school (Phiếu 3 – Ôn tập)"
+   },
+   {
+    "s": "tienganh7-bai20",
+    "lid": "TiengAnh7_Bai20",
+    "k": "bai",
+    "so": 20,
+    "t": "Review 2 (Unit 4–6)"
+   },
+   {
+    "k": "khoi",
+    "t": "Học kì 2"
+   },
+   {
+    "s": "tienganh7-bai21",
+    "lid": "TiengAnh7_Bai21",
+    "k": "bai",
+    "so": 21,
+    "t": "Unit 7. Traffic (Phiếu 1)"
+   },
+   {
+    "s": "tienganh7-bai22",
+    "lid": "TiengAnh7_Bai22",
+    "k": "bai",
+    "so": 22,
+    "t": "Unit 7. Traffic (Phiếu 2)"
+   },
+   {
+    "s": "tienganh7-bai33",
+    "lid": "TiengAnh7_Bai33",
+    "k": "bai",
+    "so": 33,
+    "t": "Unit 7. Traffic (Phiếu 3 – Ôn tập)"
+   },
+   {
+    "s": "tienganh7-bai23",
+    "lid": "TiengAnh7_Bai23",
+    "k": "bai",
+    "so": 23,
+    "t": "Unit 8. Films (Phiếu 1)"
+   },
+   {
+    "s": "tienganh7-bai24",
+    "lid": "TiengAnh7_Bai24",
+    "k": "bai",
+    "so": 24,
+    "t": "Unit 8. Films (Phiếu 2)"
+   },
+   {
+    "s": "tienganh7-bai34",
+    "lid": "TiengAnh7_Bai34",
+    "k": "bai",
+    "so": 34,
+    "t": "Unit 8. Films (Phiếu 3 – Ôn tập)"
+   },
+   {
+    "s": "tienganh7-bai25",
+    "lid": "TiengAnh7_Bai25",
+    "k": "bai",
+    "so": 25,
+    "t": "Unit 9. Festivals around the world (Phiếu 1)"
+   },
+   {
+    "s": "tienganh7-bai26",
+    "lid": "TiengAnh7_Bai26",
+    "k": "bai",
+    "so": 26,
+    "t": "Unit 9. Festivals around the world (Phiếu 2)"
+   },
+   {
+    "s": "tienganh7-bai35",
+    "lid": "TiengAnh7_Bai35",
+    "k": "bai",
+    "so": 35,
+    "t": "Unit 9. Festivals around the world (Phiếu 3 – Ôn tập)"
+   },
+   {
+    "s": "tienganh7-bai39",
+    "lid": "TiengAnh7_Bai39",
+    "k": "bai",
+    "so": 39,
+    "t": "Review 3 (Unit 7–9)"
+   },
+   {
+    "s": "tienganh7-bai27",
+    "lid": "TiengAnh7_Bai27",
+    "k": "bai",
+    "so": 27,
+    "t": "Unit 10. Energy sources (Phiếu 1)"
+   },
+   {
+    "s": "tienganh7-bai28",
+    "lid": "TiengAnh7_Bai28",
+    "k": "bai",
+    "so": 28,
+    "t": "Unit 10. Energy sources (Phiếu 2)"
+   },
+   {
+    "s": "tienganh7-bai36",
+    "lid": "TiengAnh7_Bai36",
+    "k": "bai",
+    "so": 36,
+    "t": "Unit 10. Energy sources (Phiếu 3 – Ôn tập)"
+   },
+   {
+    "s": "tienganh7-bai29",
+    "lid": "TiengAnh7_Bai29",
+    "k": "bai",
+    "so": 29,
+    "t": "Unit 11. Travelling in the future (Phiếu 1)"
+   },
+   {
+    "s": "tienganh7-bai30",
+    "lid": "TiengAnh7_Bai30",
+    "k": "bai",
+    "so": 30,
+    "t": "Unit 11. Travelling in the future (Phiếu 2)"
+   },
+   {
+    "s": "tienganh7-bai37",
+    "lid": "TiengAnh7_Bai37",
+    "k": "bai",
+    "so": 37,
+    "t": "Unit 11. Travelling in the future (Phiếu 3 – Ôn tập)"
+   },
+   {
+    "s": "tienganh7-bai31",
+    "lid": "TiengAnh7_Bai31",
+    "k": "bai",
+    "so": 31,
+    "t": "Unit 12. English-speaking countries (Phiếu 1)"
+   },
+   {
+    "s": "tienganh7-bai32",
+    "lid": "TiengAnh7_Bai32",
+    "k": "bai",
+    "so": 32,
+    "t": "Unit 12. English-speaking countries (Phiếu 2)"
+   },
+   {
+    "s": "tienganh7-bai38",
+    "lid": "TiengAnh7_Bai38",
+    "k": "bai",
+    "so": 38,
+    "t": "Unit 12. English-speaking countries (Phiếu 3 – Ôn tập)"
+   },
+   {
+    "s": "tienganh7-bai40",
+    "lid": "TiengAnh7_Bai40",
+    "k": "bai",
+    "so": 40,
+    "t": "Review 4 (Unit 10–12)"
+   }
+  ],
+  "tenrieng": 1
+ },
+ {
+  "ma": "toan8",
+  "ten": "Toán 8",
+  "hinh": "toan8",
+  "lop": 8,
+  "goc": "../dongocthanhdo-thcs-thpt/",
+  "ds": [
+   {
+    "s": "toan8-bai15",
+    "lid": "Toan8_Bai15",
+    "k": "bai",
+    "so": 15,
+    "t": "Bài 15. Định lí Thalès trong tam giác"
+   },
+   {
+    "k": "on",
+    "t": "Ôn tập cuối học kì 1"
+   },
+   {
+    "s": "toan8-ck1de1",
+    "lid": "Toan8_CK1De1",
+    "k": "de",
+    "so": "1",
+    "t": "Cuối học kì 1 – Đề 1"
+   }
+  ],
+  "tenrieng": 1
+ },
+ {
+  "ma": "nguvan8",
+  "ten": "Ngữ văn 8",
+  "hinh": "nv8",
+  "lop": 8,
+  "goc": "../dongocthanhdo-thcs-thpt/",
+  "ds": [
+   {
+    "k": "khoi",
+    "t": "Học kì 1"
+   },
+   {
+    "k": "on",
+    "t": "Ôn tập giữa học kì 1"
+   },
+   {
+    "s": "nguvan8-gk1de1",
+    "lid": "NguVan8_GK1De1",
+    "k": "de",
+    "so": "1",
+    "t": "Giữa học kì 1 – Đề 1"
+   },
+   {
+    "s": "nguvan8-gk1de2",
+    "lid": "NguVan8_GK1De2",
+    "k": "de",
+    "so": "2",
+    "t": "Giữa học kì 1 – Đề 2"
+   },
+   {
+    "s": "nguvan8-gk1de3",
+    "lid": "NguVan8_GK1De3",
+    "k": "de",
+    "so": "3",
+    "t": "Giữa học kì 1 – Đề 3"
+   },
+   {
+    "s": "nguvan8-gk1de4",
+    "lid": "NguVan8_GK1De4",
+    "k": "de",
+    "so": "4",
+    "t": "Giữa học kì 1 – Đề 4"
+   },
+   {
+    "s": "nguvan8-gk1de5",
+    "lid": "NguVan8_GK1De5",
+    "k": "de",
+    "so": "5",
+    "t": "Giữa học kì 1 – Đề 5"
+   },
+   {
+    "s": "nguvan8-bai04",
+    "lid": "NguVan8_Bai04",
+    "k": "bai",
+    "so": 4,
+    "t": "Bài 4. Tiếng cười trào phúng trong thơ"
+   },
+   {
+    "k": "on",
+    "t": "Ôn tập cuối học kì 1"
+   },
+   {
+    "s": "nguvan8-ck1de1",
+    "lid": "NguVan8_CK1De1",
+    "k": "de",
+    "so": "1",
+    "t": "Cuối học kì 1 – Đề 1"
+   },
+   {
+    "s": "nguvan8-ck1de2",
+    "lid": "NguVan8_CK1De2",
+    "k": "de",
+    "so": "2",
+    "t": "Cuối học kì 1 – Đề 2"
+   },
+   {
+    "s": "nguvan8-ck1de3",
+    "lid": "NguVan8_CK1De3",
+    "k": "de",
+    "so": "3",
+    "t": "Cuối học kì 1 – Đề 3"
+   },
+   {
+    "s": "nguvan8-ck1de4",
+    "lid": "NguVan8_CK1De4",
+    "k": "de",
+    "so": "4",
+    "t": "Cuối học kì 1 – Đề 4"
+   },
+   {
+    "s": "nguvan8-ck1de5",
+    "lid": "NguVan8_CK1De5",
+    "k": "de",
+    "so": "5",
+    "t": "Cuối học kì 1 – Đề 5"
+   },
+   {
+    "s": "nguvan8-ck1de6",
+    "lid": "NguVan8_CK1De6",
+    "k": "de",
+    "so": "6",
+    "t": "Cuối học kì 1 – Đề 6"
+   },
+   {
+    "s": "nguvan8-ck1de7",
+    "lid": "NguVan8_CK1De7",
+    "k": "de",
+    "so": "7",
+    "t": "Cuối học kì 1 – Đề 7"
+   },
+   {
+    "k": "khoi",
+    "t": "Học kì 2"
+   },
+   {
+    "k": "on",
+    "t": "Ôn tập giữa học kì 2"
+   },
+   {
+    "s": "nguvan8-gk2de1",
+    "lid": "NguVan8_GK2De1",
+    "k": "de",
+    "so": "1",
+    "t": "Giữa học kì 2 – Đề 1"
+   },
+   {
+    "s": "nguvan8-gk2de2",
+    "lid": "NguVan8_GK2De2",
+    "k": "de",
+    "so": "2",
+    "t": "Giữa học kì 2 – Đề 2"
+   },
+   {
+    "s": "nguvan8-gk2de3",
+    "lid": "NguVan8_GK2De3",
+    "k": "de",
+    "so": "3",
+    "t": "Giữa học kì 2 – Đề 3"
+   },
+   {
+    "s": "nguvan8-gk2de4",
+    "lid": "NguVan8_GK2De4",
+    "k": "de",
+    "so": "4",
+    "t": "Giữa học kì 2 – Đề 4"
+   },
+   {
+    "s": "nguvan8-gk2de5",
+    "lid": "NguVan8_GK2De5",
+    "k": "de",
+    "so": "5",
+    "t": "Giữa học kì 2 – Đề 5"
+   },
+   {
+    "k": "on",
+    "t": "Ôn tập cuối năm"
+   },
+   {
+    "s": "nguvan8-cnde1",
+    "lid": "NguVan8_CNDe1",
+    "k": "de",
+    "so": "1",
+    "t": "Cuối năm – Đề 1"
+   },
+   {
+    "s": "nguvan8-cnde2",
+    "lid": "NguVan8_CNDe2",
+    "k": "de",
+    "so": "2",
+    "t": "Cuối năm – Đề 2"
+   },
+   {
+    "s": "nguvan8-cnde3",
+    "lid": "NguVan8_CNDe3",
+    "k": "de",
+    "so": "3",
+    "t": "Cuối năm – Đề 3"
+   },
+   {
+    "s": "nguvan8-cnde4",
+    "lid": "NguVan8_CNDe4",
+    "k": "de",
+    "so": "4",
+    "t": "Cuối năm – Đề 4"
+   },
+   {
+    "s": "nguvan8-cnde5",
+    "lid": "NguVan8_CNDe5",
+    "k": "de",
+    "so": "5",
+    "t": "Cuối năm – Đề 5"
+   }
+  ],
+  "tenrieng": 1
+ },
+ {
+  "ma": "tienganh8",
+  "ten": "Tiếng Anh 8",
+  "hinh": "ta8",
+  "lop": 8,
+  "goc": "../dongocthanhdo-thcs-thpt/",
+  "ds": [
+   {
+    "s": "tienganh8-unit06",
+    "lid": "TiengAnh8_Unit06",
+    "k": "bai",
+    "so": 6,
+    "nh": "U6",
+    "t": "Unit 6. Lifestyles"
+   },
+   {
+    "k": "on",
+    "t": "Ôn tập cuối học kì 1"
+   },
+   {
+    "s": "tienganh8-ck1de1",
+    "lid": "TiengAnh8_CK1De1",
+    "k": "de",
+    "so": "1",
+    "t": "Cuối học kì 1 – Đề 1"
+   }
+  ],
+  "tenrieng": 1
+ },
+ {
+  "ma": "toan9",
+  "ten": "Toán 9",
+  "hinh": "toan9",
+  "lop": 9,
+  "goc": "../dongocthanhdo-thcs-thpt/",
+  "ds": [
+   {
+    "s": "toan9-bai11",
+    "lid": "Toan9_Bai11",
+    "k": "bai",
+    "so": 11,
+    "t": "Bài 11. Tỉ số lượng giác của góc nhọn"
+   },
+   {
+    "k": "on",
+    "t": "Ôn tập cuối học kì 1"
+   },
+   {
+    "s": "toan9-ck1de1",
+    "lid": "Toan9_CK1De1",
+    "k": "de",
+    "so": "1",
+    "t": "Cuối học kì 1 – Đề 1"
+   }
+  ],
+  "tenrieng": 1
+ },
+ {
+  "ma": "nguvan9",
+  "ten": "Ngữ văn 9",
+  "hinh": "nv9",
+  "lop": 9,
+  "goc": "../dongocthanhdo-thcs-thpt/",
+  "ds": [
+   {
+    "k": "khoi",
+    "t": "Học kì 1"
+   },
+   {
+    "k": "on",
+    "t": "Ôn tập giữa học kì 1"
+   },
+   {
+    "s": "nguvan9-gk1de1",
+    "lid": "NguVan9_GK1De1",
+    "k": "de",
+    "so": "1",
+    "t": "Giữa học kì 1 – Đề 1"
+   },
+   {
+    "s": "nguvan9-gk1de2",
+    "lid": "NguVan9_GK1De2",
+    "k": "de",
+    "so": "2",
+    "t": "Giữa học kì 1 – Đề 2"
+   },
+   {
+    "s": "nguvan9-gk1de3",
+    "lid": "NguVan9_GK1De3",
+    "k": "de",
+    "so": "3",
+    "t": "Giữa học kì 1 – Đề 3"
+   },
+   {
+    "s": "nguvan9-gk1de4",
+    "lid": "NguVan9_GK1De4",
+    "k": "de",
+    "so": "4",
+    "t": "Giữa học kì 1 – Đề 4"
+   },
+   {
+    "s": "nguvan9-gk1de5",
+    "lid": "NguVan9_GK1De5",
+    "k": "de",
+    "so": "5",
+    "t": "Giữa học kì 1 – Đề 5"
+   },
+   {
+    "s": "nguvan9-bai05cungco",
+    "lid": "NguVan9_Bai5CungCo",
+    "k": "bai",
+    "so": 5,
+    "t": "Phiếu củng cố, mở rộng – Bài 5: Đối diện với nỗi đau"
+   },
+   {
+    "k": "on",
+    "t": "Ôn tập cuối học kì 1"
+   },
+   {
+    "s": "nguvan9-ck1de1",
+    "lid": "NguVan9_CK1De1",
+    "k": "de",
+    "so": "1",
+    "t": "Cuối học kì 1 – Đề 1"
+   },
+   {
+    "s": "nguvan9-ck1de2",
+    "lid": "NguVan9_CK1De2",
+    "k": "de",
+    "so": "2",
+    "t": "Cuối học kì 1 – Đề 2"
+   },
+   {
+    "s": "nguvan9-ck1de3",
+    "lid": "NguVan9_CK1De3",
+    "k": "de",
+    "so": "3",
+    "t": "Cuối học kì 1 – Đề 3"
+   },
+   {
+    "s": "nguvan9-ck1de4",
+    "lid": "NguVan9_CK1De4",
+    "k": "de",
+    "so": "4",
+    "t": "Cuối học kì 1 – Đề 4"
+   },
+   {
+    "s": "nguvan9-ck1de5",
+    "lid": "NguVan9_CK1De5",
+    "k": "de",
+    "so": "5",
+    "t": "Cuối học kì 1 – Đề 5"
+   },
+   {
+    "k": "khoi",
+    "t": "Học kì 2"
+   },
+   {
+    "k": "on",
+    "t": "Ôn tập giữa học kì 2"
+   },
+   {
+    "s": "nguvan9-gk2de1",
+    "lid": "NguVan9_GK2De1",
+    "k": "de",
+    "so": "1",
+    "t": "Giữa học kì 2 – Đề 1"
+   },
+   {
+    "s": "nguvan9-gk2de2",
+    "lid": "NguVan9_GK2De2",
+    "k": "de",
+    "so": "2",
+    "t": "Giữa học kì 2 – Đề 2"
+   },
+   {
+    "s": "nguvan9-gk2de3",
+    "lid": "NguVan9_GK2De3",
+    "k": "de",
+    "so": "3",
+    "t": "Giữa học kì 2 – Đề 3"
+   },
+   {
+    "s": "nguvan9-gk2de4",
+    "lid": "NguVan9_GK2De4",
+    "k": "de",
+    "so": "4",
+    "t": "Giữa học kì 2 – Đề 4"
+   },
+   {
+    "s": "nguvan9-gk2de5",
+    "lid": "NguVan9_GK2De5",
+    "k": "de",
+    "so": "5",
+    "t": "Giữa học kì 2 – Đề 5"
+   },
+   {
+    "k": "on",
+    "t": "Ôn tập cuối năm"
+   },
+   {
+    "s": "nguvan9-cnde1",
+    "lid": "NguVan9_CNDe1",
+    "k": "de",
+    "so": "1",
+    "t": "Cuối năm – Đề 1"
+   },
+   {
+    "s": "nguvan9-cnde2",
+    "lid": "NguVan9_CNDe2",
+    "k": "de",
+    "so": "2",
+    "t": "Cuối năm – Đề 2"
+   },
+   {
+    "s": "nguvan9-cnde3",
+    "lid": "NguVan9_CNDe3",
+    "k": "de",
+    "so": "3",
+    "t": "Cuối năm – Đề 3"
+   },
+   {
+    "s": "nguvan9-cnde4",
+    "lid": "NguVan9_CNDe4",
+    "k": "de",
+    "so": "4",
+    "t": "Cuối năm – Đề 4"
+   },
+   {
+    "s": "nguvan9-cnde5",
+    "lid": "NguVan9_CNDe5",
+    "k": "de",
+    "so": "5",
+    "t": "Cuối năm – Đề 5"
+   }
+  ],
+  "tenrieng": 1
+ },
+ {
+  "ma": "tienganh9",
+  "ten": "Tiếng Anh 9",
+  "hinh": "ta9",
+  "lop": 9,
+  "goc": "../dongocthanhdo-thcs-thpt/",
+  "ds": [
+   {
+    "s": "tienganh9-unit04",
+    "lid": "TiengAnh9_Unit04",
+    "k": "bai",
+    "so": 4,
+    "nh": "U4",
+    "t": "Unit 4. Remembering the past"
+   },
+   {
+    "s": "tienganh9-unit04-vao10",
+    "lid": "TiengAnh9_Unit04_Vao10",
+    "k": "bai",
+    "so": 4,
+    "nh": "Vào 10",
+    "t": "Unit 4. Remembering the past – đề cấu trúc thi vào lớp 10"
+   }
+  ],
+  "tenrieng": 1
+ },
+ {
+  "ma": "khtn9",
+  "ten": "Khoa học tự nhiên 9",
+  "hinh": "kh9",
+  "lop": 9,
+  "goc": "../dongocthanhdo-thcs-thpt/",
+  "ds": [
+   {
+    "s": "khtn9-bai08",
+    "lid": "KHTN9_Bai08",
+    "k": "bai",
+    "so": 8,
+    "t": "Bài 8. Thấu kính"
+   },
+   {
+    "s": "khtn9-bai19",
+    "lid": "KHTN9_Bai19",
+    "k": "bai",
+    "so": 19,
+    "t": "Bài 19. Dãy hoạt động hoá học"
+   },
+   {
+    "s": "khtn9-bai37",
+    "lid": "KHTN9_Bai37",
+    "k": "bai",
+    "so": 37,
+    "t": "Bài 37. Các quy luật di truyền của Mendel"
+   }
+  ],
+  "tenrieng": 1
+ },
+ {
+  "ma": "toan10",
+  "ten": "Toán 10",
+  "hinh": "toan10",
+  "lop": 10,
+  "goc": "../dongocthanhdo-thcs-thpt/",
+  "ds": [
+   {
+    "s": "toan10-bai10",
+    "lid": "Toan10_Bai10",
+    "k": "bai",
+    "so": 10,
+    "t": "Bài 10. Vectơ trong mặt phẳng toạ độ"
+   },
+   {
+    "k": "on",
+    "t": "Ôn tập cuối học kì 1"
+   },
+   {
+    "s": "toan10-ck1de1",
+    "lid": "Toan10_CK1De1",
+    "k": "de",
+    "so": "1",
+    "t": "Cuối học kì 1 – Đề 1"
+   }
+  ],
+  "tenrieng": 1
+ },
+ {
+  "ma": "nguvan10",
+  "ten": "Ngữ văn 10",
+  "hinh": "nv10",
+  "lop": 10,
+  "goc": "../dongocthanhdo-thcs-thpt/",
+  "ds": [
+   {
+    "s": "nguvan10-bai04",
+    "lid": "NguVan10_Bai04",
+    "k": "bai",
+    "so": 4,
+    "t": "Bài 4. Sức sống của sử thi"
+   },
+   {
+    "k": "on",
+    "t": "Ôn tập cuối học kì 1"
+   },
+   {
+    "s": "nguvan10-ck1de1",
+    "lid": "NguVan10_CK1De1",
+    "k": "de",
+    "so": "1",
+    "t": "Cuối học kì 1 – Đề 1"
+   }
+  ],
+  "tenrieng": 1
+ },
+ {
+  "ma": "tienganh10",
+  "ten": "Tiếng Anh 10",
+  "hinh": "ta10",
+  "lop": 10,
+  "goc": "../dongocthanhdo-thcs-thpt/",
+  "ds": [
+   {
+    "s": "tienganh10-unit05",
+    "lid": "TiengAnh10_Unit05",
+    "k": "bai",
+    "so": 5,
+    "nh": "U5",
+    "t": "Unit 5. Inventions"
+   },
+   {
+    "k": "on",
+    "t": "Ôn tập cuối học kì 1"
+   },
+   {
+    "s": "tienganh10-ck1de1",
+    "lid": "TiengAnh10_CK1De1",
+    "k": "de",
+    "so": "1",
+    "t": "Cuối học kì 1 – Đề 1"
+   }
+  ],
+  "tenrieng": 1
+ },
+ {
+  "ma": "vatli10",
+  "ten": "Vật lí 10",
+  "hinh": "vl10",
+  "lop": 10,
+  "goc": "../dongocthanhdo-thcs-thpt/",
+  "ds": [
+   {
+    "s": "vatli10-bai09",
+    "lid": "VatLi10_Bai09",
+    "k": "bai",
+    "so": 9,
+    "t": "Bài 9. Chuyển động thẳng biến đổi đều"
+   },
+   {
+    "s": "vatli10-bai09-thpt",
+    "lid": "VatLi10_Bai09_THPT",
+    "k": "bai",
+    "so": 9,
+    "nh": "THPT",
+    "t": "Bài 9. Chuyển động thẳng biến đổi đều – đề theo cấu trúc thi THPT"
+   }
+  ],
+  "tenrieng": 1
+ },
+ {
+  "ma": "toan11",
+  "ten": "Toán 11",
+  "hinh": "toan11",
+  "lop": 11,
+  "goc": "../dongocthanhdo-thcs-thpt/",
+  "ds": [
+   {
+    "k": "khoi",
+    "t": "Học kì 1"
+   },
+   {
+    "s": "toan11-bai01",
+    "lid": "Toan11_Bai01",
+    "k": "bai",
+    "so": 1,
+    "t": "Bài 1. Giá trị lượng giác của góc lượng giác"
+   },
+   {
+    "s": "toan11-bai02",
+    "lid": "Toan11_Bai02",
+    "k": "bai",
+    "so": 2,
+    "t": "Bài 2. Công thức lượng giác"
+   },
+   {
+    "s": "toan11-bai03",
+    "lid": "Toan11_Bai03",
+    "k": "bai",
+    "so": 3,
+    "t": "Bài 3. Hàm số lượng giác"
+   },
+   {
+    "s": "toan11-bai04",
+    "lid": "Toan11_Bai04",
+    "k": "bai",
+    "so": 4,
+    "t": "Bài 4. Phương trình lượng giác cơ bản"
+   },
+   {
+    "s": "toan11-bai05",
+    "lid": "Toan11_Bai05",
+    "k": "bai",
+    "so": 5,
+    "t": "Bài 5. Dãy số"
+   },
+   {
+    "s": "toan11-bai06",
+    "lid": "Toan11_Bai06",
+    "k": "bai",
+    "so": 6,
+    "t": "Bài 6. Cấp số cộng"
+   },
+   {
+    "s": "toan11-bai07",
+    "lid": "Toan11_Bai07",
+    "k": "bai",
+    "so": 7,
+    "t": "Bài 7. Cấp số nhân"
+   },
+   {
+    "s": "toan11-bai08",
+    "lid": "Toan11_Bai08",
+    "k": "bai",
+    "so": 8,
+    "t": "Bài 8. Mẫu số liệu ghép nhóm"
+   },
+   {
+    "s": "toan11-bai09",
+    "lid": "Toan11_Bai09",
+    "k": "bai",
+    "so": 9,
+    "t": "Bài 9. Các số đặc trưng đo xu thế trung tâm"
+   },
+   {
+    "k": "on",
+    "t": "Ôn tập giữa học kì 1"
+   },
+   {
+    "s": "toan11-gk1de1",
+    "lid": "Toan11_GK1De1",
+    "k": "de",
+    "so": "1",
+    "t": "Giữa học kì 1 – Đề 1"
+   },
+   {
+    "s": "toan11-gk1de2",
+    "lid": "Toan11_GK1De2",
+    "k": "de",
+    "so": "2",
+    "t": "Giữa học kì 1 – Đề 2"
+   },
+   {
+    "s": "toan11-gk1de3",
+    "lid": "Toan11_GK1De3",
+    "k": "de",
+    "so": "3",
+    "t": "Giữa học kì 1 – Đề 3"
+   },
+   {
+    "s": "toan11-gk1de4",
+    "lid": "Toan11_GK1De4",
+    "k": "de",
+    "so": "4",
+    "t": "Giữa học kì 1 – Đề 4"
+   },
+   {
+    "s": "toan11-gk1de5",
+    "lid": "Toan11_GK1De5",
+    "k": "de",
+    "so": "5",
+    "t": "Giữa học kì 1 – Đề 5"
+   },
+   {
+    "s": "toan11-gk1kt1",
+    "lid": "Toan11_GK1KT1",
+    "k": "de",
+    "so": "1",
+    "nh": "KT 1",
+    "t": "Kiểm tra 90 phút giữa học kì 1 – Đề 1"
+   },
+   {
+    "s": "toan11-gk1kt2",
+    "lid": "Toan11_GK1KT2",
+    "k": "de",
+    "so": "2",
+    "nh": "KT 2",
+    "t": "Kiểm tra 90 phút giữa học kì 1 – Đề 2"
+   },
+   {
+    "s": "toan11-bai10",
+    "lid": "Toan11_Bai10",
+    "k": "bai",
+    "so": 10,
+    "t": "Bài 10. Đường thẳng và mặt phẳng trong không gian"
+   },
+   {
+    "s": "toan11-bai11",
+    "lid": "Toan11_Bai11",
+    "k": "bai",
+    "so": 11,
+    "t": "Bài 11. Hai đường thẳng song song"
+   },
+   {
+    "s": "toan11-bai12",
+    "lid": "Toan11_Bai12",
+    "k": "bai",
+    "so": 12,
+    "t": "Bài 12. Đường thẳng và mặt phẳng song song"
+   },
+   {
+    "s": "toan11-bai13",
+    "lid": "Toan11_Bai13",
+    "k": "bai",
+    "so": 13,
+    "t": "Bài 13. Hai mặt phẳng song song"
+   },
+   {
+    "s": "toan11-bai14",
+    "lid": "Toan11_Bai14",
+    "k": "bai",
+    "so": 14,
+    "t": "Bài 14. Phép chiếu song song"
+   },
+   {
+    "s": "toan11-bai15",
+    "lid": "Toan11_Bai15",
+    "k": "bai",
+    "so": 15,
+    "t": "Bài 15. Giới hạn của dãy số"
+   },
+   {
+    "s": "toan11-bai16",
+    "lid": "Toan11_Bai16",
+    "k": "bai",
+    "so": 16,
+    "t": "Bài 16. Giới hạn của hàm số"
+   },
+   {
+    "s": "toan11-bai17",
+    "lid": "Toan11_Bai17",
+    "k": "bai",
+    "so": 17,
+    "t": "Bài 17. Hàm số liên tục"
+   },
+   {
+    "k": "on",
+    "t": "Ôn tập cuối học kì 1"
+   },
+   {
+    "s": "toan11-ck1de1",
+    "lid": "Toan11_CK1De1",
+    "k": "de",
+    "so": "1",
+    "t": "Cuối học kì 1 – Đề 1"
+   },
+   {
+    "s": "toan11-ck1de2",
+    "lid": "Toan11_CK1De2",
+    "k": "de",
+    "so": "2",
+    "t": "Cuối học kì 1 – Đề 2"
+   },
+   {
+    "s": "toan11-ck1de3",
+    "lid": "Toan11_CK1De3",
+    "k": "de",
+    "so": "3",
+    "t": "Cuối học kì 1 – Đề 3"
+   },
+   {
+    "s": "toan11-ck1de4",
+    "lid": "Toan11_CK1De4",
+    "k": "de",
+    "so": "4",
+    "t": "Cuối học kì 1 – Đề 4"
+   },
+   {
+    "s": "toan11-ck1de5",
+    "lid": "Toan11_CK1De5",
+    "k": "de",
+    "so": "5",
+    "t": "Cuối học kì 1 – Đề 5"
+   },
+   {
+    "s": "toan11-ck1kt1",
+    "lid": "Toan11_CK1KT1",
+    "k": "de",
+    "so": "1",
+    "nh": "KT 1",
+    "t": "Kiểm tra 90 phút cuối học kì 1 – Đề 1"
+   },
+   {
+    "s": "toan11-ck1kt2",
+    "lid": "Toan11_CK1KT2",
+    "k": "de",
+    "so": "2",
+    "nh": "KT 2",
+    "t": "Kiểm tra 90 phút cuối học kì 1 – Đề 2"
+   },
+   {
+    "k": "khoi",
+    "t": "Học kì 2"
+   },
+   {
+    "s": "toan11-bai18",
+    "lid": "Toan11_Bai18",
+    "k": "bai",
+    "so": 18,
+    "t": "Bài 18. Luỹ thừa với số mũ thực"
+   },
+   {
+    "s": "toan11-bai19",
+    "lid": "Toan11_Bai19",
+    "k": "bai",
+    "so": 19,
+    "t": "Bài 19. Lôgarit"
+   },
+   {
+    "s": "toan11-bai20",
+    "lid": "Toan11_Bai20",
+    "k": "bai",
+    "so": 20,
+    "t": "Bài 20. Hàm số mũ và hàm số lôgarit"
+   },
+   {
+    "s": "toan11-bai21",
+    "lid": "Toan11_Bai21",
+    "k": "bai",
+    "so": 21,
+    "t": "Bài 21. Phương trình, bất phương trình mũ và lôgarit"
+   },
+   {
+    "s": "toan11-bai22",
+    "lid": "Toan11_Bai22",
+    "k": "bai",
+    "so": 22,
+    "t": "Bài 22. Hai đường thẳng vuông góc"
+   },
+   {
+    "s": "toan11-bai23",
+    "lid": "Toan11_Bai23",
+    "k": "bai",
+    "so": 23,
+    "t": "Bài 23. Đường thẳng vuông góc với mặt phẳng"
+   },
+   {
+    "s": "toan11-bai24",
+    "lid": "Toan11_Bai24",
+    "k": "bai",
+    "so": 24,
+    "t": "Bài 24. Phép chiếu vuông góc. Góc giữa đường thẳng và mặt phẳng"
+   },
+   {
+    "s": "toan11-bai25",
+    "lid": "Toan11_Bai25",
+    "k": "bai",
+    "so": 25,
+    "t": "Bài 25. Hai mặt phẳng vuông góc"
+   },
+   {
+    "k": "on",
+    "t": "Ôn tập giữa học kì 2"
+   },
+   {
+    "s": "toan11-gk2de1",
+    "lid": "Toan11_GK2De1",
+    "k": "de",
+    "so": "1",
+    "t": "Giữa học kì 2 – Đề 1"
+   },
+   {
+    "s": "toan11-gk2de2",
+    "lid": "Toan11_GK2De2",
+    "k": "de",
+    "so": "2",
+    "t": "Giữa học kì 2 – Đề 2"
+   },
+   {
+    "s": "toan11-gk2de3",
+    "lid": "Toan11_GK2De3",
+    "k": "de",
+    "so": "3",
+    "t": "Giữa học kì 2 – Đề 3"
+   },
+   {
+    "s": "toan11-gk2de4",
+    "lid": "Toan11_GK2De4",
+    "k": "de",
+    "so": "4",
+    "t": "Giữa học kì 2 – Đề 4"
+   },
+   {
+    "s": "toan11-gk2de5",
+    "lid": "Toan11_GK2De5",
+    "k": "de",
+    "so": "5",
+    "t": "Giữa học kì 2 – Đề 5"
+   },
+   {
+    "s": "toan11-gk2kt1",
+    "lid": "Toan11_GK2KT1",
+    "k": "de",
+    "so": "1",
+    "nh": "KT 1",
+    "t": "Kiểm tra 90 phút giữa học kì 2 – Đề 1"
+   },
+   {
+    "s": "toan11-gk2kt2",
+    "lid": "Toan11_GK2KT2",
+    "k": "de",
+    "so": "2",
+    "nh": "KT 2",
+    "t": "Kiểm tra 90 phút giữa học kì 2 – Đề 2"
+   },
+   {
+    "s": "toan11-bai26",
+    "lid": "Toan11_Bai26",
+    "k": "bai",
+    "so": 26,
+    "t": "Bài 26. Khoảng cách"
+   },
+   {
+    "s": "toan11-bai27",
+    "lid": "Toan11_Bai27",
+    "k": "bai",
+    "so": 27,
+    "t": "Bài 27. Thể tích"
+   },
+   {
+    "s": "toan11-bai28",
+    "lid": "Toan11_Bai28",
+    "k": "bai",
+    "so": 28,
+    "t": "Bài 28. Biến cố hợp, biến cố giao, biến cố độc lập"
+   },
+   {
+    "s": "toan11-bai29",
+    "lid": "Toan11_Bai29",
+    "k": "bai",
+    "so": 29,
+    "t": "Bài 29. Công thức cộng xác suất"
+   },
+   {
+    "s": "toan11-bai30",
+    "lid": "Toan11_Bai30",
+    "k": "bai",
+    "so": 30,
+    "t": "Bài 30. Công thức nhân xác suất cho hai biến cố độc lập"
+   },
+   {
+    "s": "toan11-bai31",
+    "lid": "Toan11_Bai31",
+    "k": "bai",
+    "so": 31,
+    "t": "Bài 31. Định nghĩa và ý nghĩa của đạo hàm"
+   },
+   {
+    "s": "toan11-bai32",
+    "lid": "Toan11_Bai32",
+    "k": "bai",
+    "so": 32,
+    "t": "Bài 32. Các quy tắc tính đạo hàm"
+   },
+   {
+    "s": "toan11-bai33",
+    "lid": "Toan11_Bai33",
+    "k": "bai",
+    "so": 33,
+    "t": "Bài 33. Đạo hàm cấp hai"
+   },
+   {
+    "k": "on",
+    "t": "Ôn tập cuối năm"
+   },
+   {
+    "s": "toan11-cnde1",
+    "lid": "Toan11_CNDe1",
+    "k": "de",
+    "so": "1",
+    "t": "Cuối năm – Đề 1"
+   },
+   {
+    "s": "toan11-cnde2",
+    "lid": "Toan11_CNDe2",
+    "k": "de",
+    "so": "2",
+    "t": "Cuối năm – Đề 2"
+   },
+   {
+    "s": "toan11-cnde3",
+    "lid": "Toan11_CNDe3",
+    "k": "de",
+    "so": "3",
+    "t": "Cuối năm – Đề 3"
+   },
+   {
+    "s": "toan11-cnde4",
+    "lid": "Toan11_CNDe4",
+    "k": "de",
+    "so": "4",
+    "t": "Cuối năm – Đề 4"
+   },
+   {
+    "s": "toan11-cnde5",
+    "lid": "Toan11_CNDe5",
+    "k": "de",
+    "so": "5",
+    "t": "Cuối năm – Đề 5"
+   },
+   {
+    "s": "toan11-cnkt1",
+    "lid": "Toan11_CNKT1",
+    "k": "de",
+    "so": "1",
+    "nh": "KT 1",
+    "t": "Kiểm tra 90 phút cuối năm – Đề 1"
+   },
+   {
+    "s": "toan11-cnkt2",
+    "lid": "Toan11_CNKT2",
+    "k": "de",
+    "so": "2",
+    "nh": "KT 2",
+    "t": "Kiểm tra 90 phút cuối năm – Đề 2"
+   }
+  ],
+  "tenrieng": 1
+ },
+ {
+  "ma": "nguvan11",
+  "ten": "Ngữ văn 11",
+  "hinh": "nv11",
+  "lop": 11,
+  "goc": "../dongocthanhdo-thcs-thpt/",
+  "ds": [
+   {
+    "s": "nguvan11-bai04",
+    "lid": "NguVan11_Bai04",
+    "k": "bai",
+    "so": 4,
+    "t": "Bài 4. Tự sự trong truyện thơ dân gian và trong thơ trữ tình"
+   },
+   {
+    "k": "on",
+    "t": "Ôn tập cuối học kì 1"
+   },
+   {
+    "s": "nguvan11-ck1de1",
+    "lid": "NguVan11_CK1De1",
+    "k": "de",
+    "so": "1",
+    "t": "Cuối học kì 1 – Đề 1"
+   }
+  ],
+  "tenrieng": 1
+ },
+ {
+  "ma": "tienganh11",
+  "ten": "Tiếng Anh 11",
+  "hinh": "ta11",
+  "lop": 11,
+  "goc": "../dongocthanhdo-thcs-thpt/",
+  "ds": [
+   {
+    "s": "tienganh11-unit05",
+    "lid": "TiengAnh11_Unit05",
+    "k": "bai",
+    "so": 5,
+    "nh": "U5",
+    "t": "Unit 5. Global warming"
+   },
+   {
+    "k": "on",
+    "t": "Ôn tập cuối học kì 1"
+   },
+   {
+    "s": "tienganh11-ck1de1",
+    "lid": "TiengAnh11_CK1De1",
+    "k": "de",
+    "so": "1",
+    "t": "Cuối học kì 1 – Đề 1"
+   }
+  ],
+  "tenrieng": 1
+ },
+ {
+  "ma": "sinhhoc11",
+  "ten": "Sinh học 11",
+  "hinh": "sh11",
+  "lop": 11,
+  "goc": "../dongocthanhdo-thcs-thpt/",
+  "ds": [
+   {
+    "k": "khoi",
+    "t": "Phiếu bài tập"
+   },
+   {
+    "s": "sinhhoc11-bai10",
+    "lid": "SinhHoc11_Bai10",
+    "k": "bai",
+    "so": 10,
+    "t": "Bài 10. Tuần hoàn ở động vật"
+   },
+   {
+    "s": "sinhhoc11-bai10-thpt",
+    "lid": "SinhHoc11_Bai10_THPT",
+    "k": "bai",
+    "so": 10,
+    "nh": "THPT",
+    "t": "Bài 10. Tuần hoàn ở động vật – đề theo cấu trúc thi THPT"
+   },
+   {
+    "k": "khoi",
+    "t": "Phiếu học trên lớp"
+   },
+   {
+    "s": "sinhhoc11-trenlop-bai01",
+    "lid": "SinhHoc11_TrenLop_Bai01",
+    "k": "bai",
+    "so": 1,
+    "t": "Bài 1. Khái quát về trao đổi chất và chuyển hoá năng lượng"
+   },
+   {
+    "s": "sinhhoc11-trenlop-bai02",
+    "lid": "SinhHoc11_TrenLop_Bai02",
+    "k": "bai",
+    "so": 2,
+    "t": "Bài 2. Trao đổi nước và khoáng ở thực vật"
+   },
+   {
+    "s": "sinhhoc11-trenlop-bai03",
+    "lid": "SinhHoc11_TrenLop_Bai03",
+    "k": "bai",
+    "so": 3,
+    "t": "Bài 3. Thực hành: Trao đổi nước và khoáng ở thực vật"
+   },
+   {
+    "s": "sinhhoc11-trenlop-bai04",
+    "lid": "SinhHoc11_TrenLop_Bai04",
+    "k": "bai",
+    "so": 4,
+    "t": "Bài 4. Quang hợp ở thực vật"
+   },
+   {
+    "s": "sinhhoc11-trenlop-bai05",
+    "lid": "SinhHoc11_TrenLop_Bai05",
+    "k": "bai",
+    "so": 5,
+    "t": "Bài 5. Thực hành: Quang hợp ở thực vật"
+   },
+   {
+    "s": "sinhhoc11-trenlop-bai06",
+    "lid": "SinhHoc11_TrenLop_Bai06",
+    "k": "bai",
+    "so": 6,
+    "t": "Bài 6. Hô hấp ở thực vật"
+   },
+   {
+    "s": "sinhhoc11-trenlop-bai07",
+    "lid": "SinhHoc11_TrenLop_Bai07",
+    "k": "bai",
+    "so": 7,
+    "t": "Bài 7. Thực hành: Hô hấp ở thực vật"
+   },
+   {
+    "s": "sinhhoc11-trenlop-bai08",
+    "lid": "SinhHoc11_TrenLop_Bai08",
+    "k": "bai",
+    "so": 8,
+    "t": "Bài 8. Dinh dưỡng và tiêu hoá ở động vật"
+   },
+   {
+    "s": "sinhhoc11-trenlop-bai09",
+    "lid": "SinhHoc11_TrenLop_Bai09",
+    "k": "bai",
+    "so": 9,
+    "t": "Bài 9. Hô hấp ở động vật"
+   },
+   {
+    "s": "sinhhoc11-trenlop-bai10",
+    "lid": "SinhHoc11_TrenLop_Bai10",
+    "k": "bai",
+    "so": 10,
+    "t": "Bài 10. Tuần hoàn ở động vật"
+   },
+   {
+    "s": "sinhhoc11-trenlop-bai11",
+    "lid": "SinhHoc11_TrenLop_Bai11",
+    "k": "bai",
+    "so": 11,
+    "t": "Bài 11. Thực hành: Một số thí nghiệm về hệ tuần hoàn"
+   },
+   {
+    "s": "sinhhoc11-trenlop-bai12",
+    "lid": "SinhHoc11_TrenLop_Bai12",
+    "k": "bai",
+    "so": 12,
+    "t": "Bài 12. Miễn dịch ở người và động vật"
+   },
+   {
+    "s": "sinhhoc11-trenlop-bai13",
+    "lid": "SinhHoc11_TrenLop_Bai13",
+    "k": "bai",
+    "so": 13,
+    "t": "Bài 13. Bài tiết và cân bằng nội môi"
+   }
+  ],
+  "tenrieng": 1
+ },
+ {
+  "ma": "toan12",
+  "ten": "Toán 12",
+  "hinh": "toan12",
+  "lop": 12,
+  "goc": "../dongocthanhdo-thcs-thpt/",
+  "ds": [
+   {
+    "k": "khoi",
+    "t": "Học kì 1"
+   },
+   {
+    "s": "toan12-bai01",
+    "lid": "Toan12_Bai01",
+    "k": "bai",
+    "so": 1,
+    "t": "Bài 1. Tính đơn điệu và cực trị của hàm số"
+   },
+   {
+    "s": "toan12-bai01-thpt",
+    "lid": "Toan12_Bai01_THPT",
+    "k": "bai",
+    "so": 1,
+    "nh": "THPT",
+    "t": "Bài 1. Tính đơn điệu và cực trị của hàm số – đề theo cấu trúc thi THPT"
+   },
+   {
+    "s": "toan12-bai02",
+    "lid": "Toan12_Bai02",
+    "k": "bai",
+    "so": 2,
+    "t": "Bài 2. Giá trị lớn nhất và giá trị nhỏ nhất của hàm số"
+   },
+   {
+    "s": "toan12-bai03",
+    "lid": "Toan12_Bai03",
+    "k": "bai",
+    "so": 3,
+    "t": "Bài 3. Đường tiệm cận của đồ thị hàm số"
+   },
+   {
+    "s": "toan12-bai04",
+    "lid": "Toan12_Bai04",
+    "k": "bai",
+    "so": 4,
+    "t": "Bài 4. Khảo sát sự biến thiên và vẽ đồ thị của hàm số"
+   },
+   {
+    "s": "toan12-bai05",
+    "lid": "Toan12_Bai05",
+    "k": "bai",
+    "so": 5,
+    "t": "Bài 5. Ứng dụng đạo hàm để giải quyết một số vấn đề liên quan đến thực tiễn"
+   },
+   {
+    "s": "toan12-bai06",
+    "lid": "Toan12_Bai06",
+    "k": "bai",
+    "so": 6,
+    "t": "Bài 6. Vectơ trong không gian"
+   },
+   {
+    "s": "toan12-bai07",
+    "lid": "Toan12_Bai07",
+    "k": "bai",
+    "so": 7,
+    "t": "Bài 7. Hệ trục toạ độ trong không gian"
+   },
+   {
+    "s": "toan12-bai08",
+    "lid": "Toan12_Bai08",
+    "k": "bai",
+    "so": 8,
+    "t": "Bài 8. Biểu thức toạ độ của các phép toán vectơ"
+   },
+   {
+    "k": "on",
+    "t": "Ôn tập giữa học kì 1"
+   },
+   {
+    "s": "toan12-gk1de1",
+    "lid": "Toan12_GK1De1",
+    "k": "de",
+    "so": "1",
+    "t": "Giữa học kì 1 – Đề 1"
+   },
+   {
+    "s": "toan12-gk1de2",
+    "lid": "Toan12_GK1De2",
+    "k": "de",
+    "so": "2",
+    "t": "Giữa học kì 1 – Đề 2"
+   },
+   {
+    "s": "toan12-gk1de3",
+    "lid": "Toan12_GK1De3",
+    "k": "de",
+    "so": "3",
+    "t": "Giữa học kì 1 – Đề 3"
+   },
+   {
+    "s": "toan12-gk1de4",
+    "lid": "Toan12_GK1De4",
+    "k": "de",
+    "so": "4",
+    "t": "Giữa học kì 1 – Đề 4"
+   },
+   {
+    "s": "toan12-gk1de5",
+    "lid": "Toan12_GK1De5",
+    "k": "de",
+    "so": "5",
+    "t": "Giữa học kì 1 – Đề 5"
+   },
+   {
+    "s": "toan12-gk1kt1",
+    "lid": "Toan12_GK1KT1",
+    "k": "de",
+    "so": "1",
+    "nh": "KT 1",
+    "t": "Kiểm tra 90 phút giữa học kì 1 – Đề 1"
+   },
+   {
+    "s": "toan12-gk1kt2",
+    "lid": "Toan12_GK1KT2",
+    "k": "de",
+    "so": "2",
+    "nh": "KT 2",
+    "t": "Kiểm tra 90 phút giữa học kì 1 – Đề 2"
+   },
+   {
+    "s": "toan12-bai09",
+    "lid": "Toan12_Bai09",
+    "k": "bai",
+    "so": 9,
+    "t": "Bài 9. Khoảng biến thiên và khoảng tứ phân vị"
+   },
+   {
+    "s": "toan12-bai10",
+    "lid": "Toan12_Bai10",
+    "k": "bai",
+    "so": 10,
+    "t": "Bài 10. Phương sai và độ lệch chuẩn"
+   },
+   {
+    "k": "on",
+    "t": "Ôn tập cuối học kì 1"
+   },
+   {
+    "s": "toan12-ck1de1",
+    "lid": "Toan12_CK1De1",
+    "k": "de",
+    "so": "1",
+    "t": "Cuối học kì 1 – Đề 1"
+   },
+   {
+    "s": "toan12-ck1de2",
+    "lid": "Toan12_CK1De2",
+    "k": "de",
+    "so": "2",
+    "t": "Cuối học kì 1 – Đề 2"
+   },
+   {
+    "s": "toan12-ck1de3",
+    "lid": "Toan12_CK1De3",
+    "k": "de",
+    "so": "3",
+    "t": "Cuối học kì 1 – Đề 3"
+   },
+   {
+    "s": "toan12-ck1de4",
+    "lid": "Toan12_CK1De4",
+    "k": "de",
+    "so": "4",
+    "t": "Cuối học kì 1 – Đề 4"
+   },
+   {
+    "s": "toan12-ck1de5",
+    "lid": "Toan12_CK1De5",
+    "k": "de",
+    "so": "5",
+    "t": "Cuối học kì 1 – Đề 5"
+   },
+   {
+    "s": "toan12-ck1kt1",
+    "lid": "Toan12_CK1KT1",
+    "k": "de",
+    "so": "1",
+    "nh": "KT 1",
+    "t": "Kiểm tra 90 phút cuối học kì 1 – Đề 1"
+   },
+   {
+    "s": "toan12-ck1kt2",
+    "lid": "Toan12_CK1KT2",
+    "k": "de",
+    "so": "2",
+    "nh": "KT 2",
+    "t": "Kiểm tra 90 phút cuối học kì 1 – Đề 2"
+   },
+   {
+    "k": "khoi",
+    "t": "Học kì 2"
+   },
+   {
+    "s": "toan12-bai11",
+    "lid": "Toan12_Bai11",
+    "k": "bai",
+    "so": 11,
+    "t": "Bài 11. Nguyên hàm"
+   },
+   {
+    "s": "toan12-bai12",
+    "lid": "Toan12_Bai12",
+    "k": "bai",
+    "so": 12,
+    "t": "Bài 12. Tích phân"
+   },
+   {
+    "s": "toan12-bai13",
+    "lid": "Toan12_Bai13",
+    "k": "bai",
+    "so": 13,
+    "t": "Bài 13. Ứng dụng hình học của tích phân"
+   },
+   {
+    "k": "on",
+    "t": "Ôn tập giữa học kì 2"
+   },
+   {
+    "s": "toan12-gk2de1",
+    "lid": "Toan12_GK2De1",
+    "k": "de",
+    "so": "1",
+    "t": "Giữa học kì 2 – Đề 1"
+   },
+   {
+    "s": "toan12-gk2de2",
+    "lid": "Toan12_GK2De2",
+    "k": "de",
+    "so": "2",
+    "t": "Giữa học kì 2 – Đề 2"
+   },
+   {
+    "s": "toan12-gk2de3",
+    "lid": "Toan12_GK2De3",
+    "k": "de",
+    "so": "3",
+    "t": "Giữa học kì 2 – Đề 3"
+   },
+   {
+    "s": "toan12-gk2de4",
+    "lid": "Toan12_GK2De4",
+    "k": "de",
+    "so": "4",
+    "t": "Giữa học kì 2 – Đề 4"
+   },
+   {
+    "s": "toan12-gk2de5",
+    "lid": "Toan12_GK2De5",
+    "k": "de",
+    "so": "5",
+    "t": "Giữa học kì 2 – Đề 5"
+   },
+   {
+    "s": "toan12-gk2kt1",
+    "lid": "Toan12_GK2KT1",
+    "k": "de",
+    "so": "1",
+    "nh": "KT 1",
+    "t": "Kiểm tra 90 phút giữa học kì 2 – Đề 1"
+   },
+   {
+    "s": "toan12-gk2kt2",
+    "lid": "Toan12_GK2KT2",
+    "k": "de",
+    "so": "2",
+    "nh": "KT 2",
+    "t": "Kiểm tra 90 phút giữa học kì 2 – Đề 2"
+   },
+   {
+    "s": "toan12-bai14",
+    "lid": "Toan12_Bai14",
+    "k": "bai",
+    "so": 14,
+    "t": "Bài 14. Phương trình mặt phẳng"
+   },
+   {
+    "s": "toan12-bai15",
+    "lid": "Toan12_Bai15",
+    "k": "bai",
+    "so": 15,
+    "t": "Bài 15. Phương trình đường thẳng trong không gian"
+   },
+   {
+    "s": "toan12-bai16",
+    "lid": "Toan12_Bai16",
+    "k": "bai",
+    "so": 16,
+    "t": "Bài 16. Công thức tính góc trong không gian"
+   },
+   {
+    "s": "toan12-bai17",
+    "lid": "Toan12_Bai17",
+    "k": "bai",
+    "so": 17,
+    "t": "Bài 17. Phương trình mặt cầu"
+   },
+   {
+    "s": "toan12-bai18",
+    "lid": "Toan12_Bai18",
+    "k": "bai",
+    "so": 18,
+    "t": "Bài 18. Xác suất có điều kiện"
+   },
+   {
+    "s": "toan12-bai19",
+    "lid": "Toan12_Bai19",
+    "k": "bai",
+    "so": 19,
+    "t": "Bài 19. Công thức xác suất toàn phần và công thức Bayes"
+   },
+   {
+    "k": "on",
+    "t": "Ôn tập cuối năm"
+   },
+   {
+    "s": "toan12-cnde1",
+    "lid": "Toan12_CNDe1",
+    "k": "de",
+    "so": "1",
+    "t": "Cuối năm – Đề 1"
+   },
+   {
+    "s": "toan12-cnde2",
+    "lid": "Toan12_CNDe2",
+    "k": "de",
+    "so": "2",
+    "t": "Cuối năm – Đề 2"
+   },
+   {
+    "s": "toan12-cnde3",
+    "lid": "Toan12_CNDe3",
+    "k": "de",
+    "so": "3",
+    "t": "Cuối năm – Đề 3"
+   },
+   {
+    "s": "toan12-cnde4",
+    "lid": "Toan12_CNDe4",
+    "k": "de",
+    "so": "4",
+    "t": "Cuối năm – Đề 4"
+   },
+   {
+    "s": "toan12-cnde5",
+    "lid": "Toan12_CNDe5",
+    "k": "de",
+    "so": "5",
+    "t": "Cuối năm – Đề 5"
+   },
+   {
+    "s": "toan12-cnkt1",
+    "lid": "Toan12_CNKT1",
+    "k": "de",
+    "so": "1",
+    "nh": "KT 1",
+    "t": "Kiểm tra 90 phút cuối năm – Đề 1"
+   },
+   {
+    "s": "toan12-cnkt2",
+    "lid": "Toan12_CNKT2",
+    "k": "de",
+    "so": "2",
+    "nh": "KT 2",
+    "t": "Kiểm tra 90 phút cuối năm – Đề 2"
+   }
+  ],
+  "tenrieng": 1
+ },
+ {
+  "ma": "nguvan12",
+  "ten": "Ngữ văn 12",
+  "hinh": "nv12",
+  "lop": 12,
+  "goc": "../dongocthanhdo-thcs-thpt/",
+  "ds": [
+   {
+    "s": "nguvan12-bai01",
+    "lid": "NguVan12_Bai01",
+    "k": "bai",
+    "so": 1,
+    "t": "Bài 1. Khả năng lớn lao của tiểu thuyết"
+   },
+   {
+    "s": "nguvan12-bai01-thpt",
+    "lid": "NguVan12_Bai01_THPT",
+    "k": "bai",
+    "so": 1,
+    "nh": "THPT",
+    "t": "Bài 1 – Đề ôn theo cấu trúc đề thi tốt nghiệp THPT – đề theo cấu trúc thi THPT"
+   }
+  ],
+  "tenrieng": 1
+ },
+ {
+  "ma": "tienganh12",
+  "ten": "Tiếng Anh 12",
+  "hinh": "ta12",
+  "lop": 12,
+  "goc": "../dongocthanhdo-thcs-thpt/",
+  "ds": [
+   {
+    "s": "tienganh12-unit05",
+    "lid": "TiengAnh12_Unit05",
+    "k": "bai",
+    "so": 5,
+    "nh": "U5",
+    "t": "Unit 5. The world of work"
+   },
+   {
+    "k": "on",
+    "t": "Ôn tập cuối học kì 1"
+   },
+   {
+    "s": "tienganh12-ck1de1",
+    "lid": "TiengAnh12_CK1De1",
+    "k": "de",
+    "so": "1",
+    "t": "Cuối học kì 1 – Đề 1"
+   }
+  ],
+  "tenrieng": 1
+ },
+ {
+  "ma": "vatli12",
+  "ten": "Vật lí 12",
+  "hinh": "vl12",
+  "lop": 12,
+  "goc": "../dongocthanhdo-thcs-thpt/",
+  "ds": [
+   {
+    "s": "vatli12-bai09",
+    "lid": "VatLi12_Bai09",
+    "k": "bai",
+    "so": 9,
+    "t": "Bài 9. Định luật Boyle"
+   },
+   {
+    "s": "vatli12-bai09-thpt",
+    "lid": "VatLi12_Bai09_THPT",
+    "k": "bai",
+    "so": 9,
+    "nh": "THPT",
+    "t": "Bài 9. Định luật Boyle – đề theo cấu trúc thi THPT"
+   }
+  ],
+  "tenrieng": 1
+ },
+ {
+  "ma": "hoahoc12",
+  "ten": "Hoá học 12",
+  "hinh": "hh12",
+  "lop": 12,
+  "goc": "../dongocthanhdo-thcs-thpt/",
+  "ds": [
+   {
+    "s": "hoahoc12-bai01",
+    "lid": "HoaHoc12_Bai01",
+    "k": "bai",
+    "so": 1,
+    "t": "Bài 1. Ester – Lipid"
+   },
+   {
+    "s": "hoahoc12-bai01-thpt",
+    "lid": "HoaHoc12_Bai01_THPT",
+    "k": "bai",
+    "so": 1,
+    "nh": "THPT",
+    "t": "Bài 1. Ester – Lipid – đề theo cấu trúc thi THPT"
+   }
+  ],
+  "tenrieng": 1
  }
 ]
