@@ -108,7 +108,6 @@ footer{text-align:center; font-size:.82rem; color:#8A80A8; padding:10px 16px 26p
       <h2>Vào học</h2>
       <label class="o">Họ và tên <input id="iTen" maxlength="60" placeholder="VD: Nguyễn Minh An" autocomplete="name"></label>
       <label class="o">Lớp <input id="iLop" maxlength="20" placeholder="VD: 4A"></label>
-      <label class="o">Mã giới thiệu <input id="iMa" maxlength="40" placeholder="Nhập mã được cung cấp" autocomplete="off" autocapitalize="off" spellcheck="false"></label>
       <div class="loi" id="loi"></div>
       <button class="nut" type="submit">Vào học →</button>
     </form>
@@ -188,11 +187,10 @@ function dieuHuong(){ const h=hs(); const r=location.hash.replace(/^#/,'');
   if(r==='bia'){ document.getElementById('iTen').value=h.ten; document.getElementById('iLop').value=h.lop; hien('bia'); return; }
   moChon(); }
 document.getElementById('fVao').onsubmit=async e=>{ e.preventDefault(); const ten=document.getElementById('iTen').value.replace(/\s+/g,' ').trim(),
-  lop=document.getElementById('iLop').value.replace(/\s+/g,' ').trim(), ma=document.getElementById('iMa').value, L=document.getElementById('loi');
+  lop=document.getElementById('iLop').value.replace(/\s+/g,' ').trim(), L=document.getElementById('loi');
   if(!ten){ L.textContent='Em hãy ghi họ và tên.'; document.getElementById('iTen').focus(); return; }
   if(!lop){ L.textContent='Em hãy ghi lớp.'; document.getElementById('iLop').focus(); return; }
-  if(await bam(ma)!==MA_H){ L.textContent='Mã giới thiệu chưa đúng. Em kiểm tra lại nhé.'; document.getElementById('iMa').focus(); return; }
-  L.textContent=''; ls.set('ptbo_hs',{ten,lop,ok:1}); datPhien({ten,lop}); document.getElementById('iMa').value='';
+  L.textContent=''; ls.set('ptbo_hs',{ten,lop,ok:1}); datPhien({ten,lop});
   if(location.hash==='#chon') dieuHuong(); else location.hash='chon'; };
 document.querySelectorAll('[data-ve]').forEach(b=>b.onclick=()=>{ const v=b.dataset.ve;
   if(v==='bia'){ const h=hs(); if(h) ls.set('ptbo_hs',{ten:h.ten,lop:h.lop,ok:0}); location.hash='bia'; } else location.hash=v; });
