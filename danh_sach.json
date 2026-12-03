@@ -1,5 +1,264 @@
 [
  {
+  "ma": "mamnonnu",
+  "ten": "Nhóm Nụ (24–36 tháng)",
+  "hinh": "mn0",
+  "lop": 0,
+  "goc": "",
+  "ds": [
+   {
+    "k": "khoi",
+    "t": "Chủ đề 1. Bé và các bạn"
+   },
+   {
+    "k": "bai",
+    "s": "mamnonnu-bai01",
+    "lid": "MamNonNu_Bai01",
+    "t": "Lớp học của bé",
+    "so": 1
+   },
+   {
+    "k": "bai",
+    "s": "mamnonnu-bai02",
+    "lid": "MamNonNu_Bai02",
+    "t": "Màu đỏ ở sân trường",
+    "so": 2
+   },
+   {
+    "k": "bai",
+    "s": "mamnonnu-bai03",
+    "lid": "MamNonNu_Bai03",
+    "t": "Bạn Bin đi nhà trẻ",
+    "so": 3
+   },
+   {
+    "k": "khoi",
+    "t": "Chủ đề 2. Cơ thể bé"
+   },
+   {
+    "k": "bai",
+    "s": "mamnonnu-bai04",
+    "lid": "MamNonNu_Bai04",
+    "t": "Mắt, mũi, miệng",
+    "so": 4
+   },
+   {
+    "k": "bai",
+    "s": "mamnonnu-bai05",
+    "lid": "MamNonNu_Bai05",
+    "t": "Tay, chân – trên và dưới",
+    "so": 5
+   },
+   {
+    "k": "bai",
+    "s": "mamnonnu-bai06",
+    "lid": "MamNonNu_Bai06",
+    "t": "Bé sạch sẽ",
+    "so": 6
+   },
+   {
+    "k": "khoi",
+    "t": "Chủ đề 3. Đồ chơi của bé"
+   },
+   {
+    "k": "bai",
+    "s": "mamnonnu-bai07",
+    "lid": "MamNonNu_Bai07",
+    "t": "Đồ chơi của bé",
+    "so": 7
+   },
+   {
+    "k": "bai",
+    "s": "mamnonnu-bai08",
+    "lid": "MamNonNu_Bai08",
+    "t": "Màu đỏ, vàng, xanh",
+    "so": 8
+   },
+   {
+    "k": "bai",
+    "s": "mamnonnu-bai09",
+    "lid": "MamNonNu_Bai09",
+    "t": "Cái to, cái nhỏ",
+    "so": 9
+   },
+   {
+    "k": "khoi",
+    "t": "Chủ đề 4. Mẹ và những người thân yêu"
+   },
+   {
+    "k": "bai",
+    "s": "mamnonnu-bai10",
+    "lid": "MamNonNu_Bai10",
+    "t": "Nhà của bé",
+    "so": 10
+   },
+   {
+    "k": "bai",
+    "s": "mamnonnu-bai11",
+    "lid": "MamNonNu_Bai11",
+    "t": "Đồ dùng trong nhà",
+    "so": 11
+   },
+   {
+    "k": "bai",
+    "s": "mamnonnu-bai12",
+    "lid": "MamNonNu_Bai12",
+    "t": "Bé yêu cả nhà",
+    "so": 12
+   },
+   {
+    "k": "khoi",
+    "t": "Chủ đề 5. Những con vật đáng yêu"
+   },
+   {
+    "k": "bai",
+    "s": "mamnonnu-bai13",
+    "lid": "MamNonNu_Bai13",
+    "t": "Con gì kêu thế?",
+    "so": 13
+   },
+   {
+    "k": "bai",
+    "s": "mamnonnu-bai14",
+    "lid": "MamNonNu_Bai14",
+    "t": "Một và nhiều",
+    "so": 14
+   },
+   {
+    "k": "bai",
+    "s": "mamnonnu-bai15",
+    "lid": "MamNonNu_Bai15",
+    "t": "Sâu Đo thăm vườn",
+    "so": 15
+   },
+   {
+    "k": "khoi",
+    "t": "Chủ đề 6. Tết và mùa xuân"
+   },
+   {
+    "k": "bai",
+    "s": "mamnonnu-bai16",
+    "lid": "MamNonNu_Bai16",
+    "t": "Tết đến rồi",
+    "so": 16
+   },
+   {
+    "k": "bai",
+    "s": "mamnonnu-bai17",
+    "lid": "MamNonNu_Bai17",
+    "t": "Màu đỏ, màu vàng ngày Tết",
+    "so": 17
+   },
+   {
+    "k": "bai",
+    "s": "mamnonnu-bai18",
+    "lid": "MamNonNu_Bai18",
+    "t": "Bé mặc áo mới",
+    "so": 18
+   },
+   {
+    "k": "khoi",
+    "t": "Chủ đề 7. Rau quả bé thích"
+   },
+   {
+    "k": "bai",
+    "s": "mamnonnu-bai19",
+    "lid": "MamNonNu_Bai19",
+    "t": "Quả gì đây?",
+    "so": 19
+   },
+   {
+    "k": "bai",
+    "s": "mamnonnu-bai20",
+    "lid": "MamNonNu_Bai20",
+    "t": "Rau trong vườn",
+    "so": 20
+   },
+   {
+    "k": "bai",
+    "s": "mamnonnu-bai21",
+    "lid": "MamNonNu_Bai21",
+    "t": "Hình tròn",
+    "so": 21
+   },
+   {
+    "k": "khoi",
+    "t": "Chủ đề 8. Con vật trong rừng, dưới nước"
+   },
+   {
+    "k": "bai",
+    "s": "mamnonnu-bai22",
+    "lid": "MamNonNu_Bai22",
+    "t": "Đi thăm rừng xanh",
+    "so": 22
+   },
+   {
+    "k": "bai",
+    "s": "mamnonnu-bai23",
+    "lid": "MamNonNu_Bai23",
+    "t": "Dưới nước có gì?",
+    "so": 23
+   },
+   {
+    "k": "bai",
+    "s": "mamnonnu-bai24",
+    "lid": "MamNonNu_Bai24",
+    "t": "To và nhỏ, trên và dưới",
+    "so": 24
+   },
+   {
+    "k": "khoi",
+    "t": "Chủ đề 9. Bé đi xe gì?"
+   },
+   {
+    "k": "bai",
+    "s": "mamnonnu-bai25",
+    "lid": "MamNonNu_Bai25",
+    "t": "Xe gì đây?",
+    "so": 25
+   },
+   {
+    "k": "bai",
+    "s": "mamnonnu-bai26",
+    "lid": "MamNonNu_Bai26",
+    "t": "Trên trời, dưới nước",
+    "so": 26
+   },
+   {
+    "k": "bai",
+    "s": "mamnonnu-bai27",
+    "lid": "MamNonNu_Bai27",
+    "t": "Hình vuông, hình tròn",
+    "so": 27
+   },
+   {
+    "k": "khoi",
+    "t": "Chủ đề 10. Mùa hè – Bé lên mẫu giáo"
+   },
+   {
+    "k": "bai",
+    "s": "mamnonnu-bai28",
+    "lid": "MamNonNu_Bai28",
+    "t": "Nắng và mưa",
+    "so": 28
+   },
+   {
+    "k": "bai",
+    "s": "mamnonnu-bai29",
+    "lid": "MamNonNu_Bai29",
+    "t": "Bé đi biển",
+    "so": 29
+   },
+   {
+    "k": "bai",
+    "s": "mamnonnu-bai30",
+    "lid": "MamNonNu_Bai30",
+    "t": "Tạm biệt nhà trẻ",
+    "so": 30
+   }
+  ]
+ },
+ {
   "ma": "toan1",
   "ten": "Toán 1",
   "hinh": "toan1",
