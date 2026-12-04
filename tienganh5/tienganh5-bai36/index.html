@@ -479,28 +479,6 @@ main{flex-direction:column; align-items:stretch; max-width:1240px;}
   .opts.gon .opt .key{width:30px; height:30px; font-size:.95rem; border-radius:10px;} .dfsplit{grid-template-columns:1fr; gap:6px;} .dfzoom{display:block!important;} }
 .dfzoom{display:none; margin:0 0 8px; text-align:center;}
 
-/* ================= PHONG CÁCH RIÊNG – TIẾNG ANH 5 (17/11/2026) =================
-   Mỗi môn / mỗi lớp có ảnh nền và thẻ tiêu đề riêng (không dùng chung với môn khác).
-   Tiếng Anh 5: chủ đề "vòng quanh thế giới" – nền màu nước quả địa cầu, máy bay giấy, khinh khí cầu, va li, bưu thiếp (chung/bg.jpg, Google Flow);
-   thẻ tiêu đề câu tím mận (#5E2A7E → #8A3A86), số câu vàng mơ #FFD27A, viền dưới xanh trời #7CC8F0; tên bài tím mận đậm, dòng phụ cam san hô.
-   Chỉ đổi màu / ảnh nền, không đổi bố cục khuôn. */
-body, body.part-thong-hieu, body.part-van-dung{background:#F7F6FB url("bg.jpg") center center / cover no-repeat fixed;}
-.qhead.qh5{background:linear-gradient(135deg,#5E2A7E,#8A3A86); border-bottom:5px solid #7CC8F0;}
-.qhead.qh5 .tag{background:rgba(255,255,255,.16); color:#F6ECFF; border-color:rgba(255,255,255,.4);}
-.qh5 .qno{color:#FFD27A;}
-.topbar h1{color:#4E2369;}
-.topbar p{color:#C24A28;}
-header.topbar{background:rgba(255,255,255,.64); border-bottom:2px solid rgba(226,214,242,.95);}
-.teacher{box-shadow:0 8px 22px rgba(94,42,126,.16);}
-.teacher img{box-shadow:0 0 0 3px #C9A7E8;}
-.teacher .tinfo b{color:#5E2A7E;}
-.qcard{box-shadow:0 14px 36px rgba(94,42,126,.13);}
-/* màn chào / màn kết quả (thanh tiêu đề thường) + khung bài đọc theo cùng phong cách */
-.qhead:not(.qh5){background:linear-gradient(135deg,#E6DCF6,#FFE2D6); color:#4E2369;}
-.intro h2{color:#5E2A7E;}
-.intro .sub{color:#C24A28;}
-.tl-box{border-left-color:#8A5CC2; background:#F8F3FD;}
-.tl-box b{color:#5E2A7E;}
 /* ================= KHỐI TIẾNG ANH 5 (17/11/2026): nút Nghe, khung hội thoại, loa từng dòng ================= */
 .audio .play{background:linear-gradient(135deg,#5E2A7E,#8A3A86); color:#fff; box-shadow:0 6px 0 #3E1A55; font-size:1.3rem; padding:14px 34px;}
 .ht{display:flex; flex-direction:column; gap:10px; margin:0 0 16px;}
@@ -525,6 +503,52 @@ header.topbar{background:rgba(255,255,255,.64); border-bottom:2px solid rgba(226
 @media (max-width:1000px){ .qnav .cells.flat{grid-template-columns:repeat(var(--h),minmax(0,1fr));} }
 @media (max-width:640px){ .qnav .cells.flat{grid-template-columns:repeat(6,minmax(0,1fr));} }
 @media (max-width:640px){ .ht-av{width:42px; height:42px;} .ht-b{font-size:1rem;} .mini.rclip{width:36px; height:36px;} }
+/* ================= KHỐI TIẾNG ANH 5 (24/11/2026): đồng hồ số, sơ đồ bấm vị trí, thẻ thông tin ================= */
+.clk-wrap{display:flex; align-items:center; justify-content:center; gap:18px; margin:8px 0 6px; flex-wrap:nowrap;}
+.clk{display:flex; align-items:center; gap:4px; background:#1F2A30; border-radius:22px; padding:16px 26px; box-shadow:inset 0 0 0 5px #3B4A52,0 8px 0 #5E2A7E; min-width:210px; justify-content:center;}
+.clk-d{font:700 3.6rem/1 "Courier New",ui-monospace,monospace; color:#7CF5D6; letter-spacing:.04em; min-width:2.2ch; text-align:center; text-shadow:0 0 12px rgba(124,245,214,.45);}
+.clk-d.clk-h{text-align:right;}
+.clk-c{font:700 3.2rem/1 "Courier New",monospace; color:#7CF5D6;}
+.clk.ok{box-shadow:inset 0 0 0 5px #2E9D6A,0 8px 0 #1E6B48;}
+.clk.bad{box-shadow:inset 0 0 0 5px #D64545,0 8px 0 #8E2B2B;}
+.clk-col{display:flex; flex-direction:column; align-items:center; gap:6px;}
+.clk-b{width:58px; height:48px; border-radius:14px; border:0; font-size:1.3rem; color:#fff; background:linear-gradient(135deg,#5E2A7E,#8A3A86); box-shadow:0 4px 0 #3E1A55; cursor:pointer;}
+.clk-b:active{transform:translateY(3px); box-shadow:0 1px 0 #3E1A55;}
+.clk-b:disabled{opacity:.4; cursor:default;}
+.clk-l{font-size:.9rem; font-weight:700; color:#7A2410;}
+@media (max-width:640px){ .clk{min-width:0; padding:12px 14px;} .clk-d{font-size:2.6rem;} .clk-d.clk-h{text-align:right;}
+.clk-c{font-size:2.3rem;} .clk-wrap{gap:10px;} .clk-b{width:48px; height:42px;} }
+.bd-wrap{position:relative; max-width:640px; margin:6px auto 4px;}
+.bd-wrap img{display:block; width:100%; height:auto; border-radius:16px; box-shadow:0 6px 18px rgba(156,47,18,.15);}
+.bd-pt{position:absolute; transform:translate(-50%,-50%); width:46px; height:46px; border-radius:50%; border:3px solid #fff; background:#8A3A86; color:#fff;
+  font-weight:800; font-size:1.2rem; box-shadow:0 4px 10px rgba(0,0,0,.25); cursor:pointer; padding:0;}
+.bd-pt.sel{background:#0F766E; transform:translate(-50%,-50%) scale(1.12);}
+.bd-pt.ok{background:#2E9D6A;} .bd-pt.bad{background:#D64545;}
+@media (max-width:640px){ .bd-pt{width:36px; height:36px; font-size:1rem; border-width:2px;} }
+.the-tt{border:3px dashed #E9A27F; border-radius:18px; background:#FFFBF7; padding:12px 14px 6px;}
+.the-h{font-weight:800; color:#5E2A7E; font-size:1.1rem; text-align:center; margin-bottom:8px; letter-spacing:.02em;}
+/* ================= PHONG CÁCH RIÊNG – TIẾNG ANH 5 (17/11/2026) =================
+   Mỗi môn / mỗi lớp có ảnh nền và thẻ tiêu đề riêng (không dùng chung với môn khác).
+   Tiếng Anh 5: chủ đề "vòng quanh thế giới" – nền màu nước quả địa cầu, máy bay giấy, khinh khí cầu, va li, bưu thiếp (chung/bg.jpg, Google Flow);
+   thẻ tiêu đề câu tím mận (#5E2A7E → #8A3A86), số câu vàng mơ #FFD27A, viền dưới xanh trời #7CC8F0; tên bài tím mận đậm, dòng phụ cam san hô.
+   Chỉ đổi màu / ảnh nền, không đổi bố cục khuôn. */
+body, body.part-thong-hieu, body.part-van-dung{background:#F7F6FB url("bg.jpg") center center / cover no-repeat fixed;}
+.qhead.qh5{background:linear-gradient(135deg,#5E2A7E,#8A3A86); border-bottom:5px solid #7CC8F0;}
+.qhead.qh5 .tag{background:rgba(255,255,255,.16); color:#F6ECFF; border-color:rgba(255,255,255,.4);}
+.qh5 .qno{color:#FFD27A;}
+.topbar h1{color:#4E2369;}
+.topbar p{color:#C24A28;}
+header.topbar{background:rgba(255,255,255,.64); border-bottom:2px solid rgba(226,214,242,.95);}
+.teacher{box-shadow:0 8px 22px rgba(94,42,126,.16);}
+.teacher img{box-shadow:0 0 0 3px #C9A7E8;}
+.teacher .tinfo b{color:#5E2A7E;}
+.qcard{box-shadow:0 14px 36px rgba(94,42,126,.13);}
+/* màn chào / màn kết quả (thanh tiêu đề thường) + khung bài đọc theo cùng phong cách */
+.qhead:not(.qh5){background:linear-gradient(135deg,#E6DCF6,#FFE2D6); color:#4E2369;}
+.intro h2{color:#5E2A7E;}
+.intro .sub{color:#C24A28;}
+.tl-box{border-left-color:#8A5CC2; background:#F8F3FD;}
+.tl-box b{color:#5E2A7E;}
 /* === GỬI KHI NỘP 16/11/2026 === */
 .gui-tt{margin:16px auto 0;max-width:640px;padding:10px 16px;border-radius:12px;font-weight:700;text-align:center;line-height:1.45;background:#FFF6E0;color:#7A5200;border:1px solid #F3DFA8}
 .gui-tt:empty{display:none}
@@ -1572,6 +1596,62 @@ app.addEventListener('click',e=>{
   if(act==='clip'){ const o=q.options.find(x=>x.id===a.dataset.id); playFile(o.clip,o.word,a); return; }
   const r=q.rows[+a.dataset.k]; playFile(r.clip,r.text,a);
 },true);
+})();
+
+/* ================= KHỐI TIẾNG ANH 5 (24/11/2026) – thêm sau khối Tiếng Anh (khoi_ta.js), chỉ BỌC hàm của khuôn =================
+   1) clock-set: đặt giờ trên đồng hồ số như SGK (giờ 1–12, phút 00/15/30/45) bằng nút ▲ ▼; v = {h, m, moved}.
+   2) mcq có q.ban_do: sơ đồ (ảnh vẽ bằng code) + nút chữ cái đặt theo toạ độ % ở từng phương án (o.xy) – chấm như chọn 1.
+   3) dropdown có q.the: khung thẻ thông tin (tiêu đề thẻ + các dòng ô thả xuống). */
+(function(){
+TYPE_LABEL['clock-set']='Đặt giờ trên đồng hồ';
+/* gạch chân phần CUỐI từ: underline bắt đầu bằng '>' (vd. '>a' trong Australia) – dùng lastIndexOf thay cho indexOf */
+const _ul4=ul; ul=function(w,p,c){ if(typeof p==='string'&&p[0]==='>'){const x=p.slice(1),k=w.lastIndexOf(x); if(k<0)return esc(w);
+  return esc(w.slice(0,k))+`<u${c?` class="${c}"`:''}><b>${esc(x)}</b></u>`+esc(w.slice(k+x.length));} return _ul4(w,p,c); };
+const pad=n=>String(n).padStart(2,'0');
+const _iv4=initV; initV=function(q){ return q.type==='clock-set'?{h:12,m:0,moved:false}:_iv4(q); };
+const _cr4=cellResults; cellResults=function(q,v){ if(q.type==='clock-set') return [!!v&&v.h===q.answer.h&&v.m===q.answer.m]; return _cr4(q,v); };
+const _ic4=isCorrect; isCorrect=function(q,v){ return q.type==='clock-set'?cellResults(q,v)[0]:_ic4(q,v); };
+const _ms4=missing; missing=function(q,v){ if(q.type==='clock-set') return v&&v.moved?'':'Em hãy bấm ▲ ▼ để chỉnh đồng hồ trước nhé.'; return _ms4(q,v); };
+const _at4=answerText; answerText=function(q){
+  if(q.type==='clock-set') return q.answer.h+':'+pad(q.answer.m);
+  if(q.type==='mcq'&&q.ban_do) return 'Điểm '+q.answer[0];
+  return _at4(q); };
+const _mw4=markWrong; markWrong=function(q,s){ _mw4(q,s); if(q.type==='clock-set') s.marks.clk=1; };
+function clockHTML(i){
+  const q=QUIZ_DATA[i],s=S[i],v=s.v,lk=locked(i),fin=s.status==='fail',ok=s.status==='ok1'||s.status==='ok2';
+  const cls=ok?' ok':(fin||s.marks.clk)?' bad':'';
+  const col=(k,ten)=>`<div class="clk-col"><button class="clk-b" data-act="ck" data-k="${k}" data-d="1" ${lk?'disabled':''} aria-label="Tăng ${ten}">▲</button>`+
+    `<span class="clk-l">${ten}</span><button class="clk-b" data-act="ck" data-k="${k}" data-d="-1" ${lk?'disabled':''} aria-label="Giảm ${ten}">▼</button></div>`;
+  let h=`<div class="clk-wrap">${col('h','giờ')}<div class="clk${cls}" role="img" aria-label="Đồng hồ chỉ ${v.h} giờ ${v.m} phút"><span class="clk-d clk-h">${v.h}</span><span class="clk-c">:</span><span class="clk-d">${pad(v.m)}</span></div>${col('m','phút')}</div>`;
+  if(fin) h+=`<p class="note">Đồng hồ đúng phải chỉ ${q.answer.h}:${pad(q.answer.m)}.</p>`;
+  else if(!lk) h+=`<p class="note">Bấm ▲ ▼ bên trái để chỉnh giờ, bên phải để chỉnh phút.</p>`;
+  return h;
+}
+function mapHTML(i){
+  const q=QUIZ_DATA[i],s=S[i],v=s.v,lk=locked(i);
+  let h=`<div class="bd-wrap"><img src="${escA(q.ban_do)}" alt="${escA(ALT[q.ban_do]||'Sơ đồ')}">`+
+    q.options.map(o=>`<button class="bd-pt ${optCls(i,o.id,v===o.id)}" data-act="pick" data-id="${o.id}" style="left:${o.xy[0]}%;top:${o.xy[1]}%" ${lk?'disabled':''} aria-label="Điểm ${o.id}">${o.id}</button>`).join('')+`</div>`;
+  if(!lk) h+=`<p class="note">Bấm vào chữ cái ở đúng địa điểm trên sơ đồ.</p>`;
+  return h;
+}
+const _b4=body;
+body=function(i){
+  const q=QUIZ_DATA[i];
+  if(q.type==='mcq'&&q.ban_do){
+    const tl=q.tu_lieu?`<div class="tl-box">${q.tu_lieu_ten?`<b>${esc(q.tu_lieu_ten)}</b>`:''}${esc(q.tu_lieu)}</div>`:'';
+    let h=(q.assets.audio.length?audioBar(i):'')+tl+mapHTML(i);
+    return h; }
+  let h=_b4(i);
+  if(q.type==='clock-set') h+=clockHTML(i);
+  if(q.type==='dropdown'&&q.the) h=`<div class="the-tt"><div class="the-h">${esc(q.the)}</div>${h}</div>`;
+  return h; };
+app.addEventListener('click',e=>{
+  if(phase!=='quiz'||view!==cur)return; const b=e.target.closest('[data-act="ck"]'); if(!b||locked(cur))return;
+  const q=QUIZ_DATA[cur]; if(q.type!=='clock-set')return; const v=S[cur].v, d=+b.dataset.d;
+  if(b.dataset.k==='h') v.h=((v.h-1+d+12)%12)+1; else v.m=(v.m+15*d+60)%60;
+  v.moved=true; delete S[cur].marks.clk; change(); renderQuestion();
+  const nb=app.querySelector(`[data-act="ck"][data-k="${b.dataset.k}"][data-d="${b.dataset.d}"]`); if(nb)nb.focus({preventScroll:true});
+});
 })();
 </script>
 <script>/* === CỔNG PHIẾU BÀI TẬP ONLINE 24/11/2026 === */
