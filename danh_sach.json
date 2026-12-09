@@ -5166,15 +5166,162 @@
   "ten": "Tiếng Anh 2",
   "hinh": "ta2",
   "lop": 2,
-  "goc": "",
+  "goc": "../dongocthanhdo-thcs-thpt/",
   "ds": [
    {
-    "s": "tienganh2-unit06",
-    "lid": "TiengAnh2_Unit06",
+    "k": "khoi",
+    "t": "Học kì 1"
+   },
+   {
+    "s": "tienganh2-bai01",
+    "lid": "TiengAnh2_Bai01",
+    "k": "bai",
+    "so": 1,
+    "t": "Unit 1. At my birthday party – Phiếu 1"
+   },
+   {
+    "s": "tienganh2-bai02",
+    "lid": "TiengAnh2_Bai02",
+    "k": "bai",
+    "so": 2,
+    "t": "Unit 1. At my birthday party – Phiếu 2"
+   },
+   {
+    "s": "tienganh2-bai03",
+    "lid": "TiengAnh2_Bai03",
+    "k": "bai",
+    "so": 3,
+    "t": "Unit 2. In the backyard – Phiếu 1"
+   },
+   {
+    "s": "tienganh2-bai04",
+    "lid": "TiengAnh2_Bai04",
+    "k": "bai",
+    "so": 4,
+    "t": "Unit 2. In the backyard – Phiếu 2"
+   },
+   {
+    "s": "tienganh2-bai05",
+    "lid": "TiengAnh2_Bai05",
+    "k": "bai",
+    "so": 5,
+    "t": "Unit 3. At the seaside – Phiếu 1"
+   },
+   {
+    "s": "tienganh2-bai06",
+    "lid": "TiengAnh2_Bai06",
     "k": "bai",
     "so": 6,
-    "nh": "U6",
-    "t": "Unit 6. On the farm"
+    "t": "Unit 3. At the seaside – Phiếu 2"
+   },
+   {
+    "s": "tienganh2-bai07",
+    "lid": "TiengAnh2_Bai07",
+    "k": "bai",
+    "so": 7,
+    "t": "Unit 4. In the countryside – Phiếu 1"
+   },
+   {
+    "s": "tienganh2-bai08",
+    "lid": "TiengAnh2_Bai08",
+    "k": "bai",
+    "so": 8,
+    "t": "Unit 4. In the countryside – Phiếu 2"
+   },
+   {
+    "k": "on",
+    "t": "Ôn tập giữa học kì 1"
+   },
+   {
+    "s": "tienganh2-gk1de1",
+    "lid": "TiengAnh2_GK1De1",
+    "k": "de",
+    "so": "1",
+    "t": "Giữa học kì 1 – Đề 1"
+   },
+   {
+    "s": "tienganh2-gk1de2",
+    "lid": "TiengAnh2_GK1De2",
+    "k": "de",
+    "so": "2",
+    "t": "Giữa học kì 1 – Đề 2"
+   },
+   {
+    "s": "tienganh2-gk1de3",
+    "lid": "TiengAnh2_GK1De3",
+    "k": "de",
+    "so": "3",
+    "t": "Giữa học kì 1 – Đề 3"
+   },
+   {
+    "s": "tienganh2-gk1de4",
+    "lid": "TiengAnh2_GK1De4",
+    "k": "de",
+    "so": "4",
+    "t": "Giữa học kì 1 – Đề 4"
+   },
+   {
+    "s": "tienganh2-gk1de5",
+    "lid": "TiengAnh2_GK1De5",
+    "k": "de",
+    "so": "5",
+    "t": "Giữa học kì 1 – Đề 5"
+   },
+   {
+    "s": "tienganh2-bai09",
+    "lid": "TiengAnh2_Bai09",
+    "k": "bai",
+    "so": 9,
+    "t": "Unit 5. In the classroom – Phiếu 1"
+   },
+   {
+    "s": "tienganh2-bai10",
+    "lid": "TiengAnh2_Bai10",
+    "k": "bai",
+    "so": 10,
+    "t": "Unit 5. In the classroom – Phiếu 2"
+   },
+   {
+    "s": "tienganh2-bai11",
+    "lid": "TiengAnh2_Bai11",
+    "k": "bai",
+    "so": 11,
+    "t": "Unit 6. On the farm – Phiếu 1"
+   },
+   {
+    "s": "tienganh2-bai12",
+    "lid": "TiengAnh2_Bai12",
+    "k": "bai",
+    "so": 12,
+    "t": "Unit 6. On the farm – Phiếu 2"
+   },
+   {
+    "s": "tienganh2-bai13",
+    "lid": "TiengAnh2_Bai13",
+    "k": "bai",
+    "so": 13,
+    "t": "Unit 7. In the kitchen – Phiếu 1"
+   },
+   {
+    "s": "tienganh2-bai14",
+    "lid": "TiengAnh2_Bai14",
+    "k": "bai",
+    "so": 14,
+    "t": "Unit 7. In the kitchen – Phiếu 2"
+   },
+   {
+    "s": "tienganh2-bai15",
+    "lid": "TiengAnh2_Bai15",
+    "k": "bai",
+    "so": 15,
+    "t": "Unit 8. In the village – Phiếu 1"
+   },
+   {
+    "s": "tienganh2-bai16",
+    "lid": "TiengAnh2_Bai16",
+    "k": "bai",
+    "so": 16,
+    "t": "Unit 8. In the village – Phiếu 2"
    },
    {
     "k": "on",
@@ -5186,6 +5333,228 @@
     "k": "de",
     "so": "1",
     "t": "Cuối học kì 1 – Đề 1"
+   },
+   {
+    "s": "tienganh2-ck1de2",
+    "lid": "TiengAnh2_CK1De2",
+    "k": "de",
+    "so": "2",
+    "t": "Cuối học kì 1 – Đề 2"
+   },
+   {
+    "s": "tienganh2-ck1de3",
+    "lid": "TiengAnh2_CK1De3",
+    "k": "de",
+    "so": "3",
+    "t": "Cuối học kì 1 – Đề 3"
+   },
+   {
+    "s": "tienganh2-ck1de4",
+    "lid": "TiengAnh2_CK1De4",
+    "k": "de",
+    "so": "4",
+    "t": "Cuối học kì 1 – Đề 4"
+   },
+   {
+    "s": "tienganh2-ck1de5",
+    "lid": "TiengAnh2_CK1De5",
+    "k": "de",
+    "so": "5",
+    "t": "Cuối học kì 1 – Đề 5"
+   },
+   {
+    "k": "khoi",
+    "t": "Học kì 2"
+   },
+   {
+    "s": "tienganh2-bai17",
+    "lid": "TiengAnh2_Bai17",
+    "k": "bai",
+    "so": 17,
+    "t": "Unit 9. In the grocery store – Phiếu 1"
+   },
+   {
+    "s": "tienganh2-bai18",
+    "lid": "TiengAnh2_Bai18",
+    "k": "bai",
+    "so": 18,
+    "t": "Unit 9. In the grocery store – Phiếu 2"
+   },
+   {
+    "s": "tienganh2-bai19",
+    "lid": "TiengAnh2_Bai19",
+    "k": "bai",
+    "so": 19,
+    "t": "Unit 10. At the zoo – Phiếu 1"
+   },
+   {
+    "s": "tienganh2-bai20",
+    "lid": "TiengAnh2_Bai20",
+    "k": "bai",
+    "so": 20,
+    "t": "Unit 10. At the zoo – Phiếu 2"
+   },
+   {
+    "s": "tienganh2-bai21",
+    "lid": "TiengAnh2_Bai21",
+    "k": "bai",
+    "so": 21,
+    "t": "Unit 11. In the playground – Phiếu 1"
+   },
+   {
+    "s": "tienganh2-bai22",
+    "lid": "TiengAnh2_Bai22",
+    "k": "bai",
+    "so": 22,
+    "t": "Unit 11. In the playground – Phiếu 2"
+   },
+   {
+    "s": "tienganh2-bai23",
+    "lid": "TiengAnh2_Bai23",
+    "k": "bai",
+    "so": 23,
+    "t": "Unit 12. At the café – Phiếu 1"
+   },
+   {
+    "s": "tienganh2-bai24",
+    "lid": "TiengAnh2_Bai24",
+    "k": "bai",
+    "so": 24,
+    "t": "Unit 12. At the café – Phiếu 2"
+   },
+   {
+    "k": "on",
+    "t": "Ôn tập giữa học kì 2"
+   },
+   {
+    "s": "tienganh2-gk2de1",
+    "lid": "TiengAnh2_GK2De1",
+    "k": "de",
+    "so": "1",
+    "t": "Giữa học kì 2 – Đề 1"
+   },
+   {
+    "s": "tienganh2-gk2de2",
+    "lid": "TiengAnh2_GK2De2",
+    "k": "de",
+    "so": "2",
+    "t": "Giữa học kì 2 – Đề 2"
+   },
+   {
+    "s": "tienganh2-gk2de3",
+    "lid": "TiengAnh2_GK2De3",
+    "k": "de",
+    "so": "3",
+    "t": "Giữa học kì 2 – Đề 3"
+   },
+   {
+    "s": "tienganh2-gk2de4",
+    "lid": "TiengAnh2_GK2De4",
+    "k": "de",
+    "so": "4",
+    "t": "Giữa học kì 2 – Đề 4"
+   },
+   {
+    "s": "tienganh2-gk2de5",
+    "lid": "TiengAnh2_GK2De5",
+    "k": "de",
+    "so": "5",
+    "t": "Giữa học kì 2 – Đề 5"
+   },
+   {
+    "s": "tienganh2-bai25",
+    "lid": "TiengAnh2_Bai25",
+    "k": "bai",
+    "so": 25,
+    "t": "Unit 13. In the maths class – Phiếu 1"
+   },
+   {
+    "s": "tienganh2-bai26",
+    "lid": "TiengAnh2_Bai26",
+    "k": "bai",
+    "so": 26,
+    "t": "Unit 13. In the maths class – Phiếu 2"
+   },
+   {
+    "s": "tienganh2-bai27",
+    "lid": "TiengAnh2_Bai27",
+    "k": "bai",
+    "so": 27,
+    "t": "Unit 14. At home – Phiếu 1"
+   },
+   {
+    "s": "tienganh2-bai28",
+    "lid": "TiengAnh2_Bai28",
+    "k": "bai",
+    "so": 28,
+    "t": "Unit 14. At home – Phiếu 2"
+   },
+   {
+    "s": "tienganh2-bai29",
+    "lid": "TiengAnh2_Bai29",
+    "k": "bai",
+    "so": 29,
+    "t": "Unit 15. In the clothes shop – Phiếu 1"
+   },
+   {
+    "s": "tienganh2-bai30",
+    "lid": "TiengAnh2_Bai30",
+    "k": "bai",
+    "so": 30,
+    "t": "Unit 15. In the clothes shop – Phiếu 2"
+   },
+   {
+    "s": "tienganh2-bai31",
+    "lid": "TiengAnh2_Bai31",
+    "k": "bai",
+    "so": 31,
+    "t": "Unit 16. At the campsite – Phiếu 1"
+   },
+   {
+    "s": "tienganh2-bai32",
+    "lid": "TiengAnh2_Bai32",
+    "k": "bai",
+    "so": 32,
+    "t": "Unit 16. At the campsite – Phiếu 2"
+   },
+   {
+    "k": "on",
+    "t": "Ôn tập cuối năm"
+   },
+   {
+    "s": "tienganh2-cnde1",
+    "lid": "TiengAnh2_CNDe1",
+    "k": "de",
+    "so": "1",
+    "t": "Cuối năm – Đề 1"
+   },
+   {
+    "s": "tienganh2-cnde2",
+    "lid": "TiengAnh2_CNDe2",
+    "k": "de",
+    "so": "2",
+    "t": "Cuối năm – Đề 2"
+   },
+   {
+    "s": "tienganh2-cnde3",
+    "lid": "TiengAnh2_CNDe3",
+    "k": "de",
+    "so": "3",
+    "t": "Cuối năm – Đề 3"
+   },
+   {
+    "s": "tienganh2-cnde4",
+    "lid": "TiengAnh2_CNDe4",
+    "k": "de",
+    "so": "4",
+    "t": "Cuối năm – Đề 4"
+   },
+   {
+    "s": "tienganh2-cnde5",
+    "lid": "TiengAnh2_CNDe5",
+    "k": "de",
+    "so": "5",
+    "t": "Cuối năm – Đề 5"
    }
   ],
   "tenrieng": 1
