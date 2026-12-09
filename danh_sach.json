@@ -6542,15 +6542,190 @@
   "ten": "Tiếng Anh 3",
   "hinh": "ta3",
   "lop": 3,
-  "goc": "",
+  "goc": "../dongocthanhdo-thcs-thpt/",
   "ds": [
    {
-    "s": "tienganh3-unit08",
-    "lid": "TiengAnh3_Unit08",
+    "k": "khoi",
+    "t": "Học kì 1"
+   },
+   {
+    "s": "tienganh3-bai01",
+    "lid": "TiengAnh3_Bai01",
+    "k": "bai",
+    "so": 1,
+    "t": "Unit 1. Hello – Phiếu 1"
+   },
+   {
+    "s": "tienganh3-bai02",
+    "lid": "TiengAnh3_Bai02",
+    "k": "bai",
+    "so": 2,
+    "t": "Unit 1. Hello – Phiếu 2"
+   },
+   {
+    "s": "tienganh3-bai03",
+    "lid": "TiengAnh3_Bai03",
+    "k": "bai",
+    "so": 3,
+    "t": "Unit 2. Our names – Phiếu 1"
+   },
+   {
+    "s": "tienganh3-bai04",
+    "lid": "TiengAnh3_Bai04",
+    "k": "bai",
+    "so": 4,
+    "t": "Unit 2. Our names – Phiếu 2"
+   },
+   {
+    "s": "tienganh3-bai05",
+    "lid": "TiengAnh3_Bai05",
+    "k": "bai",
+    "so": 5,
+    "t": "Unit 3. Our friends – Phiếu 1"
+   },
+   {
+    "s": "tienganh3-bai06",
+    "lid": "TiengAnh3_Bai06",
+    "k": "bai",
+    "so": 6,
+    "t": "Unit 3. Our friends – Phiếu 2"
+   },
+   {
+    "s": "tienganh3-bai07",
+    "lid": "TiengAnh3_Bai07",
+    "k": "bai",
+    "so": 7,
+    "t": "Unit 4. Our bodies – Phiếu 1"
+   },
+   {
+    "s": "tienganh3-bai08",
+    "lid": "TiengAnh3_Bai08",
     "k": "bai",
     "so": 8,
-    "nh": "U8",
-    "t": "Unit 8. My school things"
+    "t": "Unit 4. Our bodies – Phiếu 2"
+   },
+   {
+    "s": "tienganh3-bai09",
+    "lid": "TiengAnh3_Bai09",
+    "k": "bai",
+    "so": 9,
+    "t": "Unit 5. My hobbies – Phiếu 1"
+   },
+   {
+    "s": "tienganh3-bai10",
+    "lid": "TiengAnh3_Bai10",
+    "k": "bai",
+    "so": 10,
+    "t": "Unit 5. My hobbies – Phiếu 2"
+   },
+   {
+    "k": "on",
+    "t": "Ôn tập giữa học kì 1"
+   },
+   {
+    "s": "tienganh3-gk1de1",
+    "lid": "TiengAnh3_GK1De1",
+    "k": "de",
+    "so": "1",
+    "t": "Giữa học kì 1 – Đề 1"
+   },
+   {
+    "s": "tienganh3-gk1de2",
+    "lid": "TiengAnh3_GK1De2",
+    "k": "de",
+    "so": "2",
+    "t": "Giữa học kì 1 – Đề 2"
+   },
+   {
+    "s": "tienganh3-gk1de3",
+    "lid": "TiengAnh3_GK1De3",
+    "k": "de",
+    "so": "3",
+    "t": "Giữa học kì 1 – Đề 3"
+   },
+   {
+    "s": "tienganh3-gk1de4",
+    "lid": "TiengAnh3_GK1De4",
+    "k": "de",
+    "so": "4",
+    "t": "Giữa học kì 1 – Đề 4"
+   },
+   {
+    "s": "tienganh3-gk1de5",
+    "lid": "TiengAnh3_GK1De5",
+    "k": "de",
+    "so": "5",
+    "t": "Giữa học kì 1 – Đề 5"
+   },
+   {
+    "s": "tienganh3-bai11",
+    "lid": "TiengAnh3_Bai11",
+    "k": "bai",
+    "so": 11,
+    "t": "Unit 6. Our school – Phiếu 1"
+   },
+   {
+    "s": "tienganh3-bai12",
+    "lid": "TiengAnh3_Bai12",
+    "k": "bai",
+    "so": 12,
+    "t": "Unit 6. Our school – Phiếu 2"
+   },
+   {
+    "s": "tienganh3-bai13",
+    "lid": "TiengAnh3_Bai13",
+    "k": "bai",
+    "so": 13,
+    "t": "Unit 7. Classroom instructions – Phiếu 1"
+   },
+   {
+    "s": "tienganh3-bai14",
+    "lid": "TiengAnh3_Bai14",
+    "k": "bai",
+    "so": 14,
+    "t": "Unit 7. Classroom instructions – Phiếu 2"
+   },
+   {
+    "s": "tienganh3-bai15",
+    "lid": "TiengAnh3_Bai15",
+    "k": "bai",
+    "so": 15,
+    "t": "Unit 8. My school things – Phiếu 1"
+   },
+   {
+    "s": "tienganh3-bai16",
+    "lid": "TiengAnh3_Bai16",
+    "k": "bai",
+    "so": 16,
+    "t": "Unit 8. My school things – Phiếu 2"
+   },
+   {
+    "s": "tienganh3-bai17",
+    "lid": "TiengAnh3_Bai17",
+    "k": "bai",
+    "so": 17,
+    "t": "Unit 9. Colours – Phiếu 1"
+   },
+   {
+    "s": "tienganh3-bai18",
+    "lid": "TiengAnh3_Bai18",
+    "k": "bai",
+    "so": 18,
+    "t": "Unit 9. Colours – Phiếu 2"
+   },
+   {
+    "s": "tienganh3-bai19",
+    "lid": "TiengAnh3_Bai19",
+    "k": "bai",
+    "so": 19,
+    "t": "Unit 10. Break time activities – Phiếu 1"
+   },
+   {
+    "s": "tienganh3-bai20",
+    "lid": "TiengAnh3_Bai20",
+    "k": "bai",
+    "so": 20,
+    "t": "Unit 10. Break time activities – Phiếu 2"
    },
    {
     "k": "on",
@@ -6562,6 +6737,235 @@
     "k": "de",
     "so": "1",
     "t": "Cuối học kì 1 – Đề 1"
+   },
+   {
+    "s": "tienganh3-ck1de2",
+    "lid": "TiengAnh3_CK1De2",
+    "k": "de",
+    "so": "2",
+    "t": "Cuối học kì 1 – Đề 2"
+   },
+   {
+    "s": "tienganh3-ck1de3",
+    "lid": "TiengAnh3_CK1De3",
+    "k": "de",
+    "so": "3",
+    "t": "Cuối học kì 1 – Đề 3"
+   },
+   {
+    "s": "tienganh3-ck1de4",
+    "lid": "TiengAnh3_CK1De4",
+    "k": "de",
+    "so": "4",
+    "t": "Cuối học kì 1 – Đề 4"
+   },
+   {
+    "s": "tienganh3-ck1de5",
+    "lid": "TiengAnh3_CK1De5",
+    "k": "de",
+    "so": "5",
+    "t": "Cuối học kì 1 – Đề 5"
+   },
+   {
+    "k": "khoi",
+    "t": "Học kì 2"
+   },
+   {
+    "s": "tienganh3-bai21",
+    "lid": "TiengAnh3_Bai21",
+    "k": "bai",
+    "so": 21,
+    "t": "Unit 11. My family – Phiếu 1"
+   },
+   {
+    "s": "tienganh3-bai22",
+    "lid": "TiengAnh3_Bai22",
+    "k": "bai",
+    "so": 22,
+    "t": "Unit 11. My family – Phiếu 2"
+   },
+   {
+    "s": "tienganh3-bai23",
+    "lid": "TiengAnh3_Bai23",
+    "k": "bai",
+    "so": 23,
+    "t": "Unit 12. Jobs – Phiếu 1"
+   },
+   {
+    "s": "tienganh3-bai24",
+    "lid": "TiengAnh3_Bai24",
+    "k": "bai",
+    "so": 24,
+    "t": "Unit 12. Jobs – Phiếu 2"
+   },
+   {
+    "s": "tienganh3-bai25",
+    "lid": "TiengAnh3_Bai25",
+    "k": "bai",
+    "so": 25,
+    "t": "Unit 13. My house – Phiếu 1"
+   },
+   {
+    "s": "tienganh3-bai26",
+    "lid": "TiengAnh3_Bai26",
+    "k": "bai",
+    "so": 26,
+    "t": "Unit 13. My house – Phiếu 2"
+   },
+   {
+    "s": "tienganh3-bai27",
+    "lid": "TiengAnh3_Bai27",
+    "k": "bai",
+    "so": 27,
+    "t": "Unit 14. My bedroom – Phiếu 1"
+   },
+   {
+    "s": "tienganh3-bai28",
+    "lid": "TiengAnh3_Bai28",
+    "k": "bai",
+    "so": 28,
+    "t": "Unit 14. My bedroom – Phiếu 2"
+   },
+   {
+    "s": "tienganh3-bai29",
+    "lid": "TiengAnh3_Bai29",
+    "k": "bai",
+    "so": 29,
+    "t": "Unit 15. At the dining table – Phiếu 1"
+   },
+   {
+    "s": "tienganh3-bai30",
+    "lid": "TiengAnh3_Bai30",
+    "k": "bai",
+    "so": 30,
+    "t": "Unit 15. At the dining table – Phiếu 2"
+   },
+   {
+    "k": "on",
+    "t": "Ôn tập giữa học kì 2"
+   },
+   {
+    "s": "tienganh3-gk2de1",
+    "lid": "TiengAnh3_GK2De1",
+    "k": "de",
+    "so": "1",
+    "t": "Giữa học kì 2 – Đề 1"
+   },
+   {
+    "s": "tienganh3-gk2de2",
+    "lid": "TiengAnh3_GK2De2",
+    "k": "de",
+    "so": "2",
+    "t": "Giữa học kì 2 – Đề 2"
+   },
+   {
+    "s": "tienganh3-gk2de3",
+    "lid": "TiengAnh3_GK2De3",
+    "k": "de",
+    "so": "3",
+    "t": "Giữa học kì 2 – Đề 3"
+   },
+   {
+    "s": "tienganh3-gk2de4",
+    "lid": "TiengAnh3_GK2De4",
+    "k": "de",
+    "so": "4",
+    "t": "Giữa học kì 2 – Đề 4"
+   },
+   {
+    "s": "tienganh3-gk2de5",
+    "lid": "TiengAnh3_GK2De5",
+    "k": "de",
+    "so": "5",
+    "t": "Giữa học kì 2 – Đề 5"
+   },
+   {
+    "s": "tienganh3-bai31",
+    "lid": "TiengAnh3_Bai31",
+    "k": "bai",
+    "so": 31,
+    "t": "Unit 16. My pets – Phiếu 1"
+   },
+   {
+    "s": "tienganh3-bai32",
+    "lid": "TiengAnh3_Bai32",
+    "k": "bai",
+    "so": 32,
+    "t": "Unit 16. My pets – Phiếu 2"
+   },
+   {
+    "s": "tienganh3-bai33",
+    "lid": "TiengAnh3_Bai33",
+    "k": "bai",
+    "so": 33,
+    "t": "Unit 17. Our toys – Phiếu 1"
+   },
+   {
+    "s": "tienganh3-bai34",
+    "lid": "TiengAnh3_Bai34",
+    "k": "bai",
+    "so": 34,
+    "t": "Unit 17. Our toys – Phiếu 2"
+   },
+   {
+    "s": "tienganh3-bai35",
+    "lid": "TiengAnh3_Bai35",
+    "k": "bai",
+    "so": 35,
+    "t": "Unit 18. Playing and doing – Phiếu 1"
+   },
+   {
+    "s": "tienganh3-bai36",
+    "lid": "TiengAnh3_Bai36",
+    "k": "bai",
+    "so": 36,
+    "t": "Unit 18. Playing and doing – Phiếu 2"
+   },
+   {
+    "s": "tienganh3-bai37",
+    "lid": "TiengAnh3_Bai37",
+    "k": "bai",
+    "so": 37,
+    "t": "Unit 19. Outdoor activities – Phiếu 1"
+   },
+   {
+    "s": "tienganh3-bai38",
+    "lid": "TiengAnh3_Bai38",
+    "k": "bai",
+    "so": 38,
+    "t": "Unit 19. Outdoor activities – Phiếu 2"
+   },
+   {
+    "k": "on",
+    "t": "Ôn tập cuối năm"
+   },
+   {
+    "s": "tienganh3-cnde1",
+    "lid": "TiengAnh3_CNDe1",
+    "k": "de",
+    "so": "1",
+    "t": "Cuối năm – Đề 1"
+   },
+   {
+    "s": "tienganh3-cnde2",
+    "lid": "TiengAnh3_CNDe2",
+    "k": "de",
+    "so": "2",
+    "t": "Cuối năm – Đề 2"
+   },
+   {
+    "s": "tienganh3-cnde3",
+    "lid": "TiengAnh3_CNDe3",
+    "k": "de",
+    "so": "3",
+    "t": "Cuối năm – Đề 3"
+   },
+   {
+    "s": "tienganh3-cnde4",
+    "lid": "TiengAnh3_CNDe4",
+    "k": "de",
+    "so": "4",
+    "t": "Cuối năm – Đề 4"
    }
   ],
   "tenrieng": 1
