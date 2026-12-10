@@ -15842,8 +15842,123 @@
   "ten": "Vật lí 12",
   "hinh": "vl12",
   "lop": 12,
-  "goc": "../dongocthanhdo-thcs-thpt/",
+  "goc": "../dongocthanhdo-thpt12/",
   "ds": [
+   {
+    "k": "khoi",
+    "t": "Học kì 1"
+   },
+   {
+    "s": "vatli12-bai01",
+    "lid": "VatLi12_Bai01",
+    "k": "bai",
+    "so": 1,
+    "t": "Bài 1. Cấu trúc của chất. Sự chuyển thể"
+   },
+   {
+    "s": "vatli12-bai02",
+    "lid": "VatLi12_Bai02",
+    "k": "bai",
+    "so": 2,
+    "t": "Bài 2. Nội năng. Định luật I của nhiệt động lực học"
+   },
+   {
+    "s": "vatli12-bai03",
+    "lid": "VatLi12_Bai03",
+    "k": "bai",
+    "so": 3,
+    "t": "Bài 3. Nhiệt độ. Thang nhiệt độ – nhiệt kế"
+   },
+   {
+    "s": "vatli12-bai04",
+    "lid": "VatLi12_Bai04",
+    "k": "bai",
+    "so": 4,
+    "t": "Bài 4. Nhiệt dung riêng"
+   },
+   {
+    "s": "vatli12-bai05",
+    "lid": "VatLi12_Bai05",
+    "k": "bai",
+    "so": 5,
+    "t": "Bài 5. Nhiệt nóng chảy riêng"
+   },
+   {
+    "s": "vatli12-bai06",
+    "lid": "VatLi12_Bai06",
+    "k": "bai",
+    "so": 6,
+    "t": "Bài 6. Nhiệt hoá hơi riêng"
+   },
+   {
+    "s": "vatli12-bai07",
+    "lid": "VatLi12_Bai07",
+    "k": "bai",
+    "so": 7,
+    "t": "Bài 7. Bài tập về vật lí nhiệt"
+   },
+   {
+    "k": "on",
+    "t": "Ôn tập giữa học kì 1"
+   },
+   {
+    "s": "vatli12-gk1de1",
+    "lid": "VatLi12_GK1De1",
+    "k": "de",
+    "so": "1",
+    "t": "Giữa học kì 1 – Đề 1"
+   },
+   {
+    "s": "vatli12-gk1de2",
+    "lid": "VatLi12_GK1De2",
+    "k": "de",
+    "so": "2",
+    "t": "Giữa học kì 1 – Đề 2"
+   },
+   {
+    "s": "vatli12-gk1de3",
+    "lid": "VatLi12_GK1De3",
+    "k": "de",
+    "so": "3",
+    "t": "Giữa học kì 1 – Đề 3"
+   },
+   {
+    "s": "vatli12-gk1de4",
+    "lid": "VatLi12_GK1De4",
+    "k": "de",
+    "so": "4",
+    "t": "Giữa học kì 1 – Đề 4"
+   },
+   {
+    "s": "vatli12-gk1de5",
+    "lid": "VatLi12_GK1De5",
+    "k": "de",
+    "so": "5",
+    "t": "Giữa học kì 1 – Đề 5"
+   },
+   {
+    "s": "vatli12-gk1kt1",
+    "lid": "VatLi12_GK1KT1",
+    "k": "de",
+    "so": "1",
+    "nh": "KT 1",
+    "t": "Kiểm tra 90 phút giữa học kì 1 – Đề 1"
+   },
+   {
+    "s": "vatli12-gk1kt2",
+    "lid": "VatLi12_GK1KT2",
+    "k": "de",
+    "so": "2",
+    "nh": "KT 2",
+    "t": "Kiểm tra 90 phút giữa học kì 1 – Đề 2"
+   },
+   {
+    "s": "vatli12-bai08",
+    "lid": "VatLi12_Bai08",
+    "k": "bai",
+    "so": 8,
+    "t": "Bài 8. Mô hình động học phân tử chất khí"
+   },
    {
     "s": "vatli12-bai09",
     "lid": "VatLi12_Bai09",
@@ -15858,6 +15973,287 @@
     "so": 9,
     "nh": "THPT",
     "t": "Bài 9. Định luật Boyle – đề theo cấu trúc thi THPT"
+   },
+   {
+    "s": "vatli12-bai10",
+    "lid": "VatLi12_Bai10",
+    "k": "bai",
+    "so": 10,
+    "t": "Bài 10. Định luật Charles"
+   },
+   {
+    "s": "vatli12-bai11",
+    "lid": "VatLi12_Bai11",
+    "k": "bai",
+    "so": 11,
+    "t": "Bài 11. Phương trình trạng thái của khí lí tưởng"
+   },
+   {
+    "s": "vatli12-bai12",
+    "lid": "VatLi12_Bai12",
+    "k": "bai",
+    "so": 12,
+    "t": "Bài 12. Áp suất khí theo mô hình động học phân tử. Quan hệ giữa động năng phân tử và nhiệt độ"
+   },
+   {
+    "s": "vatli12-bai13",
+    "lid": "VatLi12_Bai13",
+    "k": "bai",
+    "so": 13,
+    "t": "Bài 13. Bài tập về khí lí tưởng"
+   },
+   {
+    "k": "on",
+    "t": "Ôn tập cuối học kì 1"
+   },
+   {
+    "s": "vatli12-ck1de1",
+    "lid": "VatLi12_CK1De1",
+    "k": "de",
+    "so": "1",
+    "t": "Cuối học kì 1 – Đề 1"
+   },
+   {
+    "s": "vatli12-ck1de2",
+    "lid": "VatLi12_CK1De2",
+    "k": "de",
+    "so": "2",
+    "t": "Cuối học kì 1 – Đề 2"
+   },
+   {
+    "s": "vatli12-ck1de3",
+    "lid": "VatLi12_CK1De3",
+    "k": "de",
+    "so": "3",
+    "t": "Cuối học kì 1 – Đề 3"
+   },
+   {
+    "s": "vatli12-ck1de4",
+    "lid": "VatLi12_CK1De4",
+    "k": "de",
+    "so": "4",
+    "t": "Cuối học kì 1 – Đề 4"
+   },
+   {
+    "s": "vatli12-ck1de5",
+    "lid": "VatLi12_CK1De5",
+    "k": "de",
+    "so": "5",
+    "t": "Cuối học kì 1 – Đề 5"
+   },
+   {
+    "s": "vatli12-ck1kt1",
+    "lid": "VatLi12_CK1KT1",
+    "k": "de",
+    "so": "1",
+    "nh": "KT 1",
+    "t": "Kiểm tra 90 phút cuối học kì 1 – Đề 1"
+   },
+   {
+    "s": "vatli12-ck1kt2",
+    "lid": "VatLi12_CK1KT2",
+    "k": "de",
+    "so": "2",
+    "nh": "KT 2",
+    "t": "Kiểm tra 90 phút cuối học kì 1 – Đề 2"
+   },
+   {
+    "k": "khoi",
+    "t": "Học kì 2"
+   },
+   {
+    "s": "vatli12-bai14",
+    "lid": "VatLi12_Bai14",
+    "k": "bai",
+    "so": 14,
+    "t": "Bài 14. Từ trường"
+   },
+   {
+    "s": "vatli12-bai15",
+    "lid": "VatLi12_Bai15",
+    "k": "bai",
+    "so": 15,
+    "t": "Bài 15. Lực từ tác dụng lên dây dẫn mang dòng điện. Cảm ứng từ"
+   },
+   {
+    "s": "vatli12-bai16",
+    "lid": "VatLi12_Bai16",
+    "k": "bai",
+    "so": 16,
+    "t": "Bài 16. Từ thông. Hiện tượng cảm ứng điện từ"
+   },
+   {
+    "s": "vatli12-bai17",
+    "lid": "VatLi12_Bai17",
+    "k": "bai",
+    "so": 17,
+    "t": "Bài 17. Máy phát điện xoay chiều"
+   },
+   {
+    "s": "vatli12-bai18",
+    "lid": "VatLi12_Bai18",
+    "k": "bai",
+    "so": 18,
+    "t": "Bài 18. Ứng dụng hiện tượng cảm ứng điện từ"
+   },
+   {
+    "s": "vatli12-bai19",
+    "lid": "VatLi12_Bai19",
+    "k": "bai",
+    "so": 19,
+    "t": "Bài 19. Điện từ trường. Mô hình sóng điện từ"
+   },
+   {
+    "s": "vatli12-bai20",
+    "lid": "VatLi12_Bai20",
+    "k": "bai",
+    "so": 20,
+    "t": "Bài 20. Bài tập về từ trường"
+   },
+   {
+    "k": "on",
+    "t": "Ôn tập giữa học kì 2"
+   },
+   {
+    "s": "vatli12-gk2de1",
+    "lid": "VatLi12_GK2De1",
+    "k": "de",
+    "so": "1",
+    "t": "Giữa học kì 2 – Đề 1"
+   },
+   {
+    "s": "vatli12-gk2de2",
+    "lid": "VatLi12_GK2De2",
+    "k": "de",
+    "so": "2",
+    "t": "Giữa học kì 2 – Đề 2"
+   },
+   {
+    "s": "vatli12-gk2de3",
+    "lid": "VatLi12_GK2De3",
+    "k": "de",
+    "so": "3",
+    "t": "Giữa học kì 2 – Đề 3"
+   },
+   {
+    "s": "vatli12-gk2de4",
+    "lid": "VatLi12_GK2De4",
+    "k": "de",
+    "so": "4",
+    "t": "Giữa học kì 2 – Đề 4"
+   },
+   {
+    "s": "vatli12-gk2de5",
+    "lid": "VatLi12_GK2De5",
+    "k": "de",
+    "so": "5",
+    "t": "Giữa học kì 2 – Đề 5"
+   },
+   {
+    "s": "vatli12-gk2kt1",
+    "lid": "VatLi12_GK2KT1",
+    "k": "de",
+    "so": "1",
+    "nh": "KT 1",
+    "t": "Kiểm tra 90 phút giữa học kì 2 – Đề 1"
+   },
+   {
+    "s": "vatli12-gk2kt2",
+    "lid": "VatLi12_GK2KT2",
+    "k": "de",
+    "so": "2",
+    "nh": "KT 2",
+    "t": "Kiểm tra 90 phút giữa học kì 2 – Đề 2"
+   },
+   {
+    "s": "vatli12-bai21",
+    "lid": "VatLi12_Bai21",
+    "k": "bai",
+    "so": 21,
+    "t": "Bài 21. Cấu trúc hạt nhân"
+   },
+   {
+    "s": "vatli12-bai22",
+    "lid": "VatLi12_Bai22",
+    "k": "bai",
+    "so": 22,
+    "t": "Bài 22. Phản ứng hạt nhân và năng lượng liên kết"
+   },
+   {
+    "s": "vatli12-bai23",
+    "lid": "VatLi12_Bai23",
+    "k": "bai",
+    "so": 23,
+    "t": "Bài 23. Hiện tượng phóng xạ"
+   },
+   {
+    "s": "vatli12-bai24",
+    "lid": "VatLi12_Bai24",
+    "k": "bai",
+    "so": 24,
+    "t": "Bài 24. Công nghiệp hạt nhân"
+   },
+   {
+    "s": "vatli12-bai25",
+    "lid": "VatLi12_Bai25",
+    "k": "bai",
+    "so": 25,
+    "t": "Bài 25. Bài tập về vật lí hạt nhân"
+   },
+   {
+    "k": "on",
+    "t": "Ôn tập cuối năm"
+   },
+   {
+    "s": "vatli12-cnde1",
+    "lid": "VatLi12_CNDe1",
+    "k": "de",
+    "so": "1",
+    "t": "Cuối năm – Đề 1"
+   },
+   {
+    "s": "vatli12-cnde2",
+    "lid": "VatLi12_CNDe2",
+    "k": "de",
+    "so": "2",
+    "t": "Cuối năm – Đề 2"
+   },
+   {
+    "s": "vatli12-cnde3",
+    "lid": "VatLi12_CNDe3",
+    "k": "de",
+    "so": "3",
+    "t": "Cuối năm – Đề 3"
+   },
+   {
+    "s": "vatli12-cnde4",
+    "lid": "VatLi12_CNDe4",
+    "k": "de",
+    "so": "4",
+    "t": "Cuối năm – Đề 4"
+   },
+   {
+    "s": "vatli12-cnde5",
+    "lid": "VatLi12_CNDe5",
+    "k": "de",
+    "so": "5",
+    "t": "Cuối năm – Đề 5"
+   },
+   {
+    "s": "vatli12-cnkt1",
+    "lid": "VatLi12_CNKT1",
+    "k": "de",
+    "so": "1",
+    "nh": "KT 1",
+    "t": "Kiểm tra 90 phút cuối năm – Đề 1"
+   },
+   {
+    "s": "vatli12-cnkt2",
+    "lid": "VatLi12_CNKT2",
+    "k": "de",
+    "so": "2",
+    "nh": "KT 2",
+    "t": "Kiểm tra 90 phút cuối năm – Đề 2"
    }
   ],
   "tenrieng": 1
@@ -15867,8 +16263,12 @@
   "ten": "Hoá học 12",
   "hinh": "hh12",
   "lop": 12,
-  "goc": "../dongocthanhdo-thcs-thpt/",
+  "goc": "../dongocthanhdo-thpt12/",
   "ds": [
+   {
+    "k": "khoi",
+    "t": "Học kì 1"
+   },
    {
     "s": "hoahoc12-bai01",
     "lid": "HoaHoc12_Bai01",
@@ -15883,8 +16283,1695 @@
     "so": 1,
     "nh": "THPT",
     "t": "Bài 1. Ester – Lipid – đề theo cấu trúc thi THPT"
+   },
+   {
+    "s": "hoahoc12-bai02",
+    "lid": "HoaHoc12_Bai02",
+    "k": "bai",
+    "so": 2,
+    "t": "Bài 2. Xà phòng và chất giặt rửa"
+   },
+   {
+    "s": "hoahoc12-bai03",
+    "lid": "HoaHoc12_Bai03",
+    "k": "bai",
+    "so": 3,
+    "t": "Bài 3. Ôn tập chương 1"
+   },
+   {
+    "s": "hoahoc12-bai04",
+    "lid": "HoaHoc12_Bai04",
+    "k": "bai",
+    "so": 4,
+    "t": "Bài 4. Giới thiệu về carbohydrate. Glucose và fructose"
+   },
+   {
+    "s": "hoahoc12-bai05",
+    "lid": "HoaHoc12_Bai05",
+    "k": "bai",
+    "so": 5,
+    "t": "Bài 5. Saccharose và maltose"
+   },
+   {
+    "s": "hoahoc12-bai06",
+    "lid": "HoaHoc12_Bai06",
+    "k": "bai",
+    "so": 6,
+    "t": "Bài 6. Tinh bột và cellulose"
+   },
+   {
+    "s": "hoahoc12-bai07",
+    "lid": "HoaHoc12_Bai07",
+    "k": "bai",
+    "so": 7,
+    "t": "Bài 7. Ôn tập chương 2"
+   },
+   {
+    "k": "on",
+    "t": "Ôn tập giữa học kì 1"
+   },
+   {
+    "s": "hoahoc12-gk1de1",
+    "lid": "HoaHoc12_GK1De1",
+    "k": "de",
+    "so": "1",
+    "t": "Giữa học kì 1 – Đề 1"
+   },
+   {
+    "s": "hoahoc12-gk1de2",
+    "lid": "HoaHoc12_GK1De2",
+    "k": "de",
+    "so": "2",
+    "t": "Giữa học kì 1 – Đề 2"
+   },
+   {
+    "s": "hoahoc12-gk1de3",
+    "lid": "HoaHoc12_GK1De3",
+    "k": "de",
+    "so": "3",
+    "t": "Giữa học kì 1 – Đề 3"
+   },
+   {
+    "s": "hoahoc12-gk1de4",
+    "lid": "HoaHoc12_GK1De4",
+    "k": "de",
+    "so": "4",
+    "t": "Giữa học kì 1 – Đề 4"
+   },
+   {
+    "s": "hoahoc12-gk1de5",
+    "lid": "HoaHoc12_GK1De5",
+    "k": "de",
+    "so": "5",
+    "t": "Giữa học kì 1 – Đề 5"
+   },
+   {
+    "s": "hoahoc12-gk1kt1",
+    "lid": "HoaHoc12_GK1KT1",
+    "k": "de",
+    "so": "1",
+    "nh": "KT 1",
+    "t": "Kiểm tra 90 phút giữa học kì 1 – Đề 1"
+   },
+   {
+    "s": "hoahoc12-gk1kt2",
+    "lid": "HoaHoc12_GK1KT2",
+    "k": "de",
+    "so": "2",
+    "nh": "KT 2",
+    "t": "Kiểm tra 90 phút giữa học kì 1 – Đề 2"
+   },
+   {
+    "s": "hoahoc12-bai08",
+    "lid": "HoaHoc12_Bai08",
+    "k": "bai",
+    "so": 8,
+    "t": "Bài 8. Amine"
+   },
+   {
+    "s": "hoahoc12-bai09",
+    "lid": "HoaHoc12_Bai09",
+    "k": "bai",
+    "so": 9,
+    "t": "Bài 9. Amino acid và peptide"
+   },
+   {
+    "s": "hoahoc12-bai10",
+    "lid": "HoaHoc12_Bai10",
+    "k": "bai",
+    "so": 10,
+    "t": "Bài 10. Protein và enzyme"
+   },
+   {
+    "s": "hoahoc12-bai11",
+    "lid": "HoaHoc12_Bai11",
+    "k": "bai",
+    "so": 11,
+    "t": "Bài 11. Ôn tập chương 3"
+   },
+   {
+    "s": "hoahoc12-bai12",
+    "lid": "HoaHoc12_Bai12",
+    "k": "bai",
+    "so": 12,
+    "t": "Bài 12. Đại cương về polymer"
+   },
+   {
+    "s": "hoahoc12-bai13",
+    "lid": "HoaHoc12_Bai13",
+    "k": "bai",
+    "so": 13,
+    "t": "Bài 13. Vật liệu polymer"
+   },
+   {
+    "s": "hoahoc12-bai14",
+    "lid": "HoaHoc12_Bai14",
+    "k": "bai",
+    "so": 14,
+    "t": "Bài 14. Ôn tập chương 4"
+   },
+   {
+    "k": "on",
+    "t": "Ôn tập cuối học kì 1"
+   },
+   {
+    "s": "hoahoc12-ck1de1",
+    "lid": "HoaHoc12_CK1De1",
+    "k": "de",
+    "so": "1",
+    "t": "Cuối học kì 1 – Đề 1"
+   },
+   {
+    "s": "hoahoc12-ck1de2",
+    "lid": "HoaHoc12_CK1De2",
+    "k": "de",
+    "so": "2",
+    "t": "Cuối học kì 1 – Đề 2"
+   },
+   {
+    "s": "hoahoc12-ck1de3",
+    "lid": "HoaHoc12_CK1De3",
+    "k": "de",
+    "so": "3",
+    "t": "Cuối học kì 1 – Đề 3"
+   },
+   {
+    "s": "hoahoc12-ck1de4",
+    "lid": "HoaHoc12_CK1De4",
+    "k": "de",
+    "so": "4",
+    "t": "Cuối học kì 1 – Đề 4"
+   },
+   {
+    "s": "hoahoc12-ck1de5",
+    "lid": "HoaHoc12_CK1De5",
+    "k": "de",
+    "so": "5",
+    "t": "Cuối học kì 1 – Đề 5"
+   },
+   {
+    "s": "hoahoc12-ck1kt1",
+    "lid": "HoaHoc12_CK1KT1",
+    "k": "de",
+    "so": "1",
+    "nh": "KT 1",
+    "t": "Kiểm tra 90 phút cuối học kì 1 – Đề 1"
+   },
+   {
+    "s": "hoahoc12-ck1kt2",
+    "lid": "HoaHoc12_CK1KT2",
+    "k": "de",
+    "so": "2",
+    "nh": "KT 2",
+    "t": "Kiểm tra 90 phút cuối học kì 1 – Đề 2"
+   },
+   {
+    "k": "khoi",
+    "t": "Học kì 2"
+   },
+   {
+    "s": "hoahoc12-bai15",
+    "lid": "HoaHoc12_Bai15",
+    "k": "bai",
+    "so": 15,
+    "t": "Bài 15. Thế điện cực và nguồn điện hoá học"
+   },
+   {
+    "s": "hoahoc12-bai16",
+    "lid": "HoaHoc12_Bai16",
+    "k": "bai",
+    "so": 16,
+    "t": "Bài 16. Điện phân"
+   },
+   {
+    "s": "hoahoc12-bai17",
+    "lid": "HoaHoc12_Bai17",
+    "k": "bai",
+    "so": 17,
+    "t": "Bài 17. Ôn tập chương 5"
+   },
+   {
+    "s": "hoahoc12-bai18",
+    "lid": "HoaHoc12_Bai18",
+    "k": "bai",
+    "so": 18,
+    "t": "Bài 18. Cấu tạo và liên kết trong tinh thể kim loại"
+   },
+   {
+    "s": "hoahoc12-bai19",
+    "lid": "HoaHoc12_Bai19",
+    "k": "bai",
+    "so": 19,
+    "t": "Bài 19. Tính chất vật lí và tính chất hoá học của kim loại"
+   },
+   {
+    "s": "hoahoc12-bai20",
+    "lid": "HoaHoc12_Bai20",
+    "k": "bai",
+    "so": 20,
+    "t": "Bài 20. Kim loại trong tự nhiên và phương pháp tách kim loại"
+   },
+   {
+    "s": "hoahoc12-bai21",
+    "lid": "HoaHoc12_Bai21",
+    "k": "bai",
+    "so": 21,
+    "t": "Bài 21. Hợp kim"
+   },
+   {
+    "s": "hoahoc12-bai22",
+    "lid": "HoaHoc12_Bai22",
+    "k": "bai",
+    "so": 22,
+    "t": "Bài 22. Sự ăn mòn kim loại"
+   },
+   {
+    "s": "hoahoc12-bai23",
+    "lid": "HoaHoc12_Bai23",
+    "k": "bai",
+    "so": 23,
+    "t": "Bài 23. Ôn tập chương 6"
+   },
+   {
+    "k": "on",
+    "t": "Ôn tập giữa học kì 2"
+   },
+   {
+    "s": "hoahoc12-gk2de1",
+    "lid": "HoaHoc12_GK2De1",
+    "k": "de",
+    "so": "1",
+    "t": "Giữa học kì 2 – Đề 1"
+   },
+   {
+    "s": "hoahoc12-gk2de2",
+    "lid": "HoaHoc12_GK2De2",
+    "k": "de",
+    "so": "2",
+    "t": "Giữa học kì 2 – Đề 2"
+   },
+   {
+    "s": "hoahoc12-gk2de3",
+    "lid": "HoaHoc12_GK2De3",
+    "k": "de",
+    "so": "3",
+    "t": "Giữa học kì 2 – Đề 3"
+   },
+   {
+    "s": "hoahoc12-gk2de4",
+    "lid": "HoaHoc12_GK2De4",
+    "k": "de",
+    "so": "4",
+    "t": "Giữa học kì 2 – Đề 4"
+   },
+   {
+    "s": "hoahoc12-gk2de5",
+    "lid": "HoaHoc12_GK2De5",
+    "k": "de",
+    "so": "5",
+    "t": "Giữa học kì 2 – Đề 5"
+   },
+   {
+    "s": "hoahoc12-gk2kt1",
+    "lid": "HoaHoc12_GK2KT1",
+    "k": "de",
+    "so": "1",
+    "nh": "KT 1",
+    "t": "Kiểm tra 90 phút giữa học kì 2 – Đề 1"
+   },
+   {
+    "s": "hoahoc12-gk2kt2",
+    "lid": "HoaHoc12_GK2KT2",
+    "k": "de",
+    "so": "2",
+    "nh": "KT 2",
+    "t": "Kiểm tra 90 phút giữa học kì 2 – Đề 2"
+   },
+   {
+    "s": "hoahoc12-bai24",
+    "lid": "HoaHoc12_Bai24",
+    "k": "bai",
+    "so": 24,
+    "t": "Bài 24. Nguyên tố nhóm IA"
+   },
+   {
+    "s": "hoahoc12-bai25",
+    "lid": "HoaHoc12_Bai25",
+    "k": "bai",
+    "so": 25,
+    "t": "Bài 25. Nguyên tố nhóm IIA"
+   },
+   {
+    "s": "hoahoc12-bai26",
+    "lid": "HoaHoc12_Bai26",
+    "k": "bai",
+    "so": 26,
+    "t": "Bài 26. Ôn tập chương 7"
+   },
+   {
+    "s": "hoahoc12-bai27",
+    "lid": "HoaHoc12_Bai27",
+    "k": "bai",
+    "so": 27,
+    "t": "Bài 27. Đại cương về kim loại chuyển tiếp dãy thứ nhất"
+   },
+   {
+    "s": "hoahoc12-bai28",
+    "lid": "HoaHoc12_Bai28",
+    "k": "bai",
+    "so": 28,
+    "t": "Bài 28. Sơ lược về phức chất"
+   },
+   {
+    "s": "hoahoc12-bai29",
+    "lid": "HoaHoc12_Bai29",
+    "k": "bai",
+    "so": 29,
+    "t": "Bài 29. Một số tính chất và ứng dụng của phức chất"
+   },
+   {
+    "s": "hoahoc12-bai30",
+    "lid": "HoaHoc12_Bai30",
+    "k": "bai",
+    "so": 30,
+    "t": "Bài 30. Ôn tập chương 8"
+   },
+   {
+    "k": "on",
+    "t": "Ôn tập cuối năm"
+   },
+   {
+    "s": "hoahoc12-cnde1",
+    "lid": "HoaHoc12_CNDe1",
+    "k": "de",
+    "so": "1",
+    "t": "Cuối năm – Đề 1"
+   },
+   {
+    "s": "hoahoc12-cnde2",
+    "lid": "HoaHoc12_CNDe2",
+    "k": "de",
+    "so": "2",
+    "t": "Cuối năm – Đề 2"
+   },
+   {
+    "s": "hoahoc12-cnde3",
+    "lid": "HoaHoc12_CNDe3",
+    "k": "de",
+    "so": "3",
+    "t": "Cuối năm – Đề 3"
+   },
+   {
+    "s": "hoahoc12-cnde4",
+    "lid": "HoaHoc12_CNDe4",
+    "k": "de",
+    "so": "4",
+    "t": "Cuối năm – Đề 4"
+   },
+   {
+    "s": "hoahoc12-cnde5",
+    "lid": "HoaHoc12_CNDe5",
+    "k": "de",
+    "so": "5",
+    "t": "Cuối năm – Đề 5"
+   },
+   {
+    "s": "hoahoc12-cnkt1",
+    "lid": "HoaHoc12_CNKT1",
+    "k": "de",
+    "so": "1",
+    "nh": "KT 1",
+    "t": "Kiểm tra 90 phút cuối năm – Đề 1"
+   },
+   {
+    "s": "hoahoc12-cnkt2",
+    "lid": "HoaHoc12_CNKT2",
+    "k": "de",
+    "so": "2",
+    "nh": "KT 2",
+    "t": "Kiểm tra 90 phút cuối năm – Đề 2"
    }
   ],
   "tenrieng": 1
+ },
+ {
+  "ma": "sinhhoc12",
+  "ten": "Sinh học 12",
+  "hinh": "sh12",
+  "lop": 12,
+  "goc": "../dongocthanhdo-thpt12/",
+  "tenrieng": 1,
+  "ds": [
+   {
+    "k": "khoi",
+    "t": "Học kì 1"
+   },
+   {
+    "s": "sinhhoc12-bai01",
+    "lid": "SinhHoc12_Bai01",
+    "k": "bai",
+    "so": 1,
+    "t": "Bài 1. DNA và cơ chế tái bản DNA"
+   },
+   {
+    "s": "sinhhoc12-bai02",
+    "lid": "SinhHoc12_Bai02",
+    "k": "bai",
+    "so": 2,
+    "t": "Bài 2. Gene, hệ gene và quá trình truyền đạt thông tin di truyền"
+   },
+   {
+    "s": "sinhhoc12-bai03",
+    "lid": "SinhHoc12_Bai03",
+    "k": "bai",
+    "so": 3,
+    "t": "Bài 3. Điều hoà biểu hiện gene"
+   },
+   {
+    "s": "sinhhoc12-bai04",
+    "lid": "SinhHoc12_Bai04",
+    "k": "bai",
+    "so": 4,
+    "t": "Bài 4. Đột biến gene"
+   },
+   {
+    "s": "sinhhoc12-bai05",
+    "lid": "SinhHoc12_Bai05",
+    "k": "bai",
+    "so": 5,
+    "t": "Bài 5. Công nghệ gene"
+   },
+   {
+    "s": "sinhhoc12-bai06",
+    "lid": "SinhHoc12_Bai06",
+    "k": "bai",
+    "so": 6,
+    "t": "Bài 6. Thực hành: Tách chiết DNA"
+   },
+   {
+    "s": "sinhhoc12-bai07",
+    "lid": "SinhHoc12_Bai07",
+    "k": "bai",
+    "so": 7,
+    "t": "Bài 7. Cấu trúc và chức năng của nhiễm sắc thể"
+   },
+   {
+    "s": "sinhhoc12-bai08",
+    "lid": "SinhHoc12_Bai08",
+    "k": "bai",
+    "so": 8,
+    "t": "Bài 8. Học thuyết di truyền Mendel"
+   },
+   {
+    "s": "sinhhoc12-bai09",
+    "lid": "SinhHoc12_Bai09",
+    "k": "bai",
+    "so": 9,
+    "t": "Bài 9. Mở rộng học thuyết Mendel"
+   },
+   {
+    "k": "on",
+    "t": "Ôn tập giữa học kì 1"
+   },
+   {
+    "s": "sinhhoc12-gk1de1",
+    "lid": "SinhHoc12_GK1De1",
+    "k": "de",
+    "so": "1",
+    "t": "Giữa học kì 1 – Đề 1"
+   },
+   {
+    "s": "sinhhoc12-gk1de2",
+    "lid": "SinhHoc12_GK1De2",
+    "k": "de",
+    "so": "2",
+    "t": "Giữa học kì 1 – Đề 2"
+   },
+   {
+    "s": "sinhhoc12-gk1de3",
+    "lid": "SinhHoc12_GK1De3",
+    "k": "de",
+    "so": "3",
+    "t": "Giữa học kì 1 – Đề 3"
+   },
+   {
+    "s": "sinhhoc12-gk1de4",
+    "lid": "SinhHoc12_GK1De4",
+    "k": "de",
+    "so": "4",
+    "t": "Giữa học kì 1 – Đề 4"
+   },
+   {
+    "s": "sinhhoc12-gk1de5",
+    "lid": "SinhHoc12_GK1De5",
+    "k": "de",
+    "so": "5",
+    "t": "Giữa học kì 1 – Đề 5"
+   },
+   {
+    "s": "sinhhoc12-gk1kt1",
+    "lid": "SinhHoc12_GK1KT1",
+    "k": "de",
+    "so": "1",
+    "nh": "KT 1",
+    "t": "Kiểm tra 90 phút giữa học kì 1 – Đề 1"
+   },
+   {
+    "s": "sinhhoc12-gk1kt2",
+    "lid": "SinhHoc12_GK1KT2",
+    "k": "de",
+    "so": "2",
+    "nh": "KT 2",
+    "t": "Kiểm tra 90 phút giữa học kì 1 – Đề 2"
+   },
+   {
+    "s": "sinhhoc12-bai10",
+    "lid": "SinhHoc12_Bai10",
+    "k": "bai",
+    "so": 10,
+    "t": "Bài 10. Di truyền giới tính và di truyền liên kết với giới tính"
+   },
+   {
+    "s": "sinhhoc12-bai11",
+    "lid": "SinhHoc12_Bai11",
+    "k": "bai",
+    "so": 11,
+    "t": "Bài 11. Liên kết gene và hoán vị gene"
+   },
+   {
+    "s": "sinhhoc12-bai12",
+    "lid": "SinhHoc12_Bai12",
+    "k": "bai",
+    "so": 12,
+    "t": "Bài 12. Đột biến nhiễm sắc thể"
+   },
+   {
+    "s": "sinhhoc12-bai13",
+    "lid": "SinhHoc12_Bai13",
+    "k": "bai",
+    "so": 13,
+    "t": "Bài 13. Di truyền học người và di truyền y học"
+   },
+   {
+    "s": "sinhhoc12-bai14",
+    "lid": "SinhHoc12_Bai14",
+    "k": "bai",
+    "so": 14,
+    "t": "Bài 14. Thực hành: Quan sát một số dạng đột biến nhiễm sắc thể"
+   },
+   {
+    "s": "sinhhoc12-bai15",
+    "lid": "SinhHoc12_Bai15",
+    "k": "bai",
+    "so": 15,
+    "t": "Bài 15. Di truyền gene ngoài nhân"
+   },
+   {
+    "s": "sinhhoc12-bai16",
+    "lid": "SinhHoc12_Bai16",
+    "k": "bai",
+    "so": 16,
+    "t": "Bài 16. Tương tác giữa kiểu gene với môi trường và thành tựu chọn giống"
+   },
+   {
+    "s": "sinhhoc12-bai17",
+    "lid": "SinhHoc12_Bai17",
+    "k": "bai",
+    "so": 17,
+    "t": "Bài 17. Thực hành: Thí nghiệm về thường biến ở cây trồng"
+   },
+   {
+    "s": "sinhhoc12-bai18",
+    "lid": "SinhHoc12_Bai18",
+    "k": "bai",
+    "so": 18,
+    "t": "Bài 18. Di truyền học quần thể"
+   },
+   {
+    "k": "on",
+    "t": "Ôn tập cuối học kì 1"
+   },
+   {
+    "s": "sinhhoc12-ck1de1",
+    "lid": "SinhHoc12_CK1De1",
+    "k": "de",
+    "so": "1",
+    "t": "Cuối học kì 1 – Đề 1"
+   },
+   {
+    "s": "sinhhoc12-ck1de2",
+    "lid": "SinhHoc12_CK1De2",
+    "k": "de",
+    "so": "2",
+    "t": "Cuối học kì 1 – Đề 2"
+   },
+   {
+    "s": "sinhhoc12-ck1de3",
+    "lid": "SinhHoc12_CK1De3",
+    "k": "de",
+    "so": "3",
+    "t": "Cuối học kì 1 – Đề 3"
+   },
+   {
+    "s": "sinhhoc12-ck1de4",
+    "lid": "SinhHoc12_CK1De4",
+    "k": "de",
+    "so": "4",
+    "t": "Cuối học kì 1 – Đề 4"
+   },
+   {
+    "s": "sinhhoc12-ck1de5",
+    "lid": "SinhHoc12_CK1De5",
+    "k": "de",
+    "so": "5",
+    "t": "Cuối học kì 1 – Đề 5"
+   },
+   {
+    "s": "sinhhoc12-ck1kt1",
+    "lid": "SinhHoc12_CK1KT1",
+    "k": "de",
+    "so": "1",
+    "nh": "KT 1",
+    "t": "Kiểm tra 90 phút cuối học kì 1 – Đề 1"
+   },
+   {
+    "s": "sinhhoc12-ck1kt2",
+    "lid": "SinhHoc12_CK1KT2",
+    "k": "de",
+    "so": "2",
+    "nh": "KT 2",
+    "t": "Kiểm tra 90 phút cuối học kì 1 – Đề 2"
+   },
+   {
+    "k": "khoi",
+    "t": "Học kì 2"
+   },
+   {
+    "s": "sinhhoc12-bai19",
+    "lid": "SinhHoc12_Bai19",
+    "k": "bai",
+    "so": 19,
+    "t": "Bài 19. Các bằng chứng tiến hoá"
+   },
+   {
+    "s": "sinhhoc12-bai20",
+    "lid": "SinhHoc12_Bai20",
+    "k": "bai",
+    "so": 20,
+    "t": "Bài 20. Quan niệm của Darwin về chọn lọc tự nhiên và hình thành loài"
+   },
+   {
+    "s": "sinhhoc12-bai21",
+    "lid": "SinhHoc12_Bai21",
+    "k": "bai",
+    "so": 21,
+    "t": "Bài 21. Học thuyết tiến hoá tổng hợp hiện đại"
+   },
+   {
+    "s": "sinhhoc12-bai22",
+    "lid": "SinhHoc12_Bai22",
+    "k": "bai",
+    "so": 22,
+    "t": "Bài 22. Tiến hoá lớn và quá trình phát sinh chủng loại"
+   },
+   {
+    "s": "sinhhoc12-bai23",
+    "lid": "SinhHoc12_Bai23",
+    "k": "bai",
+    "so": 23,
+    "t": "Bài 23. Môi trường và các nhân tố sinh thái"
+   },
+   {
+    "s": "sinhhoc12-bai24",
+    "lid": "SinhHoc12_Bai24",
+    "k": "bai",
+    "so": 24,
+    "t": "Bài 24. Sinh thái học quần thể"
+   },
+   {
+    "s": "sinhhoc12-bai25",
+    "lid": "SinhHoc12_Bai25",
+    "k": "bai",
+    "so": 25,
+    "t": "Bài 25. Thực hành: Xác định một số đặc trưng của quần thể"
+   },
+   {
+    "k": "on",
+    "t": "Ôn tập giữa học kì 2"
+   },
+   {
+    "s": "sinhhoc12-gk2de1",
+    "lid": "SinhHoc12_GK2De1",
+    "k": "de",
+    "so": "1",
+    "t": "Giữa học kì 2 – Đề 1"
+   },
+   {
+    "s": "sinhhoc12-gk2de2",
+    "lid": "SinhHoc12_GK2De2",
+    "k": "de",
+    "so": "2",
+    "t": "Giữa học kì 2 – Đề 2"
+   },
+   {
+    "s": "sinhhoc12-gk2de3",
+    "lid": "SinhHoc12_GK2De3",
+    "k": "de",
+    "so": "3",
+    "t": "Giữa học kì 2 – Đề 3"
+   },
+   {
+    "s": "sinhhoc12-gk2de4",
+    "lid": "SinhHoc12_GK2De4",
+    "k": "de",
+    "so": "4",
+    "t": "Giữa học kì 2 – Đề 4"
+   },
+   {
+    "s": "sinhhoc12-gk2de5",
+    "lid": "SinhHoc12_GK2De5",
+    "k": "de",
+    "so": "5",
+    "t": "Giữa học kì 2 – Đề 5"
+   },
+   {
+    "s": "sinhhoc12-gk2kt1",
+    "lid": "SinhHoc12_GK2KT1",
+    "k": "de",
+    "so": "1",
+    "nh": "KT 1",
+    "t": "Kiểm tra 90 phút giữa học kì 2 – Đề 1"
+   },
+   {
+    "s": "sinhhoc12-gk2kt2",
+    "lid": "SinhHoc12_GK2KT2",
+    "k": "de",
+    "so": "2",
+    "nh": "KT 2",
+    "t": "Kiểm tra 90 phút giữa học kì 2 – Đề 2"
+   },
+   {
+    "s": "sinhhoc12-bai26",
+    "lid": "SinhHoc12_Bai26",
+    "k": "bai",
+    "so": 26,
+    "t": "Bài 26. Quần xã sinh vật"
+   },
+   {
+    "s": "sinhhoc12-bai27",
+    "lid": "SinhHoc12_Bai27",
+    "k": "bai",
+    "so": 27,
+    "t": "Bài 27. Thực hành: Tìm hiểu cấu trúc dinh dưỡng của quần xã trong tự nhiên"
+   },
+   {
+    "s": "sinhhoc12-bai28",
+    "lid": "SinhHoc12_Bai28",
+    "k": "bai",
+    "so": 28,
+    "t": "Bài 28. Hệ sinh thái"
+   },
+   {
+    "s": "sinhhoc12-bai29",
+    "lid": "SinhHoc12_Bai29",
+    "k": "bai",
+    "so": 29,
+    "t": "Bài 29. Trao đổi vật chất và chuyển hoá năng lượng trong hệ sinh thái"
+   },
+   {
+    "s": "sinhhoc12-bai30",
+    "lid": "SinhHoc12_Bai30",
+    "k": "bai",
+    "so": 30,
+    "t": "Bài 30. Diễn thế sinh thái"
+   },
+   {
+    "s": "sinhhoc12-bai31",
+    "lid": "SinhHoc12_Bai31",
+    "k": "bai",
+    "so": 31,
+    "t": "Bài 31. Sinh quyển, khu sinh học và chu trình sinh – địa – hoá"
+   },
+   {
+    "s": "sinhhoc12-bai32",
+    "lid": "SinhHoc12_Bai32",
+    "k": "bai",
+    "so": 32,
+    "t": "Bài 32. Thực hành: Thiết kế một hệ sinh thái nhân tạo"
+   },
+   {
+    "s": "sinhhoc12-bai33",
+    "lid": "SinhHoc12_Bai33",
+    "k": "bai",
+    "so": 33,
+    "t": "Bài 33. Sinh thái học phục hồi và bảo tồn đa dạng sinh vật"
+   },
+   {
+    "s": "sinhhoc12-bai34",
+    "lid": "SinhHoc12_Bai34",
+    "k": "bai",
+    "so": 34,
+    "t": "Bài 34. Phát triển bền vững"
+   },
+   {
+    "k": "on",
+    "t": "Ôn tập cuối năm"
+   },
+   {
+    "s": "sinhhoc12-cnde1",
+    "lid": "SinhHoc12_CNDe1",
+    "k": "de",
+    "so": "1",
+    "t": "Cuối năm – Đề 1"
+   },
+   {
+    "s": "sinhhoc12-cnde2",
+    "lid": "SinhHoc12_CNDe2",
+    "k": "de",
+    "so": "2",
+    "t": "Cuối năm – Đề 2"
+   },
+   {
+    "s": "sinhhoc12-cnde3",
+    "lid": "SinhHoc12_CNDe3",
+    "k": "de",
+    "so": "3",
+    "t": "Cuối năm – Đề 3"
+   },
+   {
+    "s": "sinhhoc12-cnde4",
+    "lid": "SinhHoc12_CNDe4",
+    "k": "de",
+    "so": "4",
+    "t": "Cuối năm – Đề 4"
+   },
+   {
+    "s": "sinhhoc12-cnde5",
+    "lid": "SinhHoc12_CNDe5",
+    "k": "de",
+    "so": "5",
+    "t": "Cuối năm – Đề 5"
+   },
+   {
+    "s": "sinhhoc12-cnkt1",
+    "lid": "SinhHoc12_CNKT1",
+    "k": "de",
+    "so": "1",
+    "nh": "KT 1",
+    "t": "Kiểm tra 90 phút cuối năm – Đề 1"
+   },
+   {
+    "s": "sinhhoc12-cnkt2",
+    "lid": "SinhHoc12_CNKT2",
+    "k": "de",
+    "so": "2",
+    "nh": "KT 2",
+    "t": "Kiểm tra 90 phút cuối năm – Đề 2"
+   }
+  ]
+ },
+ {
+  "ma": "lichsu12",
+  "ten": "Lịch sử 12",
+  "hinh": "ls12",
+  "lop": 12,
+  "goc": "../dongocthanhdo-thpt12/",
+  "tenrieng": 1,
+  "ds": [
+   {
+    "k": "khoi",
+    "t": "Học kì 1"
+   },
+   {
+    "s": "lichsu12-bai01",
+    "lid": "LichSu12_Bai01",
+    "k": "bai",
+    "so": 1,
+    "t": "Bài 1. Liên hợp quốc"
+   },
+   {
+    "s": "lichsu12-bai02",
+    "lid": "LichSu12_Bai02",
+    "k": "bai",
+    "so": 2,
+    "t": "Bài 2. Trật tự thế giới trong Chiến tranh lạnh"
+   },
+   {
+    "s": "lichsu12-bai03",
+    "lid": "LichSu12_Bai03",
+    "k": "bai",
+    "so": 3,
+    "t": "Bài 3. Trật tự thế giới sau Chiến tranh lạnh"
+   },
+   {
+    "s": "lichsu12-bai04",
+    "lid": "LichSu12_Bai04",
+    "k": "bai",
+    "so": 4,
+    "t": "Bài 4. Sự ra đời và phát triển của Hiệp hội các quốc gia Đông Nam Á (ASEAN)"
+   },
+   {
+    "s": "lichsu12-bai05",
+    "lid": "LichSu12_Bai05",
+    "k": "bai",
+    "so": 5,
+    "t": "Bài 5. Cộng đồng ASEAN: Từ ý tưởng đến hiện thực"
+   },
+   {
+    "k": "on",
+    "t": "Ôn tập giữa học kì 1"
+   },
+   {
+    "s": "lichsu12-gk1de1",
+    "lid": "LichSu12_GK1De1",
+    "k": "de",
+    "so": "1",
+    "t": "Giữa học kì 1 – Đề 1"
+   },
+   {
+    "s": "lichsu12-gk1de2",
+    "lid": "LichSu12_GK1De2",
+    "k": "de",
+    "so": "2",
+    "t": "Giữa học kì 1 – Đề 2"
+   },
+   {
+    "s": "lichsu12-gk1de3",
+    "lid": "LichSu12_GK1De3",
+    "k": "de",
+    "so": "3",
+    "t": "Giữa học kì 1 – Đề 3"
+   },
+   {
+    "s": "lichsu12-gk1de4",
+    "lid": "LichSu12_GK1De4",
+    "k": "de",
+    "so": "4",
+    "t": "Giữa học kì 1 – Đề 4"
+   },
+   {
+    "s": "lichsu12-gk1de5",
+    "lid": "LichSu12_GK1De5",
+    "k": "de",
+    "so": "5",
+    "t": "Giữa học kì 1 – Đề 5"
+   },
+   {
+    "s": "lichsu12-gk1kt1",
+    "lid": "LichSu12_GK1KT1",
+    "k": "de",
+    "so": "1",
+    "nh": "KT 1",
+    "t": "Kiểm tra 90 phút giữa học kì 1 – Đề 1"
+   },
+   {
+    "s": "lichsu12-gk1kt2",
+    "lid": "LichSu12_GK1KT2",
+    "k": "de",
+    "so": "2",
+    "nh": "KT 2",
+    "t": "Kiểm tra 90 phút giữa học kì 1 – Đề 2"
+   },
+   {
+    "s": "lichsu12-bai06",
+    "lid": "LichSu12_Bai06",
+    "k": "bai",
+    "so": 6,
+    "t": "Bài 6. Cách mạng tháng Tám năm 1945"
+   },
+   {
+    "s": "lichsu12-bai07",
+    "lid": "LichSu12_Bai07",
+    "k": "bai",
+    "so": 7,
+    "t": "Bài 7. Cuộc kháng chiến chống thực dân Pháp (1945 – 1954)"
+   },
+   {
+    "s": "lichsu12-bai08",
+    "lid": "LichSu12_Bai08",
+    "k": "bai",
+    "so": 8,
+    "t": "Bài 8. Cuộc kháng chiến chống Mỹ, cứu nước (1954 – 1975)"
+   },
+   {
+    "s": "lichsu12-bai09",
+    "lid": "LichSu12_Bai09",
+    "k": "bai",
+    "so": 9,
+    "t": "Bài 9. Cuộc đấu tranh bảo vệ Tổ quốc từ sau tháng 4 – 1975 đến nay. Một số bài học lịch sử của các cuộc kháng chiến bảo vệ Tổ quốc từ năm 1945 đến nay"
+   },
+   {
+    "k": "on",
+    "t": "Ôn tập cuối học kì 1"
+   },
+   {
+    "s": "lichsu12-ck1de1",
+    "lid": "LichSu12_CK1De1",
+    "k": "de",
+    "so": "1",
+    "t": "Cuối học kì 1 – Đề 1"
+   },
+   {
+    "s": "lichsu12-ck1de2",
+    "lid": "LichSu12_CK1De2",
+    "k": "de",
+    "so": "2",
+    "t": "Cuối học kì 1 – Đề 2"
+   },
+   {
+    "s": "lichsu12-ck1de3",
+    "lid": "LichSu12_CK1De3",
+    "k": "de",
+    "so": "3",
+    "t": "Cuối học kì 1 – Đề 3"
+   },
+   {
+    "s": "lichsu12-ck1de4",
+    "lid": "LichSu12_CK1De4",
+    "k": "de",
+    "so": "4",
+    "t": "Cuối học kì 1 – Đề 4"
+   },
+   {
+    "s": "lichsu12-ck1de5",
+    "lid": "LichSu12_CK1De5",
+    "k": "de",
+    "so": "5",
+    "t": "Cuối học kì 1 – Đề 5"
+   },
+   {
+    "s": "lichsu12-ck1kt1",
+    "lid": "LichSu12_CK1KT1",
+    "k": "de",
+    "so": "1",
+    "nh": "KT 1",
+    "t": "Kiểm tra 90 phút cuối học kì 1 – Đề 1"
+   },
+   {
+    "s": "lichsu12-ck1kt2",
+    "lid": "LichSu12_CK1KT2",
+    "k": "de",
+    "so": "2",
+    "nh": "KT 2",
+    "t": "Kiểm tra 90 phút cuối học kì 1 – Đề 2"
+   },
+   {
+    "k": "khoi",
+    "t": "Học kì 2"
+   },
+   {
+    "s": "lichsu12-bai10",
+    "lid": "LichSu12_Bai10",
+    "k": "bai",
+    "so": 10,
+    "t": "Bài 10. Khái quát về công cuộc Đổi mới từ năm 1986 đến nay"
+   },
+   {
+    "s": "lichsu12-bai11",
+    "lid": "LichSu12_Bai11",
+    "k": "bai",
+    "so": 11,
+    "t": "Bài 11. Thành tựu cơ bản và bài học của công cuộc Đổi mới ở Việt Nam từ năm 1986 đến nay"
+   },
+   {
+    "s": "lichsu12-bai12",
+    "lid": "LichSu12_Bai12",
+    "k": "bai",
+    "so": 12,
+    "t": "Bài 12. Hoạt động đối ngoại của Việt Nam trong đấu tranh giành độc lập dân tộc (từ đầu thế kỉ XX đến Cách mạng tháng Tám năm 1945)"
+   },
+   {
+    "s": "lichsu12-bai13",
+    "lid": "LichSu12_Bai13",
+    "k": "bai",
+    "so": 13,
+    "t": "Bài 13. Hoạt động đối ngoại của Việt Nam trong kháng chiến chống Pháp (1945 – 1954) và kháng chiến chống Mỹ (1954 – 1975)"
+   },
+   {
+    "k": "on",
+    "t": "Ôn tập giữa học kì 2"
+   },
+   {
+    "s": "lichsu12-gk2de1",
+    "lid": "LichSu12_GK2De1",
+    "k": "de",
+    "so": "1",
+    "t": "Giữa học kì 2 – Đề 1"
+   },
+   {
+    "s": "lichsu12-gk2de2",
+    "lid": "LichSu12_GK2De2",
+    "k": "de",
+    "so": "2",
+    "t": "Giữa học kì 2 – Đề 2"
+   },
+   {
+    "s": "lichsu12-gk2de3",
+    "lid": "LichSu12_GK2De3",
+    "k": "de",
+    "so": "3",
+    "t": "Giữa học kì 2 – Đề 3"
+   },
+   {
+    "s": "lichsu12-gk2de4",
+    "lid": "LichSu12_GK2De4",
+    "k": "de",
+    "so": "4",
+    "t": "Giữa học kì 2 – Đề 4"
+   },
+   {
+    "s": "lichsu12-gk2de5",
+    "lid": "LichSu12_GK2De5",
+    "k": "de",
+    "so": "5",
+    "t": "Giữa học kì 2 – Đề 5"
+   },
+   {
+    "s": "lichsu12-gk2kt1",
+    "lid": "LichSu12_GK2KT1",
+    "k": "de",
+    "so": "1",
+    "nh": "KT 1",
+    "t": "Kiểm tra 90 phút giữa học kì 2 – Đề 1"
+   },
+   {
+    "s": "lichsu12-gk2kt2",
+    "lid": "LichSu12_GK2KT2",
+    "k": "de",
+    "so": "2",
+    "nh": "KT 2",
+    "t": "Kiểm tra 90 phút giữa học kì 2 – Đề 2"
+   },
+   {
+    "s": "lichsu12-bai14",
+    "lid": "LichSu12_Bai14",
+    "k": "bai",
+    "so": 14,
+    "t": "Bài 14. Hoạt động đối ngoại của Việt Nam từ năm 1975 đến nay"
+   },
+   {
+    "s": "lichsu12-bai15",
+    "lid": "LichSu12_Bai15",
+    "k": "bai",
+    "so": 15,
+    "t": "Bài 15. Khái quát cuộc đời và sự nghiệp của Hồ Chí Minh"
+   },
+   {
+    "s": "lichsu12-bai16",
+    "lid": "LichSu12_Bai16",
+    "k": "bai",
+    "so": 16,
+    "t": "Bài 16. Hồ Chí Minh – Anh hùng giải phóng dân tộc"
+   },
+   {
+    "s": "lichsu12-bai17",
+    "lid": "LichSu12_Bai17",
+    "k": "bai",
+    "so": 17,
+    "t": "Bài 17. Dấu ấn Hồ Chí Minh trong lòng nhân dân thế giới và Việt Nam"
+   },
+   {
+    "k": "on",
+    "t": "Ôn tập cuối năm"
+   },
+   {
+    "s": "lichsu12-cnde1",
+    "lid": "LichSu12_CNDe1",
+    "k": "de",
+    "so": "1",
+    "t": "Cuối năm – Đề 1"
+   },
+   {
+    "s": "lichsu12-cnde2",
+    "lid": "LichSu12_CNDe2",
+    "k": "de",
+    "so": "2",
+    "t": "Cuối năm – Đề 2"
+   },
+   {
+    "s": "lichsu12-cnde3",
+    "lid": "LichSu12_CNDe3",
+    "k": "de",
+    "so": "3",
+    "t": "Cuối năm – Đề 3"
+   },
+   {
+    "s": "lichsu12-cnde4",
+    "lid": "LichSu12_CNDe4",
+    "k": "de",
+    "so": "4",
+    "t": "Cuối năm – Đề 4"
+   },
+   {
+    "s": "lichsu12-cnde5",
+    "lid": "LichSu12_CNDe5",
+    "k": "de",
+    "so": "5",
+    "t": "Cuối năm – Đề 5"
+   },
+   {
+    "s": "lichsu12-cnkt1",
+    "lid": "LichSu12_CNKT1",
+    "k": "de",
+    "so": "1",
+    "nh": "KT 1",
+    "t": "Kiểm tra 90 phút cuối năm – Đề 1"
+   },
+   {
+    "s": "lichsu12-cnkt2",
+    "lid": "LichSu12_CNKT2",
+    "k": "de",
+    "so": "2",
+    "nh": "KT 2",
+    "t": "Kiểm tra 90 phút cuối năm – Đề 2"
+   }
+  ]
+ },
+ {
+  "ma": "diali12",
+  "ten": "Địa lí 12",
+  "hinh": "dl12",
+  "lop": 12,
+  "goc": "../dongocthanhdo-thpt12/",
+  "tenrieng": 1,
+  "ds": [
+   {
+    "k": "khoi",
+    "t": "Học kì 1"
+   },
+   {
+    "s": "diali12-bai01",
+    "lid": "DiaLi12_Bai01",
+    "k": "bai",
+    "so": 1,
+    "t": "Bài 1. Vị trí địa lí và phạm vi lãnh thổ"
+   },
+   {
+    "s": "diali12-bai02",
+    "lid": "DiaLi12_Bai02",
+    "k": "bai",
+    "so": 2,
+    "t": "Bài 2. Thiên nhiên nhiệt đới ẩm gió mùa"
+   },
+   {
+    "s": "diali12-bai03",
+    "lid": "DiaLi12_Bai03",
+    "k": "bai",
+    "so": 3,
+    "t": "Bài 3. Sự phân hoá đa dạng của thiên nhiên"
+   },
+   {
+    "s": "diali12-bai05",
+    "lid": "DiaLi12_Bai05",
+    "k": "bai",
+    "so": 5,
+    "t": "Bài 5. Vấn đề sử dụng hợp lí tài nguyên thiên nhiên và bảo vệ môi trường"
+   },
+   {
+    "s": "diali12-bai07",
+    "lid": "DiaLi12_Bai07",
+    "k": "bai",
+    "so": 7,
+    "t": "Bài 7. Dân số Việt Nam"
+   },
+   {
+    "s": "diali12-bai08",
+    "lid": "DiaLi12_Bai08",
+    "k": "bai",
+    "so": 8,
+    "t": "Bài 8. Lao động và việc làm"
+   },
+   {
+    "s": "diali12-bai09",
+    "lid": "DiaLi12_Bai09",
+    "k": "bai",
+    "so": 9,
+    "t": "Bài 9. Đô thị hoá"
+   },
+   {
+    "k": "on",
+    "t": "Ôn tập giữa học kì 1"
+   },
+   {
+    "s": "diali12-gk1de1",
+    "lid": "DiaLi12_GK1De1",
+    "k": "de",
+    "so": "1",
+    "t": "Giữa học kì 1 – Đề 1"
+   },
+   {
+    "s": "diali12-gk1de2",
+    "lid": "DiaLi12_GK1De2",
+    "k": "de",
+    "so": "2",
+    "t": "Giữa học kì 1 – Đề 2"
+   },
+   {
+    "s": "diali12-gk1de3",
+    "lid": "DiaLi12_GK1De3",
+    "k": "de",
+    "so": "3",
+    "t": "Giữa học kì 1 – Đề 3"
+   },
+   {
+    "s": "diali12-gk1de4",
+    "lid": "DiaLi12_GK1De4",
+    "k": "de",
+    "so": "4",
+    "t": "Giữa học kì 1 – Đề 4"
+   },
+   {
+    "s": "diali12-gk1de5",
+    "lid": "DiaLi12_GK1De5",
+    "k": "de",
+    "so": "5",
+    "t": "Giữa học kì 1 – Đề 5"
+   },
+   {
+    "s": "diali12-gk1kt1",
+    "lid": "DiaLi12_GK1KT1",
+    "k": "de",
+    "so": "1",
+    "nh": "KT 1",
+    "t": "Kiểm tra 90 phút giữa học kì 1 – Đề 1"
+   },
+   {
+    "s": "diali12-gk1kt2",
+    "lid": "DiaLi12_GK1KT2",
+    "k": "de",
+    "so": "2",
+    "nh": "KT 2",
+    "t": "Kiểm tra 90 phút giữa học kì 1 – Đề 2"
+   },
+   {
+    "s": "diali12-bai11",
+    "lid": "DiaLi12_Bai11",
+    "k": "bai",
+    "so": 11,
+    "t": "Bài 11. Chuyển dịch cơ cấu kinh tế"
+   },
+   {
+    "s": "diali12-bai12",
+    "lid": "DiaLi12_Bai12",
+    "k": "bai",
+    "so": 12,
+    "t": "Bài 12. Vấn đề phát triển ngành nông nghiệp"
+   },
+   {
+    "s": "diali12-bai13",
+    "lid": "DiaLi12_Bai13",
+    "k": "bai",
+    "so": 13,
+    "t": "Bài 13. Vấn đề phát triển ngành lâm nghiệp và thuỷ sản"
+   },
+   {
+    "s": "diali12-bai14",
+    "lid": "DiaLi12_Bai14",
+    "k": "bai",
+    "so": 14,
+    "t": "Bài 14. Tổ chức lãnh thổ nông nghiệp"
+   },
+   {
+    "s": "diali12-bai15",
+    "lid": "DiaLi12_Bai15",
+    "k": "bai",
+    "so": 15,
+    "t": "Bài 15. Thực hành: Tìm hiểu vai trò, tình hình phát triển và chuyển dịch cơ cấu ngành nông nghiệp, lâm nghiệp và thuỷ sản"
+   },
+   {
+    "s": "diali12-bai16",
+    "lid": "DiaLi12_Bai16",
+    "k": "bai",
+    "so": 16,
+    "t": "Bài 16. Chuyển dịch cơ cấu ngành công nghiệp"
+   },
+   {
+    "s": "diali12-bai17",
+    "lid": "DiaLi12_Bai17",
+    "k": "bai",
+    "so": 17,
+    "t": "Bài 17. Một số ngành công nghiệp"
+   },
+   {
+    "s": "diali12-bai18",
+    "lid": "DiaLi12_Bai18",
+    "k": "bai",
+    "so": 18,
+    "t": "Bài 18. Một số hình thức tổ chức lãnh thổ công nghiệp"
+   },
+   {
+    "s": "diali12-bai19",
+    "lid": "DiaLi12_Bai19",
+    "k": "bai",
+    "so": 19,
+    "t": "Bài 19. Thực hành: Vẽ biểu đồ, nhận xét và giải thích tình hình phát triển ngành công nghiệp"
+   },
+   {
+    "k": "on",
+    "t": "Ôn tập cuối học kì 1"
+   },
+   {
+    "s": "diali12-ck1de1",
+    "lid": "DiaLi12_CK1De1",
+    "k": "de",
+    "so": "1",
+    "t": "Cuối học kì 1 – Đề 1"
+   },
+   {
+    "s": "diali12-ck1de2",
+    "lid": "DiaLi12_CK1De2",
+    "k": "de",
+    "so": "2",
+    "t": "Cuối học kì 1 – Đề 2"
+   },
+   {
+    "s": "diali12-ck1de3",
+    "lid": "DiaLi12_CK1De3",
+    "k": "de",
+    "so": "3",
+    "t": "Cuối học kì 1 – Đề 3"
+   },
+   {
+    "s": "diali12-ck1de4",
+    "lid": "DiaLi12_CK1De4",
+    "k": "de",
+    "so": "4",
+    "t": "Cuối học kì 1 – Đề 4"
+   },
+   {
+    "s": "diali12-ck1de5",
+    "lid": "DiaLi12_CK1De5",
+    "k": "de",
+    "so": "5",
+    "t": "Cuối học kì 1 – Đề 5"
+   },
+   {
+    "s": "diali12-ck1kt1",
+    "lid": "DiaLi12_CK1KT1",
+    "k": "de",
+    "so": "1",
+    "nh": "KT 1",
+    "t": "Kiểm tra 90 phút cuối học kì 1 – Đề 1"
+   },
+   {
+    "s": "diali12-ck1kt2",
+    "lid": "DiaLi12_CK1KT2",
+    "k": "de",
+    "so": "2",
+    "nh": "KT 2",
+    "t": "Kiểm tra 90 phút cuối học kì 1 – Đề 2"
+   },
+   {
+    "k": "khoi",
+    "t": "Học kì 2"
+   },
+   {
+    "s": "diali12-bai20",
+    "lid": "DiaLi12_Bai20",
+    "k": "bai",
+    "so": 20,
+    "t": "Bài 20. Vai trò, các nhân tố ảnh hưởng đến sự phát triển và phân bố các ngành dịch vụ"
+   },
+   {
+    "s": "diali12-bai21",
+    "lid": "DiaLi12_Bai21",
+    "k": "bai",
+    "so": 21,
+    "t": "Bài 21. Giao thông vận tải và bưu chính viễn thông"
+   },
+   {
+    "s": "diali12-bai22",
+    "lid": "DiaLi12_Bai22",
+    "k": "bai",
+    "so": 22,
+    "t": "Bài 22. Thương mại và du lịch"
+   },
+   {
+    "s": "diali12-bai23",
+    "lid": "DiaLi12_Bai23",
+    "k": "bai",
+    "so": 23,
+    "t": "Bài 23. Thực hành: Tìm hiểu sự phát triển một số ngành dịch vụ"
+   },
+   {
+    "s": "diali12-bai24",
+    "lid": "DiaLi12_Bai24",
+    "k": "bai",
+    "so": 24,
+    "t": "Bài 24. Khai thác thế mạnh ở Trung du và miền núi phía Bắc"
+   },
+   {
+    "s": "diali12-bai25",
+    "lid": "DiaLi12_Bai25",
+    "k": "bai",
+    "so": 25,
+    "t": "Bài 25. Phát triển kinh tế – xã hội ở Đồng bằng sông Hồng"
+   },
+   {
+    "s": "diali12-bai27",
+    "lid": "DiaLi12_Bai27",
+    "k": "bai",
+    "so": 27,
+    "t": "Bài 27. Phát triển kinh tế – xã hội ở Bắc Trung Bộ"
+   },
+   {
+    "s": "diali12-bai28",
+    "lid": "DiaLi12_Bai28",
+    "k": "bai",
+    "so": 28,
+    "t": "Bài 28. Phát triển kinh tế – xã hội ở Duyên hải Nam Trung Bộ và Tây Nguyên (Nam Trung Bộ)"
+   },
+   {
+    "k": "on",
+    "t": "Ôn tập giữa học kì 2"
+   },
+   {
+    "s": "diali12-gk2de1",
+    "lid": "DiaLi12_GK2De1",
+    "k": "de",
+    "so": "1",
+    "t": "Giữa học kì 2 – Đề 1"
+   },
+   {
+    "s": "diali12-gk2de2",
+    "lid": "DiaLi12_GK2De2",
+    "k": "de",
+    "so": "2",
+    "t": "Giữa học kì 2 – Đề 2"
+   },
+   {
+    "s": "diali12-gk2de3",
+    "lid": "DiaLi12_GK2De3",
+    "k": "de",
+    "so": "3",
+    "t": "Giữa học kì 2 – Đề 3"
+   },
+   {
+    "s": "diali12-gk2de4",
+    "lid": "DiaLi12_GK2De4",
+    "k": "de",
+    "so": "4",
+    "t": "Giữa học kì 2 – Đề 4"
+   },
+   {
+    "s": "diali12-gk2de5",
+    "lid": "DiaLi12_GK2De5",
+    "k": "de",
+    "so": "5",
+    "t": "Giữa học kì 2 – Đề 5"
+   },
+   {
+    "s": "diali12-gk2kt1",
+    "lid": "DiaLi12_GK2KT1",
+    "k": "de",
+    "so": "1",
+    "nh": "KT 1",
+    "t": "Kiểm tra 90 phút giữa học kì 2 – Đề 1"
+   },
+   {
+    "s": "diali12-gk2kt2",
+    "lid": "DiaLi12_GK2KT2",
+    "k": "de",
+    "so": "2",
+    "nh": "KT 2",
+    "t": "Kiểm tra 90 phút giữa học kì 2 – Đề 2"
+   },
+   {
+    "s": "diali12-bai30",
+    "lid": "DiaLi12_Bai30",
+    "k": "bai",
+    "so": 30,
+    "t": "Bài 30. Phát triển kinh tế – xã hội ở Đông Nam Bộ"
+   },
+   {
+    "s": "diali12-bai31",
+    "lid": "DiaLi12_Bai31",
+    "k": "bai",
+    "so": 31,
+    "t": "Bài 31. Sử dụng hợp lí tự nhiên để phát triển kinh tế ở Đồng bằng sông Cửu Long"
+   },
+   {
+    "s": "diali12-bai33",
+    "lid": "DiaLi12_Bai33",
+    "k": "bai",
+    "so": 33,
+    "t": "Bài 33. Phát triển kinh tế và đảm bảo quốc phòng, an ninh ở Biển Đông và các đảo, quần đảo"
+   },
+   {
+    "k": "on",
+    "t": "Ôn tập cuối năm"
+   },
+   {
+    "s": "diali12-cnde1",
+    "lid": "DiaLi12_CNDe1",
+    "k": "de",
+    "so": "1",
+    "t": "Cuối năm – Đề 1"
+   },
+   {
+    "s": "diali12-cnde2",
+    "lid": "DiaLi12_CNDe2",
+    "k": "de",
+    "so": "2",
+    "t": "Cuối năm – Đề 2"
+   },
+   {
+    "s": "diali12-cnde3",
+    "lid": "DiaLi12_CNDe3",
+    "k": "de",
+    "so": "3",
+    "t": "Cuối năm – Đề 3"
+   },
+   {
+    "s": "diali12-cnde4",
+    "lid": "DiaLi12_CNDe4",
+    "k": "de",
+    "so": "4",
+    "t": "Cuối năm – Đề 4"
+   },
+   {
+    "s": "diali12-cnde5",
+    "lid": "DiaLi12_CNDe5",
+    "k": "de",
+    "so": "5",
+    "t": "Cuối năm – Đề 5"
+   },
+   {
+    "s": "diali12-cnkt1",
+    "lid": "DiaLi12_CNKT1",
+    "k": "de",
+    "so": "1",
+    "nh": "KT 1",
+    "t": "Kiểm tra 90 phút cuối năm – Đề 1"
+   },
+   {
+    "s": "diali12-cnkt2",
+    "lid": "DiaLi12_CNKT2",
+    "k": "de",
+    "so": "2",
+    "nh": "KT 2",
+    "t": "Kiểm tra 90 phút cuối năm – Đề 2"
+   }
+  ]
  }
 ]
