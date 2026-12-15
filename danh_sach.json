@@ -7305,6 +7305,20 @@
     "t": "Unit 19. Outdoor activities – Phiếu 2"
    },
    {
+    "s": "tienganh3-bai39",
+    "lid": "TiengAnh3_Bai39",
+    "k": "bai",
+    "so": 39,
+    "t": "Unit 20. At the zoo – Phiếu 1"
+   },
+   {
+    "s": "tienganh3-bai40",
+    "lid": "TiengAnh3_Bai40",
+    "k": "bai",
+    "so": 40,
+    "t": "Unit 20. At the zoo – Phiếu 2"
+   },
+   {
     "k": "on",
     "t": "Ôn tập cuối năm"
    },
@@ -7335,6 +7349,13 @@
     "k": "de",
     "so": "4",
     "t": "Cuối năm – Đề 4"
+   },
+   {
+    "s": "tienganh3-cnde5",
+    "lid": "TiengAnh3_CNDe5",
+    "k": "de",
+    "so": "5",
+    "t": "Cuối năm – Đề 5"
    }
   ],
   "tenrieng": 1
