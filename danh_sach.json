@@ -13874,6 +13874,80 @@
     "k": "de",
     "so": "5",
     "t": "Cuối năm – Đề 5"
+   },
+   {
+    "k": "on",
+    "t": "Ôn thi vào lớp 10"
+   },
+   {
+    "s": "toan9-vao10de01",
+    "lid": "Toan9_Vao10De01",
+    "k": "de",
+    "so": "1",
+    "t": "Ôn thi vào lớp 10 – Đề 1"
+   },
+   {
+    "s": "toan9-vao10de02",
+    "lid": "Toan9_Vao10De02",
+    "k": "de",
+    "so": "2",
+    "t": "Ôn thi vào lớp 10 – Đề 2"
+   },
+   {
+    "s": "toan9-vao10de03",
+    "lid": "Toan9_Vao10De03",
+    "k": "de",
+    "so": "3",
+    "t": "Ôn thi vào lớp 10 – Đề 3"
+   },
+   {
+    "s": "toan9-vao10de04",
+    "lid": "Toan9_Vao10De04",
+    "k": "de",
+    "so": "4",
+    "t": "Ôn thi vào lớp 10 – Đề 4"
+   },
+   {
+    "s": "toan9-vao10de05",
+    "lid": "Toan9_Vao10De05",
+    "k": "de",
+    "so": "5",
+    "t": "Ôn thi vào lớp 10 – Đề 5"
+   },
+   {
+    "s": "toan9-vao10de06",
+    "lid": "Toan9_Vao10De06",
+    "k": "de",
+    "so": "6",
+    "t": "Ôn thi vào lớp 10 – Đề 6"
+   },
+   {
+    "s": "toan9-vao10de07",
+    "lid": "Toan9_Vao10De07",
+    "k": "de",
+    "so": "7",
+    "t": "Ôn thi vào lớp 10 – Đề 7"
+   },
+   {
+    "s": "toan9-vao10de08",
+    "lid": "Toan9_Vao10De08",
+    "k": "de",
+    "so": "8",
+    "t": "Ôn thi vào lớp 10 – Đề 8"
+   },
+   {
+    "s": "toan9-vao10de09",
+    "lid": "Toan9_Vao10De09",
+    "k": "de",
+    "so": "9",
+    "t": "Ôn thi vào lớp 10 – Đề 9"
+   },
+   {
+    "s": "toan9-vao10de10",
+    "lid": "Toan9_Vao10De10",
+    "k": "de",
+    "so": "10",
+    "t": "Ôn thi vào lớp 10 – Đề 10"
    }
   ],
   "tenrieng": 1
